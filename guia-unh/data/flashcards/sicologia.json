@@ -1,0 +1,179 @@
+{
+ "curso": "Sicología",
+ "tarjetas": [
+  {
+   "id": "sicologia-c1",
+   "tipo": "concepto",
+   "frente": "Escuelas y objeto",
+   "reverso": "Estructuralismo: conciencia (Wundt). Funcionalismo: función adaptativa (W. James). Conductismo: conducta. Gestalt: percepción. Psicoanálisis: inconsciente."
+  },
+  {
+   "id": "sicologia-c2",
+   "tipo": "concepto",
+   "frente": "Ilusión vs alucinación",
+   "reverso": "Ilusión: percepción errónea de un estímulo real. Alucinación: sin estímulo."
+  },
+  {
+   "id": "sicologia-c3",
+   "tipo": "concepto",
+   "frente": "Maslow (de abajo arriba)",
+   "reverso": "Fisiológicas → seguridad → pertenencia → estima → autorrealización."
+  },
+  {
+   "id": "sicologia-c4",
+   "tipo": "concepto",
+   "frente": "Vigotsky: ZDP",
+   "reverso": "Distancia entre el nivel real (sin ayuda) y el potencial (con ayuda)."
+  },
+  {
+   "id": "sicologia-c5",
+   "tipo": "concepto",
+   "frente": "Método extrospectivo",
+   "reverso": "Observación de la conducta ajena."
+  },
+  {
+   "id": "cepre-2024-II-1#37",
+   "tipo": "pregunta",
+   "frente": "Es un proceso mental, que nos permite almacenar, retener y recuperar información sobre acontecimientos pasados.",
+   "reverso": "**c)** la memoria",
+   "rapida": "La **memoria** codifica, almacena y recupera información.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P37"
+  },
+  {
+   "id": "cepre-2024-II-1#38",
+   "tipo": "pregunta",
+   "frente": "Es una alteración del proceso perceptivo que crea una percepción errónea: pueden ser objetivas (ilusión óptica) o subjetivos (agentes emocionales).",
+   "reverso": "**a)** ilusión",
+   "rapida": "La **ilusión** es una percepción distorsionada de un estímulo real; puede ser objetiva (ilusión óptica) o subjetiva (emociones). La alucinación no tiene estímulo real.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P38"
+  },
+  {
+   "id": "cepre-2024-II-1#39",
+   "tipo": "pregunta",
+   "frente": "Pertenece a la escuela sicológica estadounidense, cuyo representante es: William James, su postulado se basa en que la sicología debería preocuparse por descubrir cómo funciona la conciencia para adaptarse a las exigencias del continuo cambio.",
+   "reverso": "**d)** Funcionalismo",
+   "rapida": "William James fundó el **funcionalismo**: estudia para qué sirve la conciencia en la adaptación al medio.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P39"
+  },
+  {
+   "id": "cepre-2024-II-2#37",
+   "tipo": "pregunta",
+   "frente": "Es un proceso reflexivo, mediante el cual, la persona toma conciencia de sus cualidades y defectos, en percibirse integralmente de forma realista.",
+   "reverso": "**e)** el autoconocimiento",
+   "rapida": "Conocer las propias cualidades y defectos es el **autoconocimiento**.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P37"
+  },
+  {
+   "id": "cepre-2024-II-2#38",
+   "tipo": "pregunta",
+   "frente": "Son periodos de tristeza profunda, falta de interés en actividades que antes gozaba. La afirmación hace referencia a un desajuste de la personalidad.",
+   "reverso": "**b)** depresión.",
+   "rapida": "Tristeza profunda y pérdida de interés (anhedonia) son síntomas de la **depresión**.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P38"
+  },
+  {
+   "id": "cepre-2024-II-2#39",
+   "tipo": "pregunta",
+   "frente": "________ es la capacidad de superar las adversidades y salir adelante de forma social y aceptable.",
+   "reverso": "**d)** La resiliencia",
+   "rapida": "La **resiliencia** es la capacidad de sobreponerse a la adversidad.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P39"
+  },
+  {
+   "id": "ordinario-2024-I#40",
+   "tipo": "pregunta",
+   "frente": "Cuando el sicólogo registra las conductas de un estudiante, está haciendo uso del método ________ porque permite ________.",
+   "reverso": "**d)** extrospectivo – recolectar datos directos sobre la conducta",
+   "rapida": "Observar y registrar la conducta de otro es el método **extrospectivo** (observación), que recoge datos directos.",
+   "fuente": "Examen Ordinario 2024-I · P40"
+  },
+  {
+   "id": "ordinario-2024-I#41",
+   "tipo": "pregunta",
+   "frente": "En el momento de desarrollar el examen, haces uso de la memoria ________ porque permite ________.",
+   "reverso": "**c)** a largo plazo – evocar conocimientos",
+   "rapida": "En el examen se **evocan** (recuperan) conocimientos guardados en la **memoria a largo plazo**.",
+   "fuente": "Examen Ordinario 2024-I · P41"
+  },
+  {
+   "id": "ordinario-2023-II#40",
+   "tipo": "pregunta",
+   "frente": "No es un planteamiento de la teoría del aprendizaje sociocultural de Lev Vigotsky.",
+   "reverso": "**e)** El nivel de desarrollo potencial es cuando el sujeto realiza una tarea sin ayuda.",
+   "rapida": "Hacer la tarea **sin ayuda** corresponde al nivel de desarrollo **real**. El potencial es lo que logra **con ayuda**.",
+   "fuente": "Examen Ordinario 2023-II · P40"
+  },
+  {
+   "id": "ordinario-2023-II#41",
+   "tipo": "pregunta",
+   "frente": "Según Maslow, cuando una persona aporta dinero para su jubilación está motivado por necesidades de ________; mientras si busca prestigio y reconocimiento lo hace por necesidades de ________.",
+   "reverso": "**a)** seguridad - estimación",
+   "rapida": "Jubilación → **seguridad**; prestigio y reconocimiento → **estima**.",
+   "fuente": "Examen Ordinario 2023-II · P41"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#37",
+   "tipo": "pregunta",
+   "frente": "Respecto al objeto de estudio de las escuelas sicológicas, marque lo correcto.",
+   "reverso": "**d)** la Gestalt estudia la percepción.",
+   "rapida": "La **Gestalt** estudia la **percepción** («el todo es más que la suma de las partes»).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P37"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#38",
+   "tipo": "pregunta",
+   "frente": "Sean las etapas del desarrollo humano: A: la etapa prenatal, B: la etapa postnatal; marque lo correcto.",
+   "reverso": "**b)** En B, entre los 3 a 6 años es egocéntrico e intelectual.",
+   "rapida": "En la niñez temprana (3-6 años) el niño es **egocéntrico** (etapa preoperacional). a: la fecundación ocurre en el periodo **germinal/cigótico**; c: los reflejos aparecen al nacer; d: en el periodo cigótico aún no hay forma definida; e: la andropausia es de …",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P38"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#39",
+   "tipo": "pregunta",
+   "frente": "Las neuronas se comunican entre ellas a través de conexiones denominadas ________.",
+   "reverso": "**c)** sinapsis",
+   "rapida": "La conexión funcional entre neuronas es la **sinapsis**.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P39"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#37",
+   "tipo": "pregunta",
+   "frente": "Sean las siguientes actividades sicológicas. A = consciente, B = inconsciente. Marque lo incorrecto.",
+   "reverso": "**d)** en A y B nos damos cuenta del mundo exterior e interior",
+   "rapida": "En lo **inconsciente** (B) **no nos damos cuenta** de lo que ocurre; eso solo pasa en A.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P37"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#38",
+   "tipo": "pregunta",
+   "frente": "Cuando los estudiantes reciben clases en el CEPRE-UNH, hacen uso predominantemente de la memoria ________ y el tipo de imaginación ________.",
+   "reverso": "**e)** corto plazo - reproductora",
+   "rapida": "En clase se retiene y procesa la información recién recibida (**memoria a corto plazo**) y se reconstruyen mentalmente las imágenes explicadas (**imaginación reproductora**). *(Clave por verificar.)*",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P38"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#39",
+   "tipo": "pregunta",
+   "frente": "Cuando usamos las capacidades cognitivas en la resolución de problemas, estamos desarrollando la ________ que está condicionada por factores ________.",
+   "reverso": "**a)** inteligencia - genéticos y ambientales",
+   "rapida": "La **inteligencia** (capacidad de resolver problemas) depende de la herencia y del ambiente.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P39"
+  },
+  {
+   "id": "especial-2022-I#19",
+   "tipo": "pregunta",
+   "frente": "La habilidad socioemocional, que consiste en comunicarnos de forma clara y respetuosa, es la(el) ________.",
+   "reverso": "**a)** asertividad",
+   "rapida": "La **asertividad** es expresar ideas y sentimientos con claridad y respeto.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P19"
+  },
+  {
+   "id": "especial-2021-II#19",
+   "tipo": "pregunta",
+   "frente": "Alfredo al degustar un pollo a la brasa está integrando información visual, gustativa y olfativa. ¿Qué función de la percepción se está manifestando?",
+   "reverso": "**a)** integración",
+   "rapida": "Unir datos de varios sentidos en una sola experiencia es la **integración** perceptual.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P19"
+  }
+ ]
+}

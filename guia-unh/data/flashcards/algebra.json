@@ -1,0 +1,147 @@
+{
+ "curso": "Álgebra",
+ "tarjetas": [
+  {
+   "id": "algebra-c1",
+   "tipo": "concepto",
+   "frente": "Suma de coeficientes de P(x)",
+   "reverso": "$P(1)$."
+  },
+  {
+   "id": "algebra-c2",
+   "tipo": "concepto",
+   "frente": "Término independiente de P(x)",
+   "reverso": "$P(0)$."
+  },
+  {
+   "id": "algebra-c3",
+   "tipo": "concepto",
+   "frente": "Polinomio idénticamente nulo",
+   "reverso": "Todos sus coeficientes son 0."
+  },
+  {
+   "id": "algebra-c4",
+   "tipo": "concepto",
+   "frente": "$x^2+\\frac1{x^2}$ si $x=\\sqrt2+1$",
+   "reverso": "$=6$ (porque $x-\\frac1x=2$)."
+  },
+  {
+   "id": "algebra-c5",
+   "tipo": "concepto",
+   "frente": "Suma de raíces de $ax^2+bx+c=0$",
+   "reverso": "$-\\frac ba$; producto $\\frac ca$."
+  },
+  {
+   "id": "cepre-2024-II-1#23",
+   "tipo": "pregunta",
+   "frente": "Si $f(x)$ es un polinomio lineal, tal que $2f(2)-f(1)=5$, calcule el valor de $f(3)$.",
+   "reverso": "**b)** 5",
+   "rapida": "$f(x)=ax+b$: $2(2a+b)-(a+b)=3a+b=5$.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P23"
+  },
+  {
+   "id": "cepre-2024-II-1#24",
+   "tipo": "pregunta",
+   "frente": "Si $5M$ es la edad de Rogelio, además $x=\\sqrt{2}+1$ y $M=\\dfrac{x^4+1}{x^2}$, calcule la edad de Rogelio.",
+   "reverso": "**d)** 30",
+   "rapida": "$M=x^2+\\frac{1}{x^2}$. Con $x^2=3+2\\sqrt2$ y $\\frac1{x^2}=3-2\\sqrt2$:",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P24"
+  },
+  {
+   "id": "cepre-2024-II-2#23",
+   "tipo": "pregunta",
+   "frente": "Dada las matrices $U=\\begin{bmatrix}1&4\\\\0&3\\end{bmatrix}$; $N=\\begin{bmatrix}-1&0\\\\1&2\\end{bmatrix}$; $H=\\begin{bmatrix}2&1\\\\-1&0\\end{bmatrix}$, calcule: $3U-2N+H$.",
+   "reverso": "**d)** $\\begin{bmatrix}7&13\\\\-3&5\\end{bmatrix}$",
+   "rapida": "$$3U=\\begin{bmatrix}3&12\\\\0&9\\end{bmatrix},\\;-2N=\\begin{bmatrix}2&0\\\\-2&-4\\end{bmatrix}$$",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P23"
+  },
+  {
+   "id": "cepre-2024-II-2#24",
+   "tipo": "pregunta",
+   "frente": "Si: $\\log_{12}3=b$, halle $\\log_{12}8$ en términos de $b$.",
+   "reverso": "**c)** $\\frac32(1-b)$",
+   "rapida": "$\\log_{12}4=1-\\log_{12}3=1-b\\Rightarrow \\log_{12}2=\\frac{1-b}{2}$",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P24"
+  },
+  {
+   "id": "ordinario-2024-I#23",
+   "tipo": "pregunta",
+   "frente": "Calcule el conjunto solución de la siguiente inecuación: $\\dfrac{(x^2+x-2)(x^2+x+1)}{x+1}\\ge0$",
+   "reverso": "**c)** $[-2,-1[\\,\\cup\\,[1,+\\infty[$",
+   "rapida": "$x^2+x+1>0$ siempre (discriminante negativo), así que se puede simplificar:",
+   "fuente": "Examen Ordinario 2024-I · P23"
+  },
+  {
+   "id": "ordinario-2024-I#24",
+   "tipo": "pregunta",
+   "frente": "Dados los polinomios $p(x)=x^2+x-3$, $q(x)=-x-2$ y $r(x)=x^3-x^2-x-1$, calcule la suma de los coeficientes del polinomio que resulta al multiplicar los tres polinomios $p(x)q(x)r(x)$.",
+   "reverso": "**d)** −6",
+   "rapida": "Suma de coeficientes $=P(1)$:",
+   "fuente": "Examen Ordinario 2024-I · P24"
+  },
+  {
+   "id": "ordinario-2023-II#23",
+   "tipo": "pregunta",
+   "frente": "Determine el valor de «M» en: $M=\\dfrac{\\frac{2023}{2022}\\div\\frac{2021}{2020}\\div\\frac{2019}{2018}}{\\frac{2023}{2022}\\times\\frac{2020}{2021}\\times\\frac{2018}{2019}}$",
+   "reverso": "**e)** 1",
+   "rapida": "Dividir es multiplicar por el inverso: el numerador es $\\frac{2023}{2022}\\cdot\\frac{2020}{2021}\\cdot\\frac{2018}{2019}$, igual al denominador → $M=1$.",
+   "fuente": "Examen Ordinario 2023-II · P23"
+  },
+  {
+   "id": "ordinario-2023-II#24",
+   "tipo": "pregunta",
+   "frente": "Calcule $M=-\\begin{vmatrix}1&2\\\\3&4\\end{vmatrix}-\\begin{vmatrix}4&5\\\\6&7\\end{vmatrix}-\\begin{vmatrix}8&9\\\\10&11\\end{vmatrix}-\\begin{vmatrix}11&12\\\\13&14\\end{vmatrix}$",
+   "reverso": "**b)** 8",
+   "rapida": "Cada determinante de la forma $\\begin{vmatrix}a&a+1\\\\a+2&a+3\\end{vmatrix}=a(a+3)-(a+1)(a+2)=-2$.",
+   "fuente": "Examen Ordinario 2023-II · P24"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#23",
+   "tipo": "pregunta",
+   "frente": "Sean $P(x)=ax^3+bx^2+cx+d$ y $Q(x)=2x^3-x^2+3x+1$. Si $P(x)\\equiv Q(x-1)$, determine el valor de $a+b+c+d$.",
+   "reverso": "**e)** 1",
+   "rapida": "$a+b+c+d=P(1)=Q(1-1)=Q(0)=1$.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P23"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#24",
+   "tipo": "pregunta",
+   "frente": "Si: $x-y=8$, reduce: $E=(x-3y)^2-4y(2y-x)+8$",
+   "reverso": "**c)** 72",
+   "rapida": "$$E=x^2-6xy+9y^2-8y^2+4xy+8=x^2-2xy+y^2+8=(x-y)^2+8$$",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P24"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#23",
+   "tipo": "pregunta",
+   "frente": "Dada la ecuación $(x-1)^2-(x-1)+1=0$, indique la suma de raíces.",
+   "reverso": "**b)** 3",
+   "rapida": "Con $u=x-1$: $u^2-u+1=0\\Rightarrow u_1+u_2=1$.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P23"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#24",
+   "tipo": "pregunta",
+   "frente": "Luego de resolver $(x-1)(x-2)(x-3)\\le0$, se tiene como $C.S.=\\langle-\\infty;U]\\cup[N;H]$, indique $U+N+H$.",
+   "reverso": "**a)** 6",
+   "rapida": "Puntos críticos 1, 2, 3; signos: $(-)\\,1\\,(+)\\,2\\,(-)\\,3\\,(+)$.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P24"
+  },
+  {
+   "id": "especial-2022-I#9",
+   "tipo": "pregunta",
+   "frente": "Determinar: $(a+b+c)$, sabiendo que el polinomio $P(x)=3x^2+ax-5+bx^2-11x+c$ es idénticamente nulo.",
+   "reverso": "**b)** 13",
+   "rapida": "$P(x)=(3+b)x^2+(a-11)x+(c-5)\\equiv0$:",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P9"
+  },
+  {
+   "id": "especial-2021-II#9",
+   "tipo": "pregunta",
+   "frente": "Si $2^{8^{n-20}}=4^{4^{n+10}}$, halle el valor de «n + 1».",
+   "reverso": "**a)** 82",
+   "rapida": "$4^{4^{n+10}}=2^{2\\cdot4^{n+10}}\\Rightarrow 8^{n-20}=2\\cdot4^{n+10}$",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P9"
+  }
+ ]
+}

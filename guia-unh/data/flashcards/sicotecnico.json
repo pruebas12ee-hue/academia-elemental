@@ -1,0 +1,558 @@
+{
+ "curso": "Sicotécnico",
+ "tarjetas": [
+  {
+   "id": "sicotecnico-c1",
+   "tipo": "concepto",
+   "frente": "Fajas y engranajes: sentido de giro",
+   "reverso": "Faja abierta = **mismo** sentido. Faja cruzada o engranajes en contacto = sentido **contrario**."
+  },
+  {
+   "id": "sicotecnico-c2",
+   "tipo": "concepto",
+   "frente": "¿Cuándo se dibuja una figura de un solo trazo?",
+   "reverso": "Si es conexa y tiene **0 o 2 vértices impares**."
+  },
+  {
+   "id": "sicotecnico-c3",
+   "tipo": "concepto",
+   "frente": "Trazo mínimo con k vértices impares",
+   "reverso": "Longitud total + repetir $\\frac{k-2}{2}$ trazos mínimos entre impares."
+  },
+  {
+   "id": "sicotecnico-c4",
+   "tipo": "concepto",
+   "frente": "Segmentos en una recta con n puntos",
+   "reverso": "$\\binom n2=\\frac{n(n-1)}{2}$."
+  },
+  {
+   "id": "sicotecnico-c5",
+   "tipo": "concepto",
+   "frente": "Cubo armado a partir de su desarrollo",
+   "reverso": "Las caras separadas por una (en línea) son **opuestas** y nunca se ven juntas."
+  },
+  {
+   "id": "sicotecnico-c6",
+   "tipo": "concepto",
+   "frente": "Cubo compacto mínimo",
+   "reverso": "Arista = mayor dimensión del sólido; agregar $a^3-\\#\\text{cubitos}$."
+  },
+  {
+   "id": "cepre-2024-II-1#11",
+   "tipo": "pregunta",
+   "frente": "Se ha formado un pentágono, en un lado hay 8 personas, en el segundo 10, en el tercero 12, en el cuarto 14 y en el quinto 16, ¿cuántas personas hay en total, si en cada vértice hay dos personas?",
+   "reverso": "**e)** 50",
+   "rapida": "Al sumar por lados, cada vértice se cuenta dos veces:",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P11"
+  },
+  {
+   "id": "cepre-2024-II-1#12",
+   "tipo": "pregunta",
+   "frente": "¿Qué ficha completa la secuencia?",
+   "reverso": "**b)** Figura b",
+   "rapida": "Fichas: $(1|3),(3|5),(5|6),(6|2),(?|?),(4|5)$.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P12",
+   "imagen": "img/cepre-2024-II-1_q12.jpg"
+  },
+  {
+   "id": "cepre-2024-II-1#13",
+   "tipo": "pregunta",
+   "frente": "¿Qué ficha completa la secuencia?",
+   "reverso": "**c)** Figura c",
+   "rapida": "Lado **interior** (hacia el centro), en sentido horario desde la ficha de arriba a la izquierda: $0,1,2,\\boxed{3},4,5$.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P13",
+   "imagen": "img/cepre-2024-II-1_q13.jpg"
+  },
+  {
+   "id": "cepre-2024-II-1#14",
+   "tipo": "pregunta",
+   "frente": "¿Cuántos fósforos debes mover como mínimo para formar cinco cuadrados iguales?",
+   "reverso": "**d)** 2",
+   "rapida": "La figura tiene 15 fósforos (marco de $2\\times 3$ con solo el palito horizontal central). Una cuadrícula $2\\times 3$ sin una esquina usa exactamente 15 fósforos y forma 5 cuadrados.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P14",
+   "imagen": "img/cepre-2024-II-1_q14.jpg"
+  },
+  {
+   "id": "cepre-2024-II-1#15",
+   "tipo": "pregunta",
+   "frente": "Halle «x».",
+   "reverso": "**b)** 11",
+   "rapida": "Cabeza = (brazo izq. + brazo der.) − (pie izq. − pie der.):",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P15",
+   "imagen": "img/cepre-2024-II-1_q15.jpg"
+  },
+  {
+   "id": "cepre-2024-II-1#16",
+   "tipo": "pregunta",
+   "frente": "Halle «x».",
+   "reverso": "**c)** 288",
+   "rapida": "Número de arriba $=\\sqrt{\\text{cuerpo}}\\times(\\text{suma de patas})\\times 2$:",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P16",
+   "imagen": "img/cepre-2024-II-1_q16.jpg"
+  },
+  {
+   "id": "cepre-2024-II-1#20",
+   "tipo": "pregunta",
+   "frente": "Halle la figura que continúa en la secuencia.",
+   "reverso": "**b)** Figura b",
+   "rapida": "La región sombreada, la estrella y el punto giran un cuadrante en sentido horario en cada paso. Tras 4 giros se vuelve a la figura 1: estrella arriba-izquierda, sombreado arriba-derecha y punto abajo-izquierda → alternativa **b**.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P20",
+   "imagen": "img/cepre-2024-II-1_q20.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#11",
+   "tipo": "pregunta",
+   "frente": "¿A qué cubo corresponde la siguiente figura?",
+   "reverso": "**c)** Figura c",
+   "rapida": "En el desarrollo, las caras opuestas son: estrella–estrella (columna central), estrella–estrella (fila: 2.ª y 4.ª) y triángulo–triángulo.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P11",
+   "imagen": "img/cepre-2024-II-2_q11.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#12",
+   "tipo": "pregunta",
+   "frente": "¿A qué cubo corresponde la siguiente figura?",
+   "reverso": "**a)** Figura a",
+   "rapida": "Pares opuestos del desarrollo: ○ fino–△, ○ grueso–●, □–◎.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P12",
+   "imagen": "img/cepre-2024-II-2_q12.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#13",
+   "tipo": "pregunta",
+   "frente": "En el siguiente gráfico, ¿cuántos cuadriláteros existen?",
+   "reverso": "**e)** 39",
+   "rapida": "- Rectángulos solo en la fila 1: $\\binom52=10$; solo en la fila 3: $10$.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P13",
+   "imagen": "img/cepre-2024-II-2_q13.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#14",
+   "tipo": "pregunta",
+   "frente": "La menor longitud que debe recorrer la punta de un lápiz, sin levantar el lápiz del papel para realizar el dibujo es:",
+   "reverso": "**c)** 75 cm",
+   "rapida": "Longitud del dibujo: horizontales $2\\cdot12=24$; verticales $4\\cdot3=12$; diagonales $6\\cdot5=30$ (porque $\\sqrt{3^2+4^2}=5$). Total $66$ cm.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P14",
+   "imagen": "img/cepre-2024-II-2_q14.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#15",
+   "tipo": "pregunta",
+   "frente": "En la figura, ¿cuántos cubitos como mínimo se deben agregar para completar un cubo compacto?",
+   "reverso": "**d)** 112",
+   "rapida": "Cubitos existentes: fila delantera $2+1+3+1+1=8$; columna del medio a la derecha $2$; columna del fondo a la derecha $3$. Total $13$.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P15",
+   "imagen": "img/cepre-2024-II-2_q15.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#16",
+   "tipo": "pregunta",
+   "frente": "En la figura, se tiene una sucesión de cubos iguales, ¿cuántas caras del cubo 4 están en contacto con las demás?",
+   "reverso": "**a)** 4",
+   "rapida": "La numeración va por pares (adelante y atrás): 1-2 arriba; 3-4 en el 2.º nivel izquierdo; 5-6 abajo a la izquierda; 7-8 en el 2.º nivel derecho; 9-10 abajo a la derecha; 11.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P16",
+   "imagen": "img/cepre-2024-II-2_q16.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#17",
+   "tipo": "pregunta",
+   "frente": "Halle el número total de segmentos en la figura.",
+   "reverso": "**b)** 96",
+   "rapida": "Son 12 rectas. Cada lado de la estrella grande tiene 5 puntos → $\\binom52=10$ segmentos; $6\\times10=60$.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P17",
+   "imagen": "img/cepre-2024-II-2_q17.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#18",
+   "tipo": "pregunta",
+   "frente": "Si a la rueda 1 se le mueve como indica la flecha, ¿cuántas ruedas se mueven en sentido horario?",
+   "reverso": "**b)** 16",
+   "rapida": "Fajas cruzadas y engranajes en contacto **invierten** el sentido de giro. Como cada conexión invierte el giro, las ruedas impares giran como la 1 (horario).",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P18",
+   "imagen": "img/cepre-2024-II-2_q18.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#19",
+   "tipo": "pregunta",
+   "frente": "Según el diagrama, calcule el resultado de aplicar L y luego R a la figura dada.",
+   "reverso": "**e)** Figura e",
+   "rapida": "- **R** reduce el tamaño (○ grande → ○ pequeño).",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P19",
+   "imagen": "img/cepre-2024-II-2_q19.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#20",
+   "tipo": "pregunta",
+   "frente": "Según el esquema lógico, calcule el resultado.",
+   "reverso": "**b)** Figura b",
+   "rapida": "- **#** agranda la figura de arriba (▲ pequeño → ▲ grande sombreado).",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P20",
+   "imagen": "img/cepre-2024-II-2_q20.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#15",
+   "tipo": "pregunta",
+   "frente": "¿Qué número continúa? $\\frac{\\sqrt2}{2};\\frac23;\\frac{\\sqrt6}{5};\\frac{2\\sqrt2}{7};\\dots$",
+   "reverso": "**c)** $\\frac{\\sqrt{10}}{11}$",
+   "rapida": "Se reescribe: $\\frac{\\sqrt2}{2},\\frac{\\sqrt4}{3},\\frac{\\sqrt6}{5},\\frac{\\sqrt8}{7},\\dots$",
+   "fuente": "Examen Ordinario 2024-I · P15"
+  },
+  {
+   "id": "ordinario-2024-I#16",
+   "tipo": "pregunta",
+   "frente": "Halle el valor de «x». 285 (49) 125 · 926 (4) 357 · 763 (x) 231",
+   "reverso": "**e)** 100",
+   "rapida": "(suma de cifras de la izquierda − suma de cifras de la derecha)²:",
+   "fuente": "Examen Ordinario 2024-I · P16"
+  },
+  {
+   "id": "ordinario-2024-I#17",
+   "tipo": "pregunta",
+   "frente": "¿Qué número falta?",
+   "reverso": "**b)** 17",
+   "rapida": "Centro = (suma de esquinas inferiores) − (suma de esquinas superiores):",
+   "fuente": "Examen Ordinario 2024-I · P17",
+   "imagen": "img/ordinario-2024-I_q17.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#18",
+   "tipo": "pregunta",
+   "frente": "¿Cuántos triángulos hay en la siguiente figura?",
+   "reverso": "**c)** 13",
+   "rapida": "Dentro del triángulo grande:",
+   "fuente": "Examen Ordinario 2024-I · P18",
+   "imagen": "img/ordinario-2024-I_q18.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#19",
+   "tipo": "pregunta",
+   "frente": "Un joven postulante al examen de admisión 2024-I se encuentra en la excasa rosada y quiere ir a rendir su examen que se realizará en la ciudad universitaria de Paturpampa, ¿de cuántas maneras podrá llegar a su destino según la figura dada (sin retroceder)?",
+   "reverso": "**d)** 15",
+   "rapida": "- De la excasa al cruce hay **3** caminos.",
+   "fuente": "Examen Ordinario 2024-I · P19",
+   "imagen": "img/ordinario-2024-I_q19.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#20",
+   "tipo": "pregunta",
+   "frente": "Margarita, Rosa, Azucena y Violeta son cuatro chicas que reciben de sus enamorados un ramo de flores cada una, y que de casualidad concuerdan con sus nombres, aunque ninguna recibió de acuerdo al suyo. Se sabe, que el ramo de rosas lo recibió Azucena; pero ni Rosa ni Violeta recibieron las azucenas, entonces Violeta recibió ________.",
+   "reverso": "**d)** margaritas",
+   "rapida": "Azucena → rosas. Las azucenas no son para Rosa ni Violeta (ni para Azucena), así que van a **Margarita**.",
+   "fuente": "Examen Ordinario 2024-I · P20"
+  },
+  {
+   "id": "ordinario-2023-II#15",
+   "tipo": "pregunta",
+   "frente": "Halle el término que continúa en: $\\frac{\\sqrt2}{O};\\frac{2}{S};\\frac{\\sqrt6}{E};\\frac{2\\sqrt2}{R};\\frac{\\sqrt{10}}{G};\\frac{2\\sqrt3}{N};\\dots$",
+   "reverso": "**a)** $\\frac{\\sqrt{14}}{I}$",
+   "rapida": "Numeradores: $\\sqrt2,\\sqrt4,\\sqrt6,\\sqrt8,\\sqrt{10},\\sqrt{12}\\Rightarrow\\sqrt{14}$.",
+   "fuente": "Examen Ordinario 2023-II · P15"
+  },
+  {
+   "id": "ordinario-2023-II#16",
+   "tipo": "pregunta",
+   "frente": "¿Cuántos palitos hay que mover como mínimo para que la igualdad incorrecta que se da a continuación (8 + 6 = 10), se convierta en una igualdad verdadera?",
+   "reverso": "**e)** 2",
+   "rapida": "- **Movimiento 1:** el palito inferior izquierdo del **8** se pasa al medio del **0**: el 8 queda como **9** y el 0 como **8**.",
+   "fuente": "Examen Ordinario 2023-II · P16"
+  },
+  {
+   "id": "ordinario-2023-II#17",
+   "tipo": "pregunta",
+   "frente": "¿Qué número falta? Fila superior: 3, 12, 60, 60, ? · Fila inferior: 4, 5, 1, 3, 2",
+   "reverso": "**c)** 180",
+   "rapida": "Cada número de arriba es el anterior por el número de abajo:",
+   "fuente": "Examen Ordinario 2023-II · P17"
+  },
+  {
+   "id": "ordinario-2023-II#18",
+   "tipo": "pregunta",
+   "frente": "Determine el número que falta.",
+   "reverso": "**e)** 36",
+   "rapida": "Centro $=$ (suma de las esquinas superiores) × (diferencia de las inferiores):",
+   "fuente": "Examen Ordinario 2023-II · P18",
+   "imagen": "img/ordinario-2023-II_q18.jpg"
+  },
+  {
+   "id": "ordinario-2023-II#19",
+   "tipo": "pregunta",
+   "frente": "¿Cuántos cuadriláteros hay en la siguiente figura?",
+   "reverso": "**a)** 35",
+   "rapida": "- Cabeza: columnas laterales $3+3$, fila inferior $4$ más, ojos y boca $3$ → 13.",
+   "fuente": "Examen Ordinario 2023-II · P19",
+   "imagen": "img/ordinario-2023-II_q19.jpg"
+  },
+  {
+   "id": "ordinario-2023-II#20",
+   "tipo": "pregunta",
+   "frente": "¿Con cuántos colores como mínimo se puede pintar la siguiente figura de modo que los cuadraditos vecinos tengan colores diferentes?",
+   "reverso": "**d)** 3",
+   "rapida": "Las filas están desfasadas (como ladrillos): cada cuadradito toca a dos de la fila de arriba que también se tocan entre sí. Se forman tríos de vecinos mutuos, así que se necesitan **3 colores**, y con 3 alcanza.",
+   "fuente": "Examen Ordinario 2023-II · P20",
+   "imagen": "img/ordinario-2023-II_q20.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#11",
+   "tipo": "pregunta",
+   "frente": "Un carpintero cobra 40 soles por dividir un tronco de árbol en 6 partes, dando cortes paralelos, ¿cuánto tendremos que pagarle si necesitamos que corte el árbol en 9 partes?",
+   "reverso": "**b)** S/ 64",
+   "rapida": "6 partes → 5 cortes → $40/5=8$ soles por corte.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P11"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#12",
+   "tipo": "pregunta",
+   "frente": "Victoria compró un terreno de forma pentagonal regular de lado 50 m y desea cercar con estacas de madera y alambre de púas. Si se van a poner dos hileras de alambre y las estacas a una distancia de 10 m entre una y otra, ¿cuántas estacas y qué cantidad de alambre se necesitarían?",
+   "reverso": "**a)** 25 – 500 m",
+   "rapida": "Perímetro: $5\\times50=250$ m. Como la figura es cerrada: estacas $=\\frac{250}{10}=25$.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P12"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#13",
+   "tipo": "pregunta",
+   "frente": "¿Cuántos palitos se deben quitar como mínimo en la siguiente figura para que queden cinco cuadrados iguales?",
+   "reverso": "**e)** 4",
+   "rapida": "La figura es una cuadrícula de $3\\times3$ (24 palitos). Se quitan los **4 palitos exteriores del medio** de cada lado.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P13",
+   "imagen": "img/cepre-intensivo-2023-1_q13.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#14",
+   "tipo": "pregunta",
+   "frente": "Calcule el valor que debe tomar «x» en: fila 1: 4, 12, 10, 6 · fila 2: 10, 3, 6, 7 · fila 3: 6, 8, x, 5",
+   "reverso": "**a)** 9",
+   "rapida": "En cada fila, la suma de las dos primeras columnas es igual a la de las dos últimas:",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P14"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#15",
+   "tipo": "pregunta",
+   "frente": "Halle «x + y» en:",
+   "reverso": "**d)** 91",
+   "rapida": "Abajo va la suma de los extremos y en el centro, la suma de cifras de ese resultado:",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P15",
+   "imagen": "img/cepre-intensivo-2023-1_q15.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#16",
+   "tipo": "pregunta",
+   "frente": "Calcule el valor que falta en:",
+   "reverso": "**e)** 13",
+   "rapida": "Se suman los números que están **dentro** del cuadrado y se resta el que está **fuera**:",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P16",
+   "imagen": "img/cepre-intensivo-2023-1_q16.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#17",
+   "tipo": "pregunta",
+   "frente": "Se define: [a] = 2a + 1 (operador cuadrado). Calcule «x» en [[x]] = 23.",
+   "reverso": "**b)** 5",
+   "rapida": "Primero se resuelve el cuadrado de afuera: $2[x]+1=23\\Rightarrow[x]=11$.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P17"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#18",
+   "tipo": "pregunta",
+   "frente": "Qué figura continúa en:",
+   "reverso": "**a)** Figura a",
+   "rapida": "- La figura alterna entre forma de **I** y de **H**, así que la siguiente es una **I**.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P18",
+   "imagen": "img/cepre-intensivo-2023-1_q18.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#19",
+   "tipo": "pregunta",
+   "frente": "Halle el número que falta en: 2 ; 3 ; 5 ; … ; 17",
+   "reverso": "**c)** 9",
+   "rapida": "Las diferencias se duplican: $+1,+2,+4,+8$:",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P19"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#20",
+   "tipo": "pregunta",
+   "frente": "Dada una progresión aritmética cuyo segundo y quinto término son 5 y 11 respectivamente, ¿cuál es el valor del término 1011?",
+   "reverso": "**e)** 2023",
+   "rapida": "$a_5-a_2=3r=6\\Rightarrow r=2$, $a_1=3$.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P20"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#11",
+   "tipo": "pregunta",
+   "frente": "Indique la figura que continúa en:",
+   "reverso": "**a)** Figura a",
+   "rapida": "Las 6 casillas forman un circuito: (centro) → (arriba) → (derecha) → (abajo der.) → (abajo centro) → (abajo izq.) → (centro).",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P11",
+   "imagen": "img/cepre-intensivo-2023-2_q11.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#12",
+   "tipo": "pregunta",
+   "frente": "En la secuencia de figuras, halle la figura 7.",
+   "reverso": "**c)** Figura c",
+   "rapida": "Recorriendo las casillas en espiral (1, 2, 3, 6, 9, 8, 7, 4, 5) el triángulo avanza $+1,+2,+3,\\dots$ posiciones:",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P12",
+   "imagen": "img/cepre-intensivo-2023-2_q12.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#13",
+   "tipo": "pregunta",
+   "frente": "¿Cuál de las siguientes figuras se arma con el modelo?",
+   "reverso": "**b)** Figura b",
+   "rapida": "Con H al frente: arriba ■, abajo ●, derecha ▲, atrás ◆ e izquierda vacía.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P13",
+   "imagen": "img/cepre-intensivo-2023-2_q13.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#14",
+   "tipo": "pregunta",
+   "frente": "Indique la figura que ocupa la posición del casillero UNH.",
+   "reverso": "**e)** Figura e",
+   "rapida": "En cada fila, la tercera figura es igual a la primera (fila 1: sombreado izq./der./izq.; fila 2: der./izq./der.). Entonces la tercera de la fila 3 es igual a la primera: estrella arriba-izquierda y círculo abajo-derecha → **e**.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P14",
+   "imagen": "img/cepre-intensivo-2023-2_q14.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#15",
+   "tipo": "pregunta",
+   "frente": "¿Cuál (es) de los siguientes gráficos se puede realizar de un solo trazo y sin levantar el lápiz?",
+   "reverso": "**c)** (III)",
+   "rapida": "Una figura se dibuja de un solo trazo si tiene **0 o 2 vértices impares** y es conexa. (I) tiene más de 2 vértices impares; (II) son letras separadas. Solo **(III)** cumple.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P15",
+   "imagen": "img/cepre-intensivo-2023-2_q15.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#16",
+   "tipo": "pregunta",
+   "frente": "¿Cuántos cuadriláteros hay en la figura?",
+   "reverso": "**a)** 7",
+   "rapida": "Se cuentan las regiones de 4 lados y las uniones de regiones vecinas que forman cuadriláteros: **7**. *(Clave según la prueba; conteo por verificar.)*",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P16",
+   "imagen": "img/cepre-intensivo-2023-2_q16.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#17",
+   "tipo": "pregunta",
+   "frente": "Halle el número de segmentos que hay en la siguiente figura:",
+   "reverso": "**e)** 54",
+   "rapida": "Se cuentan los puntos de cada recta y se usa $\\binom n2$:",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P17",
+   "imagen": "img/cepre-intensivo-2023-2_q17.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#18",
+   "tipo": "pregunta",
+   "frente": "¿Cuántos cubitos hay en el siguiente sólido?",
+   "reverso": "**e)** 56",
+   "rapida": "Se cuenta por columnas verticales (alturas 4, 3, 2, 1 escalonadas hacia adelante) y se suman: **56**. *(Clave según la prueba; conteo por verificar.)*",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P18",
+   "imagen": "img/cepre-intensivo-2023-2_q18.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#19",
+   "tipo": "pregunta",
+   "frente": "¿Cuántos cubitos como mínimo habrá que agregarlo al sólido, para formar un cubo compacto?",
+   "reverso": "**a)** 8",
+   "rapida": "La mayor arista mide 3 cubitos, así que el cubo compacto es $3^3=27$. El sólido tiene $9+6+4=19$ cubitos.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P19",
+   "imagen": "img/cepre-intensivo-2023-2_q19.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#20",
+   "tipo": "pregunta",
+   "frente": "En la figura se muestra un sistema formado por poleas. Si la polea «p» se mueve en sentido antihorario, ¿cuántas poleas se moverán en sentido horario?",
+   "reverso": "**e)** 6",
+   "rapida": "Faja abierta = **mismo** sentido; faja cruzada o contacto directo = sentido **contrario**.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P20",
+   "imagen": "img/cepre-intensivo-2023-2_q20.jpg"
+  },
+  {
+   "id": "especial-2022-I#24",
+   "tipo": "pregunta",
+   "frente": "¿Cuál de las alternativas corresponde al desarrollo del siguiente sólido?",
+   "reverso": "**d)** Figura d",
+   "rapida": "Al armar el desarrollo con el 6 al frente: izquierda 2, derecha 1, atrás 3, arriba 5 y abajo 4.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P24",
+   "imagen": "img/especial-2022-I_q24.jpg"
+  },
+  {
+   "id": "especial-2022-I#25",
+   "tipo": "pregunta",
+   "frente": "¿Cuántas caras tiene el siguiente sólido?",
+   "reverso": "**c)** 14",
+   "rapida": "Se cuentan por grupos: laterales izquierda y derecha (2), base (1), parte posterior (1), asiento: superior y frontal (2), cara interior del respaldo (1), parte superior del respaldo con la muesca (3), escalones del brazo (3), cara interior del brazo (1).",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P25",
+   "imagen": "img/especial-2022-I_q25.jpg"
+  },
+  {
+   "id": "especial-2022-I#26",
+   "tipo": "pregunta",
+   "frente": "¿Qué figura sigue?",
+   "reverso": "**c)** Figura c",
+   "rapida": "Cada símbolo gira por los brazos de la cruz:",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P26",
+   "imagen": "img/especial-2022-I_q26.jpg"
+  },
+  {
+   "id": "especial-2022-I#27",
+   "tipo": "pregunta",
+   "frente": "¿Cuál es la escalera más segura cuando se sube, si las escaleras se observan de costado y tienen la misma longitud?",
+   "reverso": "**d)** Escalera 2",
+   "rapida": "La inclinación segura es de unos $75^\\circ$ (regla 1:4: la base se separa de la pared ¼ de la altura). Una escalera muy tendida (3) resbala en la base, y la 1 queda poco inclinada. La **escalera 2** es la más cercana al ángulo seguro. *(Clave por verificar.)*",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P27",
+   "imagen": "img/especial-2022-I_q27.jpg"
+  },
+  {
+   "id": "especial-2022-I#28",
+   "tipo": "pregunta",
+   "frente": "En la figura, se tiene una sucesión de cubos iguales. ¿Cuántas caras del cubo 25 están en contacto con las demás?",
+   "reverso": "**d)** 4",
+   "rapida": "Según el orden de numeración, el cubo 25 está oculto en el interior y toca a 4 cubos vecinos (arriba, abajo y dos laterales). *(Clave según la prueba; por verificar.)*",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P28",
+   "imagen": "img/especial-2022-I_q28.jpg"
+  },
+  {
+   "id": "especial-2021-II#24",
+   "tipo": "pregunta",
+   "frente": "¿Qué arco soportaría más peso?",
+   "reverso": "**c)** A",
+   "rapida": "El **arco de medio punto (A)** reparte la carga por toda su curva hacia la base: es el que más soporta. El dintel recto (C) trabaja a flexión y es el más débil. *(Clave por verificar.)*",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P24",
+   "imagen": "img/especial-2021-II_q24.jpg"
+  },
+  {
+   "id": "especial-2021-II#25",
+   "tipo": "pregunta",
+   "frente": "¿Cuál(es) de las alternativas contiene la vista incorrecta?",
+   "reverso": "**e)** a y b",
+   "rapida": "Al comparar con el sólido, las vistas **a** y **b** no corresponden (no muestran correctamente la ranura y el plano inclinado). *(Clave según la prueba; por verificar.)*",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P25",
+   "imagen": "img/especial-2021-II_q25.jpg"
+  },
+  {
+   "id": "especial-2021-II#26",
+   "tipo": "pregunta",
+   "frente": "Indique la figura que continúa.",
+   "reverso": "**a)** Figura a",
+   "rapida": "- El cuadrado **sombreado** sube una casilla por la columna izquierda (fila 1 → 4 → 3 → 2) y vuelve a la **fila 1**.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P26",
+   "imagen": "img/especial-2021-II_q26.jpg"
+  },
+  {
+   "id": "especial-2021-II#27",
+   "tipo": "pregunta",
+   "frente": "Indique el número de caras del siguiente sólido.",
+   "reverso": "**a)** 10",
+   "rapida": "Es un prisma cuya base tiene forma de «U» (un polígono de 8 lados):",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P27",
+   "imagen": "img/especial-2021-II_q27.jpg"
+  },
+  {
+   "id": "especial-2021-II#28",
+   "tipo": "pregunta",
+   "frente": "¿Qué número continúa? 4; 4; 8; 24; 96; …",
+   "reverso": "**b)** 480",
+   "rapida": "Se multiplica sucesivamente por $\\times1,\\times2,\\times3,\\times4,\\times5$:",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P28"
+  }
+ ]
+}

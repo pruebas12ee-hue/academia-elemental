@@ -1,0 +1,475 @@
+{
+ "id": "especial-2022-I",
+ "titulo": "Examen Especial 2022-I (Canal A-B)",
+ "tipo": "Especial",
+ "fecha": "Sábado 13 de noviembre",
+ "canal": "A-B",
+ "fuente": "Canal_B.pdf, págs. 37-40",
+ "orden": 7,
+ "preguntas": [
+  {
+   "n": 1,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "¿Cuántos triángulos se contarán en la figura 50?",
+   "opciones": {
+    "a": "351",
+    "b": "121",
+    "c": "301",
+    "d": "251",
+    "e": "151"
+   },
+   "clave": "e",
+   "solucion": "Se cuentan los triángulos de las primeras figuras: 4, 7, 10, … (aumentan de 3 en 3):\n$$T_n=3n+1\\Rightarrow T_{50}=3(50)+1=151$$",
+   "puntua": true,
+   "imagen": "img/especial-2022-I_q01.jpg",
+   "id": "especial-2022-I#1"
+  },
+  {
+   "n": 2,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "En un examen de 50 preguntas, un estudiante gana 2 puntos por respuesta correcta pero pierde un punto por cada equivocación. ¿Cuántas preguntas respondió correctamente, si obtuvo 64 puntos y contestó todas las preguntas?",
+   "opciones": {
+    "a": "36",
+    "b": "32",
+    "c": "24",
+    "d": "38",
+    "e": "42"
+   },
+   "clave": "d",
+   "solucion": "Con $c$ correctas: $2c-(50-c)=64\\Rightarrow3c=114\\Rightarrow c=38$.",
+   "puntua": true,
+   "id": "especial-2022-I#2"
+  },
+  {
+   "n": 3,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Si el lado del cuadrado es 12 m, halle el área de la región sombreada.",
+   "opciones": {
+    "a": "36 m²",
+    "b": "72 m²",
+    "c": "144 m²",
+    "d": "108 m²",
+    "e": "120 m²"
+   },
+   "clave": "b",
+   "solucion": "Los trazos parten de vértices y puntos medios; cada región sombreada tiene una compañera sin sombrear de igual área (misma base y altura). Entonces la región sombreada es la **mitad** del cuadrado:\n$$\\frac{12^2}{2}=72\\text{ m}^2$$",
+   "puntua": true,
+   "imagen": "img/especial-2022-I_q03.jpg",
+   "id": "especial-2022-I#3"
+  },
+  {
+   "n": 4,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Identifique el antónimo de IMPUNIDAD.",
+   "opciones": {
+    "a": "interdicción",
+    "b": "sanción",
+    "c": "penitencia",
+    "d": "reproche",
+    "e": "afrenta"
+   },
+   "clave": "b",
+   "solucion": "Impunidad = falta de castigo. Su antónimo es **sanción** (castigo).",
+   "puntua": true,
+   "id": "especial-2022-I#4"
+  },
+  {
+   "n": 5,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Analogía. SIDA : SANGRE ::",
+   "opciones": {
+    "a": "cáncer : cigarrillo",
+    "b": "cólera : cebiche",
+    "c": "sordera : mudo",
+    "d": "rabia : saliva",
+    "e": "resfrío : virus"
+   },
+   "clave": "d",
+   "solucion": "Relación **enfermedad : medio de contagio**. El SIDA se transmite por la sangre y la **rabia por la saliva**.",
+   "puntua": true,
+   "id": "especial-2022-I#5"
+  },
+  {
+   "n": 6,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "En el siguiente texto poético de Garcilaso de la Vega, ¿qué sentido tiene la palabra «nieve»? «Coged de vuestra alegre primavera / el dulce fruto antes que el tiempo / airado cubra de nieve la hermosa cumbre».",
+   "opciones": {
+    "a": "senectud",
+    "b": "decadencia",
+    "c": "juventud",
+    "d": "hielo",
+    "e": "frialdad"
+   },
+   "clave": "a",
+   "solucion": "La «primavera» es la juventud y la «nieve» sobre la cumbre (la cabeza) son las canas: la **vejez (senectud)**.",
+   "puntua": true,
+   "id": "especial-2022-I#6"
+  },
+  {
+   "n": 7,
+   "curso": "Tecnologías Computacionales",
+   "enunciado": "Es una aplicación que nos permite interactuar utilizando videoconferencia",
+   "opciones": {
+    "a": "Word",
+    "b": "Excel",
+    "c": "Google Drive",
+    "d": "Zoom",
+    "e": "Power Point"
+   },
+   "clave": "d",
+   "solucion": "**Zoom** es una plataforma de videoconferencias.",
+   "puntua": true,
+   "id": "especial-2022-I#7"
+  },
+  {
+   "n": 8,
+   "curso": "Aritmética",
+   "enunciado": "Si: $\\overline{(a-2)\\,b\\,(c-2)\\,(b+1)\\,(a+2)\\,(6-a)}$ es un numeral capicúa. Calcule: $a+b+c$.",
+   "opciones": {
+    "a": "17",
+    "b": "18",
+    "c": "19",
+    "d": "20",
+    "e": "21"
+   },
+   "clave": "c",
+   "solucion": "En un capicúa, las cifras equidistantes son iguales:\n- $a-2=6-a\\Rightarrow a=4$\n- $b=a+2=6$\n- $c-2=b+1=7\\Rightarrow c=9$\n$$a+b+c=19$$",
+   "puntua": true,
+   "id": "especial-2022-I#8"
+  },
+  {
+   "n": 9,
+   "curso": "Álgebra",
+   "enunciado": "Determinar: $(a+b+c)$, sabiendo que el polinomio $P(x)=3x^2+ax-5+bx^2-11x+c$ es idénticamente nulo.",
+   "opciones": {
+    "a": "12",
+    "b": "13",
+    "c": "14",
+    "d": "15",
+    "e": "16"
+   },
+   "clave": "b",
+   "solucion": "$P(x)=(3+b)x^2+(a-11)x+(c-5)\\equiv0$:\n$b=-3$, $a=11$, $c=5$ → $a+b+c=13$.",
+   "puntua": true,
+   "id": "especial-2022-I#9"
+  },
+  {
+   "n": 10,
+   "curso": "Geometría",
+   "enunciado": "Calcule el valor de «x».",
+   "opciones": {
+    "a": "14",
+    "b": "15",
+    "c": "16",
+    "d": "17",
+    "e": "18"
+   },
+   "clave": "a",
+   "solucion": "Teorema de las cuerdas: $(7a)(10)=(5a)(x)\\Rightarrow x=14$.",
+   "puntua": true,
+   "imagen": "img/especial-2022-I_q10.jpg",
+   "id": "especial-2022-I#10"
+  },
+  {
+   "n": 11,
+   "curso": "Trigonometría",
+   "enunciado": "De la figura determine la longitud de «x».",
+   "opciones": {
+    "a": "7",
+    "b": "8",
+    "c": "9",
+    "d": "10",
+    "e": "11"
+   },
+   "clave": "c",
+   "solucion": "El ángulo de abajo a la derecha es $\\theta$ (complemento de $90^\\circ-\\theta$).\nEn el triángulo pequeño: $\\sin\\theta=\\frac23$. En el grande: $\\sin\\theta=\\frac6x$.\n$$\\frac6x=\\frac23\\Rightarrow x=9$$",
+   "puntua": true,
+   "imagen": "img/especial-2022-I_q11.jpg",
+   "id": "especial-2022-I#11"
+  },
+  {
+   "n": 12,
+   "curso": "Estadística y Probabilidades",
+   "enunciado": "La tabla muestra el resultado de una encuesta de tallas de zapatos que utilizan los estudiantes de una institución educativa: talla 32→2, 33→1, 34→5, 35→10, 36→7, 37→6, 38→2, 39→3. ¿A cuántos estudiantes se les encuestó y cuál es la talla más usada?",
+   "opciones": {
+    "a": "36 - 34",
+    "b": "35 - 35",
+    "c": "36 - 36",
+    "d": "35 - 36",
+    "e": "36 - 35"
+   },
+   "clave": "e",
+   "solucion": "Total: $2+1+5+10+7+6+2+3=36$. La moda (frecuencia 10) es la talla **35**.",
+   "puntua": true,
+   "id": "especial-2022-I#12"
+  },
+  {
+   "n": 13,
+   "curso": "Lenguaje",
+   "enunciado": "¿En qué oración se ha utilizado correctamente la tilde especial?",
+   "opciones": {
+    "a": "Estudió, más no aprobó el examen.",
+    "b": "El obrero gana entre 20 ó 30 soles diarios.",
+    "c": "María solicita un té con naranja.",
+    "d": "Gracias a éste conseguimos todo.",
+    "e": "Mi amigo, él de traje azul, es militar."
+   },
+   "clave": "c",
+   "solucion": "**Té** (infusión) lleva tilde diacrítica. a: «mas» (pero) va sin tilde; b: «o» entre cifras ya no se tilda; d: «este» no se tilda; e: «el de traje azul» es artículo, sin tilde.",
+   "puntua": true,
+   "id": "especial-2022-I#13"
+  },
+  {
+   "n": 14,
+   "curso": "Física",
+   "enunciado": "La gráfica x–t mostrada indica el movimiento de un móvil, halle el valor de su velocidad.",
+   "opciones": {
+    "a": "6 km/h",
+    "b": "5 km/h",
+    "c": "4 km/h",
+    "d": "3 km/h",
+    "e": "2 km/h"
+   },
+   "clave": "e",
+   "solucion": "Pendiente de la gráfica posición-tiempo:\n$$v=\\frac{18-2}{8-0}=2\\text{ km/h}$$",
+   "puntua": true,
+   "imagen": "img/especial-2022-I_q14.jpg",
+   "id": "especial-2022-I#14"
+  },
+  {
+   "n": 15,
+   "curso": "Química",
+   "enunciado": "¿Cuál de las siguientes soluciones puede ser separada sus componentes mediante destilación simple?",
+   "opciones": {
+    "a": "petróleo",
+    "b": "ácido muriático",
+    "c": "aire",
+    "d": "latón",
+    "e": "alcohol y agua"
+   },
+   "clave": "e",
+   "solucion": "Alcohol y agua son líquidos miscibles con puntos de ebullición distintos (78 °C y 100 °C): se separan por **destilación**. El petróleo requiere destilación fraccionada; el aire, licuación.",
+   "puntua": true,
+   "id": "especial-2022-I#15"
+  },
+  {
+   "n": 16,
+   "curso": "Biología",
+   "enunciado": "Base nitrogenada pirimidina presente en el ácido ribonucleico (ARN).",
+   "opciones": {
+    "a": "adenina",
+    "b": "uracilo",
+    "c": "prolina",
+    "d": "guanina",
+    "e": "serina"
+   },
+   "clave": "b",
+   "solucion": "Pirimidinas: C, T, U. El **uracilo** es exclusivo del ARN. (A y G son purinas; prolina y serina son aminoácidos.)",
+   "puntua": true,
+   "id": "especial-2022-I#16"
+  },
+  {
+   "n": 17,
+   "curso": "Ecología",
+   "enunciado": "El papel o rol que desempeña una población en el ecosistema se denomina:",
+   "opciones": {
+    "a": "habitat",
+    "b": "nicho ecológico",
+    "c": "biotipo",
+    "d": "ecotipo",
+    "e": "holotipo"
+   },
+   "clave": "b",
+   "solucion": "El **nicho ecológico** es la función o «profesión»; el hábitat es la «dirección».",
+   "puntua": true,
+   "id": "especial-2022-I#17"
+  },
+  {
+   "n": 18,
+   "curso": "Cívica",
+   "enunciado": "Una de las funciones del Congreso de la República es ________.",
+   "opciones": {
+    "a": "fiscalizar y elaborar leyes",
+    "b": "recaudar los tributos",
+    "c": "administrar justicia",
+    "d": "elaborar el presupuesto de la república",
+    "e": "ejecutar obras públicas"
+   },
+   "clave": "a",
+   "solucion": "El Congreso **legisla y fiscaliza**. El presupuesto lo elabora el Ejecutivo (el Congreso lo aprueba).",
+   "puntua": true,
+   "id": "especial-2022-I#18"
+  },
+  {
+   "n": 19,
+   "curso": "Sicología",
+   "enunciado": "La habilidad socioemocional, que consiste en comunicarnos de forma clara y respetuosa, es la(el) ________.",
+   "opciones": {
+    "a": "asertividad",
+    "b": "autoestima",
+    "c": "empatía",
+    "d": "autoconcepto",
+    "e": "escucha activa"
+   },
+   "clave": "a",
+   "solucion": "La **asertividad** es expresar ideas y sentimientos con claridad y respeto.",
+   "puntua": true,
+   "id": "especial-2022-I#19"
+  },
+  {
+   "n": 20,
+   "curso": "Filosofía",
+   "enunciado": "La doctrina filosófica que problematiza el origen y evolución del hombre, es la ________.",
+   "opciones": {
+    "a": "axiología",
+    "b": "antropología filosófica",
+    "c": "epistemología",
+    "d": "ontología",
+    "e": "gnoseología"
+   },
+   "clave": "b",
+   "solucion": "El problema del **hombre** es propio de la **antropología filosófica**.",
+   "puntua": true,
+   "id": "especial-2022-I#20"
+  },
+  {
+   "n": 21,
+   "curso": "Geografía",
+   "enunciado": "La premisa «produce y consume los recursos sin afectar a las futuras generaciones», hace alusión al concepto de ________.",
+   "opciones": {
+    "a": "consumismo",
+    "b": "desarrollo sostenible",
+    "c": "productividad",
+    "d": "producción",
+    "e": "economía"
+   },
+   "clave": "b",
+   "solucion": "Es la definición del **desarrollo sostenible** (Informe Brundtland, 1987).",
+   "puntua": true,
+   "id": "especial-2022-I#21"
+  },
+  {
+   "n": 22,
+   "curso": "Economía",
+   "enunciado": "El precio del dólar sube porque ________.",
+   "opciones": {
+    "a": "hay abundancia de dólares en el mercado",
+    "b": "no hay dólares en el mercado",
+    "c": "hay algunos dólares en el mercado",
+    "d": "hay un exceso de dólares en el mercado",
+    "e": "hay escasez de dólares en el mercado"
+   },
+   "clave": "e",
+   "solucion": "Si la oferta de dólares baja respecto a su demanda (**escasez**), su precio sube.",
+   "puntua": true,
+   "id": "especial-2022-I#22"
+  },
+  {
+   "n": 23,
+   "curso": "Historia",
+   "enunciado": "El plan Inca orientó las reformas que desarrolló el gobierno de ________.",
+   "opciones": {
+    "a": "Víctor Raúl Haya de la Torre",
+    "b": "Fernando Belaunde Terry",
+    "c": "Juan Velasco Alvarado",
+    "d": "Francisco Morales Bermúdez",
+    "e": "Alan García Pérez"
+   },
+   "clave": "c",
+   "solucion": "El **Plan Inca** fue el programa del Gobierno Revolucionario de **Juan Velasco Alvarado** (1968-1975).",
+   "puntua": true,
+   "id": "especial-2022-I#23"
+  },
+  {
+   "n": 24,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuál de las alternativas corresponde al desarrollo del siguiente sólido?",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "d",
+   "solucion": "Al armar el desarrollo con el 6 al frente: izquierda 2, derecha 1, atrás 3, arriba 5 y abajo 4.\nPares opuestos: 2–1, 6–3 y 5–4. Con **5 arriba y 6 al frente, a la derecha va el 1** → alternativa **d**.\n*(b muestra el 2 a la derecha, que corresponde a la imagen en espejo. Clave por verificar en el original.)*",
+   "puntua": true,
+   "imagen": "img/especial-2022-I_q24.jpg",
+   "id": "especial-2022-I#24",
+   "verificar": true
+  },
+  {
+   "n": 25,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuántas caras tiene el siguiente sólido?",
+   "opciones": {
+    "a": "12",
+    "b": "13",
+    "c": "14",
+    "d": "15",
+    "e": "16"
+   },
+   "clave": "c",
+   "solucion": "Se cuentan por grupos: laterales izquierda y derecha (2), base (1), parte posterior (1), asiento: superior y frontal (2), cara interior del respaldo (1), parte superior del respaldo con la muesca (3), escalones del brazo (3), cara interior del brazo (1).\nTotal: **14**. *(Conteo por verificar con la figura original.)*",
+   "puntua": true,
+   "imagen": "img/especial-2022-I_q25.jpg",
+   "id": "especial-2022-I#25",
+   "verificar": true
+  },
+  {
+   "n": 26,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Qué figura sigue?",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "c",
+   "solucion": "Cada símbolo gira por los brazos de la cruz:\n- ○ y △ giran en sentido **antihorario** (○: arriba → izq. → abajo → **der.**; △: abajo → der. → arriba → **izq.**).\n- × y □ giran en sentido **horario** (×: izq. → arriba → der. → **abajo**; □: der. → abajo → izq. → **arriba**).\nResultado: □ arriba, △ izquierda, ○ derecha, × abajo → **c**.",
+   "puntua": true,
+   "imagen": "img/especial-2022-I_q26.jpg",
+   "id": "especial-2022-I#26"
+  },
+  {
+   "n": 27,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuál es la escalera más segura cuando se sube, si las escaleras se observan de costado y tienen la misma longitud?",
+   "opciones": {
+    "a": "Escalera 1 y 3",
+    "b": "Escalera 2 y 3",
+    "c": "Escalera 1",
+    "d": "Escalera 2",
+    "e": "Escalera 3"
+   },
+   "clave": "d",
+   "solucion": "La inclinación segura es de unos $75^\\circ$ (regla 1:4: la base se separa de la pared ¼ de la altura). Una escalera muy tendida (3) resbala en la base, y la 1 queda poco inclinada. La **escalera 2** es la más cercana al ángulo seguro. *(Clave por verificar.)*",
+   "puntua": true,
+   "imagen": "img/especial-2022-I_q27.jpg",
+   "id": "especial-2022-I#27",
+   "verificar": true
+  },
+  {
+   "n": 28,
+   "curso": "Sicotécnico",
+   "enunciado": "En la figura, se tiene una sucesión de cubos iguales. ¿Cuántas caras del cubo 25 están en contacto con las demás?",
+   "opciones": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4",
+    "e": "5"
+   },
+   "clave": "d",
+   "solucion": "Según el orden de numeración, el cubo 25 está oculto en el interior y toca a 4 cubos vecinos (arriba, abajo y dos laterales). *(Clave según la prueba; por verificar.)*",
+   "puntua": true,
+   "imagen": "img/especial-2022-I_q28.jpg",
+   "id": "especial-2022-I#28",
+   "verificar": true
+  }
+ ],
+ "total": 28,
+ "puntuables": 28
+}

@@ -1,0 +1,923 @@
+{
+ "id": "ordinario-2024-I",
+ "titulo": "Examen Ordinario 2024-I",
+ "tipo": "Ordinario",
+ "fecha": "Domingo 27 de agosto",
+ "canal": "B",
+ "fuente": "Canal_B.pdf, págs. 13-18",
+ "orden": 3,
+ "preguntas": [
+  {
+   "n": 1,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Si: ◇1 $=1+2\\times3$; ◇2 $=2\\times3+4$; ◇3 $=3+4\\times5$; ◇4 $=4\\times5+6$; … Halle: ◇15 + ◇20.",
+   "opciones": {
+    "a": "969",
+    "b": "692",
+    "c": "729",
+    "d": "927",
+    "e": "1032"
+   },
+   "clave": "c",
+   "solucion": "Si $n$ es impar: $n+(n+1)(n+2)$. Si $n$ es par: $n(n+1)+(n+2)$.\n◇15 $=15+16\\cdot17=287$; ◇20 $=20\\cdot21+22=442$.\n$$287+442=729$$",
+   "puntua": true,
+   "id": "ordinario-2024-I#1"
+  },
+  {
+   "n": 2,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "A partir del siguiente esquema de raíz cuadrada, halle el valor del radicando.",
+   "opciones": {
+    "a": "250",
+    "b": "350",
+    "c": "450",
+    "d": "240",
+    "e": "145"
+   },
+   "clave": "d",
+   "solucion": "La raíz es $\\overline{a5}$ y el residuo final es 15. En el segundo paso se resta $(2a\\cdot10+5)\\cdot5=100a+25$:\n$$\\overline{14*}-(100a+25)=15\\Rightarrow \\overline{14*}=100a+40\\Rightarrow a=1,\\;\\overline{14*}=140$$\nPrimer paso: $d_1-1^2=1\\Rightarrow d_1=2$. Radicando $=240$. Comprobación: $\\sqrt{240}=15$, residuo $240-225=15$ ✓.",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q02.jpg",
+   "id": "ordinario-2024-I#2"
+  },
+  {
+   "n": 3,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Cuando Juan nació, yo tenía la edad que Mario tiene, que a su vez es la edad que Juan tenía cuando Mario nació. Dentro de 8 años, yo tendré el doble de la edad que tenía cuando Mario nació, ¿cuántos años tiene Mario?",
+   "opciones": {
+    "a": "4",
+    "b": "8",
+    "c": "6",
+    "d": "10",
+    "e": "12"
+   },
+   "clave": "b",
+   "solucion": "Edades actuales: yo $Y$, Juan $J$, Mario $M$.\n- Cuando Mario nació, Juan tenía $M$: $J=2M$.\n- Cuando Juan nació, yo tenía $M$: $Y=J+M=3M$.\n- $Y+8=2(Y-M)\\Rightarrow 3M+8=4M\\Rightarrow M=8$.",
+   "puntua": true,
+   "id": "ordinario-2024-I#3"
+  },
+  {
+   "n": 4,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Usando las fichas de ajedrez como pesas: una de 1 kg, otra de 3 kg y una más de 9 kg, ¿cuántos objetos de pesos diferentes se pueden pesar como máximo, utilizando una balanza de dos platillos, si los objetos y pesas se pueden colocar en cualquier platillo?",
+   "opciones": {
+    "a": "3",
+    "b": "6",
+    "c": "9",
+    "d": "13",
+    "e": "12"
+   },
+   "clave": "d",
+   "solucion": "Cada pesa puede ir en el platillo opuesto (+), en el mismo del objeto (−) o no usarse (0): sistema ternario balanceado.\nCon 1, 3 y 9 se pesan todos los enteros de 1 a $1+3+9=13$ kg → **13** pesos distintos.",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q04.jpg",
+   "id": "ordinario-2024-I#4"
+  },
+  {
+   "n": 5,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "En el rectángulo ABCD, $\\overline{BC}=3u$ y $\\overline{BF}=1u$, halle el área sombreada.",
+   "opciones": {
+    "a": "12 u²",
+    "b": "15 u²",
+    "c": "14 u²",
+    "d": "12,5 u²",
+    "e": "13,5 u²"
+   },
+   "clave": "e",
+   "solucion": "En la figura $\\angle DFC=90^\\circ$. Sea $AF=x$; los triángulos rectángulos DAF y FBC son semejantes:\n$$\\frac{AF}{AD}=\\frac{BC}{BF}\\Rightarrow\\frac{x}{3}=\\frac31\\Rightarrow x=9$$\nÁrea sombreada (triángulo AFD) $=\\frac{9\\cdot3}{2}=13{,}5\\,u^2$.",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q05.jpg",
+   "id": "ordinario-2024-I#5"
+  },
+  {
+   "n": 6,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Si: $15^2=225$; $35^2=1225$; $55^2=3025$, calcule: $9875^2$.",
+   "opciones": {
+    "a": "$\\overline{(988\\times989)25}$",
+    "b": "$\\overline{(984\\times985)25}$",
+    "c": "$\\overline{(987\\times988)25}$",
+    "d": "$\\overline{(987\\times985)75}$",
+    "e": "$\\overline{(875\\times876)25}$"
+   },
+   "clave": "c",
+   "solucion": "$(\\overline{n5})^2=\\overline{n(n+1)\\,25}$. Con $n=987$:\n$$9875^2=\\overline{(987\\times988)25}$$",
+   "puntua": true,
+   "id": "ordinario-2024-I#6"
+  },
+  {
+   "n": 7,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "¿Qué relación semántica existe entre las palabras subrayadas? – El dolor de mi *columna* es insoportable. – La *columna* de ese edificio debe reforzarse.",
+   "opciones": {
+    "a": "sinonimia",
+    "b": "homonimia",
+    "c": "paronimia",
+    "d": "polisemia",
+    "e": "antonimia"
+   },
+   "clave": "d",
+   "solucion": "Es la misma palabra con significados relacionados (soporte del cuerpo / soporte del edificio): **polisemia**.",
+   "puntua": true,
+   "id": "ordinario-2024-I#7"
+  },
+  {
+   "n": 8,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Señale el par de antónimos gramaticales.",
+   "opciones": {
+    "a": "padre - hijo",
+    "b": "varón - mujer",
+    "c": "frío - caliente",
+    "d": "mesa - silla",
+    "e": "normal - anormal"
+   },
+   "clave": "e",
+   "solucion": "El antónimo **gramatical** se forma con prefijo: a- + normal = **anormal**. (frío-caliente es antónimo léxico.)",
+   "puntua": true,
+   "id": "ordinario-2024-I#8"
+  },
+  {
+   "n": 9,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "CORROSIÓN : METAL ::",
+   "opciones": {
+    "a": "erosión : roca",
+    "b": "agua : humedad",
+    "c": "distracción : fiesta",
+    "d": "desgaste : uso",
+    "e": "fatiga : trabajo"
+   },
+   "clave": "a",
+   "solucion": "Relación **proceso de deterioro : material que se desgasta**. La corrosión desgasta el metal y la **erosión desgasta la roca**.",
+   "puntua": true,
+   "id": "ordinario-2024-I#9"
+  },
+  {
+   "n": 10,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "El motivo ________ faltó es incierto. ________ presenta su descargo, su ________ será trágico.",
+   "opciones": {
+    "a": "porque – Sino - sino",
+    "b": "porque – Si no - sino",
+    "c": "por que – Sino – si no",
+    "d": "por que – Si no - sino",
+    "e": "por que – Si no – si no"
+   },
+   "clave": "d",
+   "solucion": "«El motivo **por que** (por el cual) faltó…»; «**Si no** (condicional) presenta su descargo, su **sino** (destino) será trágico».",
+   "puntua": true,
+   "id": "ordinario-2024-I#10"
+  },
+  {
+   "n": 11,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Señala a qué tipo de referencia textual corresponde la palabra subrayada: «*Le* diré hoy mismo a Luisa todas estas cosas».",
+   "opciones": {
+    "a": "catáfora",
+    "b": "anáfora",
+    "c": "elipsis",
+    "d": "diexis de persona",
+    "e": "sustitución léxica"
+   },
+   "clave": "a",
+   "solucion": "«Le» **anticipa** a un referente que aparece después (Luisa): es **catáfora**.",
+   "puntua": true,
+   "id": "ordinario-2024-I#11"
+  },
+  {
+   "n": 12,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Eliminación de oraciones: (I) Martín Chambi representa a uno de los más altos exponentes de la fotografía peruana. (II) Sus fotos son de una rara belleza y nos demuestran una vez más el arte mágico del lente. (III) Supo captar con mucha sensibilidad la riqueza de los paisajes y monumentos. (IV) Asimismo las vivencias del pueblo en sus diversas manifestaciones. (V) Chambi es natural de Coata, Puno.",
+   "opciones": {
+    "a": "II",
+    "b": "IV",
+    "c": "III",
+    "d": "V",
+    "e": "I"
+   },
+   "clave": "d",
+   "solucion": "El tema es la **obra fotográfica** de Chambi. La oración V es un dato biográfico que no habla de su fotografía: se elimina.",
+   "puntua": true,
+   "id": "ordinario-2024-I#12"
+  },
+  {
+   "n": 13,
+   "curso": "Tecnologías Computacionales",
+   "enunciado": "Es una sigla que se refiere a un curso masivo abierto en línea.",
+   "opciones": {
+    "a": "MOOC",
+    "b": "Chamilo",
+    "c": "YouTube",
+    "d": "Classroom",
+    "e": "Moodle"
+   },
+   "clave": "a",
+   "solucion": "**MOOC** = *Massive Open Online Course* (curso en línea masivo y abierto).",
+   "puntua": true,
+   "id": "ordinario-2024-I#13"
+  },
+  {
+   "n": 14,
+   "curso": "Tecnologías Computacionales",
+   "enunciado": "El origen de las redes sociales en internet se remonta al año 1995, cuando Randy Conrads crea el sitio web classmates.com (social networking service) para mantener y asistir a sus antiguos compañeros de clases. Luego, dos años más tarde en 1997, cuando aparece sixdegrees.com (seis grados.com) se genera en realidad el primer sitio de redes sociales, tal y como lo conocemos hoy. No es una de las principales redes sociales que tiene mayor presencia en la web actual.",
+   "opciones": {
+    "a": "Facebook",
+    "b": "WhatsApp",
+    "c": "Instagram",
+    "d": "Twitter",
+    "e": "Google"
+   },
+   "clave": "e",
+   "solucion": "**Google** es un buscador (motor de búsqueda), no una red social.",
+   "puntua": true,
+   "id": "ordinario-2024-I#14"
+  },
+  {
+   "n": 15,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Qué número continúa? $\\frac{\\sqrt2}{2};\\frac23;\\frac{\\sqrt6}{5};\\frac{2\\sqrt2}{7};\\dots$",
+   "opciones": {
+    "a": "$\\frac{\\sqrt{13}}{11}$",
+    "b": "$\\frac{\\sqrt{11}}{9}$",
+    "c": "$\\frac{\\sqrt{10}}{11}$",
+    "d": "$\\frac{\\sqrt{10}}{9}$",
+    "e": "$\\frac{\\sqrt{11}}{11}$"
+   },
+   "clave": "c",
+   "solucion": "Se reescribe: $\\frac{\\sqrt2}{2},\\frac{\\sqrt4}{3},\\frac{\\sqrt6}{5},\\frac{\\sqrt8}{7},\\dots$\nLos numeradores son $\\sqrt{\\text{pares}}$ y los denominadores, números primos. El siguiente término es $\\frac{\\sqrt{10}}{11}$.",
+   "puntua": true,
+   "id": "ordinario-2024-I#15"
+  },
+  {
+   "n": 16,
+   "curso": "Sicotécnico",
+   "enunciado": "Halle el valor de «x». 285 (49) 125 · 926 (4) 357 · 763 (x) 231",
+   "opciones": {
+    "a": "25",
+    "b": "121",
+    "c": "64",
+    "d": "81",
+    "e": "100"
+   },
+   "clave": "e",
+   "solucion": "(suma de cifras de la izquierda − suma de cifras de la derecha)²:\n$(15-8)^2=49$ ✓, $(17-15)^2=4$ ✓.\n$$x=(16-6)^2=100$$",
+   "puntua": true,
+   "id": "ordinario-2024-I#16"
+  },
+  {
+   "n": 17,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Qué número falta?",
+   "opciones": {
+    "a": "16",
+    "b": "17",
+    "c": "15",
+    "d": "18",
+    "e": "20"
+   },
+   "clave": "b",
+   "solucion": "Centro = (suma de esquinas inferiores) − (suma de esquinas superiores):\n$(13+8)-(6+5)=10$ ✓; $(12+6)-(4+3)=11$ ✓.\n$$x=(25+11)-(16+3)=17$$",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q17.jpg",
+   "id": "ordinario-2024-I#17"
+  },
+  {
+   "n": 18,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuántos triángulos hay en la siguiente figura?",
+   "opciones": {
+    "a": "15",
+    "b": "12",
+    "c": "13",
+    "d": "14",
+    "e": "11"
+   },
+   "clave": "c",
+   "solucion": "Dentro del triángulo grande:\n- Con los dos lados mayores y una horizontal o la base: 3.\n- Con un lado mayor, una diagonal interior y una horizontal o la base: 4.\n- Con las dos diagonales interiores (vértice abajo) y una horizontal: 2.\n- Triángulo pequeño central (vértice arriba): 1.\n- Con una diagonal, un trazo pequeño y la horizontal superior: 2.\n\nSon 12, más el triángulo de la derecha (dentro del paralelogramo): **13**. *(Conteo por verificar con la figura original.)*",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q18.jpg",
+   "id": "ordinario-2024-I#18",
+   "verificar": true
+  },
+  {
+   "n": 19,
+   "curso": "Sicotécnico",
+   "enunciado": "Un joven postulante al examen de admisión 2024-I se encuentra en la excasa rosada y quiere ir a rendir su examen que se realizará en la ciudad universitaria de Paturpampa, ¿de cuántas maneras podrá llegar a su destino según la figura dada (sin retroceder)?",
+   "opciones": {
+    "a": "10",
+    "b": "13",
+    "c": "9",
+    "d": "15",
+    "e": "12"
+   },
+   "clave": "d",
+   "solucion": "- De la excasa al cruce hay **3** caminos.\n- Del cruce a la salida del bloque: 1 camino por la parte inferior; por arriba, en cada uno de los 2 tramos superiores se elige la línea media o la superior: $2\\times2=4$. En total **5**.\nPor el principio de multiplicación: $3\\times5=15$.",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q19.jpg",
+   "id": "ordinario-2024-I#19"
+  },
+  {
+   "n": 20,
+   "curso": "Sicotécnico",
+   "enunciado": "Margarita, Rosa, Azucena y Violeta son cuatro chicas que reciben de sus enamorados un ramo de flores cada una, y que de casualidad concuerdan con sus nombres, aunque ninguna recibió de acuerdo al suyo. Se sabe, que el ramo de rosas lo recibió Azucena; pero ni Rosa ni Violeta recibieron las azucenas, entonces Violeta recibió ________.",
+   "opciones": {
+    "a": "rosas",
+    "b": "azucenas",
+    "c": "violetas",
+    "d": "margaritas",
+    "e": "claveles"
+   },
+   "clave": "d",
+   "solucion": "Azucena → rosas. Las azucenas no son para Rosa ni Violeta (ni para Azucena), así que van a **Margarita**.\nQuedan violetas y margaritas para Rosa y Violeta. Violeta no puede recibir violetas → **margaritas**.",
+   "puntua": true,
+   "id": "ordinario-2024-I#20"
+  },
+  {
+   "n": 21,
+   "curso": "Aritmética",
+   "enunciado": "Calcule el valor de «M»: $M=(0{,}5)^{-(0{,}25)^{(4^{-0{,}5}-1)}}$",
+   "opciones": {
+    "a": "4",
+    "b": "$\\sqrt2$",
+    "c": "$\\frac12$",
+    "d": "2",
+    "e": "$\\frac1{\\sqrt2}$"
+   },
+   "clave": "a",
+   "solucion": "$4^{-0{,}5}=\\frac12\\Rightarrow \\frac12-1=-\\frac12$.\n$(0{,}25)^{-1/2}=\\left(\\frac14\\right)^{-1/2}=2$.\n$$M=(0{,}5)^{-2}=\\left(\\tfrac12\\right)^{-2}=4$$",
+   "puntua": true,
+   "id": "ordinario-2024-I#21"
+  },
+  {
+   "n": 22,
+   "curso": "Aritmética",
+   "enunciado": "Dado los conjuntos U, A, B y C, ¿cuál de las operaciones representa la región sombreada?",
+   "opciones": {
+    "a": "[A − (B ∪ C)] − (B ∩ C)",
+    "b": "[(B ∪ C) − A] ∪ (B ∩ C)",
+    "c": "[(B ∪ C) − B] ∪ (A ∩ B)",
+    "d": "[A − (B ∪ C)] ∪ [(B ∩ C) − A]",
+    "e": "[A − (B ∩ C)] ∪ [A − (B ∪ C)]"
+   },
+   "clave": "d",
+   "solucion": "Están sombreadas dos zonas: la parte de A que no está en B ni en C, $A-(B\\cup C)$, y la parte común de B y C que no está en A, $(B\\cap C)-A$. Su unión es la alternativa **d**.",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q22.jpg",
+   "id": "ordinario-2024-I#22"
+  },
+  {
+   "n": 23,
+   "curso": "Álgebra",
+   "enunciado": "Calcule el conjunto solución de la siguiente inecuación: $\\dfrac{(x^2+x-2)(x^2+x+1)}{x+1}\\ge0$",
+   "opciones": {
+    "a": "$]-2,-1[\\,\\cup\\,]1,+\\infty[$",
+    "b": "$]-2,1[\\,\\cup\\,[2,+\\infty[$",
+    "c": "$[-2,-1[\\,\\cup\\,[1,+\\infty[$",
+    "d": "$[-2,1[\\,\\cup\\,[2,+\\infty[$",
+    "e": "$[-2,1]\\cup[2;+\\infty[$"
+   },
+   "clave": "c",
+   "solucion": "$x^2+x+1>0$ siempre (discriminante negativo), así que se puede simplificar:\n$$\\frac{(x+2)(x-1)}{x+1}\\ge0,\\quad x\\ne-1$$\nPuntos críticos $-2,-1,1$; signos: $(-)\\,[-2]\\,(+)\\,(-1)\\,(-)\\,[1]\\,(+)$.\n$$C.S.=[-2,-1[\\;\\cup\\;[1,+\\infty[$$",
+   "puntua": true,
+   "id": "ordinario-2024-I#23"
+  },
+  {
+   "n": 24,
+   "curso": "Álgebra",
+   "enunciado": "Dados los polinomios $p(x)=x^2+x-3$, $q(x)=-x-2$ y $r(x)=x^3-x^2-x-1$, calcule la suma de los coeficientes del polinomio que resulta al multiplicar los tres polinomios $p(x)q(x)r(x)$.",
+   "opciones": {
+    "a": "−5",
+    "b": "5",
+    "c": "−4",
+    "d": "−6",
+    "e": "0"
+   },
+   "clave": "d",
+   "solucion": "Suma de coeficientes $=P(1)$:\n$$p(1)\\,q(1)\\,r(1)=(-1)(-3)(-2)=-6$$",
+   "puntua": true,
+   "id": "ordinario-2024-I#24"
+  },
+  {
+   "n": 25,
+   "curso": "Geometría",
+   "enunciado": "En la figura dada: $\\overline{BC}\\parallel\\overline{AD}$; calcule «α» y «β» respectivamente. (Ángulos: A = 70°, B = β, C = 2α − 5°, D = α + 5°)",
+   "opciones": {
+    "a": "90° y 60°",
+    "b": "100° y 60°",
+    "c": "110° y 60°",
+    "d": "120° y 60°",
+    "e": "130° y 60°"
+   },
+   "clave": "c",
+   "solucion": "En un trapecio, los ángulos de un mismo lado no paralelo suman $180^\\circ$:\n$\\beta+70^\\circ=180^\\circ\\Rightarrow\\beta=110^\\circ$; $(2\\alpha-5^\\circ)+(\\alpha+5^\\circ)=180^\\circ\\Rightarrow\\alpha=60^\\circ$.\nLas alternativas escriben «110° y 60°» (β y α) → **c**.",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q25.jpg",
+   "id": "ordinario-2024-I#25"
+  },
+  {
+   "n": 26,
+   "curso": "Trigonometría",
+   "enunciado": "Calcule el valor de «M»: $M=\\left[\\dfrac{\\tan225^\\circ-\\cot315^\\circ}{\\csc450^\\circ+\\cos720^\\circ}\\right]^{\\sec442^\\circ}$",
+   "opciones": {
+    "a": "2",
+    "b": "0",
+    "c": "1/2",
+    "d": "1",
+    "e": "−2"
+   },
+   "clave": "d",
+   "solucion": "$\\tan225^\\circ=1$, $\\cot315^\\circ=-1$ → numerador $=2$.\n$\\csc450^\\circ=\\csc90^\\circ=1$, $\\cos720^\\circ=1$ → denominador $=2$.\n$$M=1^{\\sec442^\\circ}=1$$",
+   "puntua": true,
+   "id": "ordinario-2024-I#26"
+  },
+  {
+   "n": 27,
+   "curso": "Estadística y Probabilidades",
+   "enunciado": "En relación al experimento aleatorio de lanzar un dado y observar el lado superior, se define los siguientes eventos: I. A: sale un número 6, A = {6}; II. B: se obtiene un número par, B = {2, 4, 6}; III. C: se obtiene un número mayor que 3, C = {4, 5, 6}; IV. D: se obtiene un número mayor que 7, D = ∅; V. E: se obtiene un número menor que 7, E = {1, 2, 3, 4, 5, 6}. Determine, cuáles son verdaderos (V) y falsos (F).",
+   "opciones": {
+    "a": "FFFFF",
+    "b": "VVVVV",
+    "c": "VVFVV",
+    "d": "VVVFF",
+    "e": "VVVVF"
+   },
+   "clave": "b",
+   "solucion": "Todos los conjuntos están bien escritos: D es imposible (∅) y E es el evento seguro. **VVVVV**.",
+   "puntua": true,
+   "id": "ordinario-2024-I#27"
+  },
+  {
+   "n": 28,
+   "curso": "Lenguaje",
+   "enunciado": "Señale la alternativa en donde el monosílabo *si* debe llevar tilde.",
+   "opciones": {
+    "a": "Te llamaré si tengo buenas noticias.",
+    "b": "Solo pensaba en si y en nadie más.",
+    "c": "Si me ayudas en todo, te pagaré.",
+    "d": "Nadie sabe si hizo la tarea.",
+    "e": "La canción se toca en si menor."
+   },
+   "clave": "b",
+   "solucion": "«En **sí**» es pronombre personal reflexivo y lleva tilde diacrítica. En las otras es conjunción o nota musical.",
+   "puntua": true,
+   "id": "ordinario-2024-I#28"
+  },
+  {
+   "n": 29,
+   "curso": "Lenguaje",
+   "enunciado": "Marque la opción que presenta verbo impersonal.",
+   "opciones": {
+    "a": "Se alquila cabinas toda la noche.",
+    "b": "Ha salido tarde del hogar.",
+    "c": "No están diciendo la verdad.",
+    "d": "Él vendió todas sus pertenencias.",
+    "e": "Atendimos a todos los invitados."
+   },
+   "clave": "a",
+   "solucion": "Oración impersonal con «**se**»: no tiene sujeto y el verbo va en singular.",
+   "puntua": true,
+   "id": "ordinario-2024-I#29"
+  },
+  {
+   "n": 30,
+   "curso": "Lenguaje",
+   "enunciado": "Identifique la oración que presenta objeto directo.",
+   "opciones": {
+    "a": "Los albañiles descansan en el patio de la casa.",
+    "b": "Ruth golpeó la puerta de tu habitación.",
+    "c": "Los borrachitos caminan por toda la plaza.",
+    "d": "Noelia está feliz en su nuevo hogar.",
+    "e": "La lluvia caía incesantemente."
+   },
+   "clave": "b",
+   "solucion": "«Golpeó» es transitivo: ¿qué golpeó? → **la puerta de tu habitación** (OD; se puede cambiar por «la golpeó»).",
+   "puntua": true,
+   "id": "ordinario-2024-I#30"
+  },
+  {
+   "n": 31,
+   "curso": "Literatura",
+   "enunciado": "Identifique la figura literaria que se ha empleado en los siguientes versos: «Para que los leas con tus ojos grises, / para que los cantes con tu clara voz, / para que llenen de emoción tu pecho, / hice mis versos yo».",
+   "opciones": {
+    "a": "epífora",
+    "b": "antítesis",
+    "c": "metáfora",
+    "d": "anáfora",
+    "e": "epíteto"
+   },
+   "clave": "d",
+   "solucion": "Se repite «**para que**» al inicio de varios versos: **anáfora** (Bécquer).",
+   "puntua": true,
+   "id": "ordinario-2024-I#31"
+  },
+  {
+   "n": 32,
+   "curso": "Literatura",
+   "enunciado": "Jean Valjean, condenado por haber robado un pan para sus sobrinos, estuvo en la cárcel muchos años, había quedado libre y buscaba un albergue. Nadie le abría las puertas por sus antecedentes, hasta que alguien le indicó la casa del padre Myriel. Lo narrado anteriormente se encuentra en la obra ________.",
+   "opciones": {
+    "a": "Cartas desde mi celda",
+    "b": "El conde de Montecristo",
+    "c": "Los miserables",
+    "d": "Fausto",
+    "e": "Ivanhoe"
+   },
+   "clave": "c",
+   "solucion": "Jean Valjean y monseñor Myriel son personajes de ***Los miserables*** de Victor Hugo.",
+   "puntua": true,
+   "id": "ordinario-2024-I#32"
+  },
+  {
+   "n": 33,
+   "curso": "Física",
+   "enunciado": "Una máquina térmica, trabajando con un rendimiento de 50%, absorbe 300 cal de una fuente de calor en cada ciclo y desprende una cantidad Q de calor hacia un sumidero a la temperatura de 250 K. Halle Q y la temperatura de la fuente de calor.",
+   "opciones": {
+    "a": "130 cal; 300 K",
+    "b": "140 cal; 400 K",
+    "c": "150 cal; 500 K",
+    "d": "160 cal; 500 K",
+    "e": "170 cal; 500 K"
+   },
+   "clave": "c",
+   "solucion": "$W=\\eta Q_1=0{,}5(300)=150$ cal $\\Rightarrow Q_2=300-150=150$ cal.\nMáquina ideal: $\\eta=1-\\frac{T_2}{T_1}\\Rightarrow0{,}5=1-\\frac{250}{T_1}\\Rightarrow T_1=500$ K.",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q33.jpg",
+   "id": "ordinario-2024-I#33"
+  },
+  {
+   "n": 34,
+   "curso": "Química",
+   "enunciado": "Balancee la siguiente reacción química y sume los coeficientes: $HNO_3+Cl_2\\rightarrow HClO_3+NO_2+H_2O$",
+   "opciones": {
+    "a": "20",
+    "b": "27",
+    "c": "25",
+    "d": "26",
+    "e": "24"
+   },
+   "clave": "b",
+   "solucion": "Redox: $N^{+5}\\to N^{+4}$ (gana 1 e⁻); $Cl_2^{0}\\to 2Cl^{+5}$ (pierde 10 e⁻).\n$$10\\,HNO_3+1\\,Cl_2\\rightarrow 2\\,HClO_3+10\\,NO_2+4\\,H_2O$$\nComprobación: H: $10=2+8$ ✓; O: $30=6+20+4$ ✓. Suma $=10+1+2+10+4=27$.",
+   "puntua": true,
+   "id": "ordinario-2024-I#34"
+  },
+  {
+   "n": 35,
+   "curso": "Biología",
+   "enunciado": "Es una clase de gusano que pertenece a Filum platelmintos, así mismo es carente del sistema digestivo. ¿A cuál de las alternativas corresponde el enunciado anterior?",
+   "opciones": {
+    "a": "céstodes",
+    "b": "turbelaria",
+    "c": "trematodos",
+    "d": "hidrozoos",
+    "e": "antozoos"
+   },
+   "clave": "a",
+   "solucion": "Los **céstodos** (tenias) no tienen sistema digestivo: absorben los nutrientes a través del tegumento.",
+   "puntua": true,
+   "id": "ordinario-2024-I#35"
+  },
+  {
+   "n": 36,
+   "curso": "Biología",
+   "enunciado": "Sus hifas presentan tabiques perforados que permiten la circulación del citoplasma, ¿a cuál de los hongos corresponde?",
+   "opciones": {
+    "a": "quitridiomicetos",
+    "b": "basidiomicetos",
+    "c": "ascomicetos",
+    "d": "deutromicetos",
+    "e": "zigomicetos"
+   },
+   "clave": "c",
+   "solucion": "Los **ascomicetos** tienen hifas tabicadas con poros simples por donde fluye el citoplasma. *(Los basidiomicetos tienen doliporo.)*",
+   "puntua": true,
+   "id": "ordinario-2024-I#36"
+  },
+  {
+   "n": 37,
+   "curso": "Ecología",
+   "enunciado": "¿Cuáles son los gases que, en contacto con el vapor de agua, al ocurrir la reacción química, produce la lluvia ácida?",
+   "opciones": {
+    "a": "cloro molecular y flúor",
+    "b": "óxido de carbono y cloro molecular",
+    "c": "metano y propano",
+    "d": "propano y butano",
+    "e": "óxido de azufre y nitrógeno"
+   },
+   "clave": "e",
+   "solucion": "$SO_x$ y $NO_x$ + agua → ácidos sulfúrico y nítrico (**lluvia ácida**).",
+   "puntua": true,
+   "id": "ordinario-2024-I#37"
+  },
+  {
+   "n": 38,
+   "curso": "Cívica",
+   "enunciado": "La violación de los derechos humanos se produce cuando el Estado, a través de sus funcionarios o representantes realizan acción o cometen omisión que vulnera los derechos fundamentales de los ciudadanos. Entonces, ________.",
+   "opciones": {
+    "a": "si es agente estatal, comete delito y violación de los derechos",
+    "b": "si no es agente del Estado, comete corrupción",
+    "c": "si es agente del Estado, es un acto no ético",
+    "d": "si es agente del Estado, es infracción",
+    "e": "si no es agente estatal, es violación de los derechos"
+   },
+   "clave": "a",
+   "solucion": "Solo un **agente del Estado** viola derechos humanos (además de cometer delito). Si lo hace un particular, es un delito común.",
+   "puntua": true,
+   "id": "ordinario-2024-I#38"
+  },
+  {
+   "n": 39,
+   "curso": "Cívica",
+   "enunciado": "Para preservar, garantizar el ejercicio pleno y la vigilancia de los derechos humanos se establecieron los (las) ________.",
+   "opciones": {
+    "a": "mecanismos de participación ciudadana",
+    "b": "elecciones libres",
+    "c": "garantías constitucionales",
+    "d": "golpes de Estado",
+    "e": "dictaduras"
+   },
+   "clave": "c",
+   "solucion": "Las **garantías constitucionales** (hábeas corpus, amparo, etc., art. 200) protegen los derechos.",
+   "puntua": true,
+   "id": "ordinario-2024-I#39"
+  },
+  {
+   "n": 40,
+   "curso": "Sicología",
+   "enunciado": "Cuando el sicólogo registra las conductas de un estudiante, está haciendo uso del método ________ porque permite ________.",
+   "opciones": {
+    "a": "introspectivo – una mayor comprensión de la conducta",
+    "b": "sicométrico – observar indirectamente la conducta",
+    "c": "experimental – establecer relaciones de causa – efecto",
+    "d": "extrospectivo – recolectar datos directos sobre la conducta",
+    "e": "subjetivo – realizar un análisis profundo de la conducta"
+   },
+   "clave": "d",
+   "solucion": "Observar y registrar la conducta de otro es el método **extrospectivo** (observación), que recoge datos directos.",
+   "puntua": true,
+   "id": "ordinario-2024-I#40"
+  },
+  {
+   "n": 41,
+   "curso": "Sicología",
+   "enunciado": "En el momento de desarrollar el examen, haces uso de la memoria ________ porque permite ________.",
+   "opciones": {
+    "a": "sensorial – encontrar la respuesta",
+    "b": "semántica – almacenar información para luego resolver",
+    "c": "a largo plazo – evocar conocimientos",
+    "d": "a corto plazo – operar los problemas matemáticos",
+    "e": "episódica – dilucidar el sentido de las preguntas"
+   },
+   "clave": "c",
+   "solucion": "En el examen se **evocan** (recuperan) conocimientos guardados en la **memoria a largo plazo**.",
+   "puntua": true,
+   "id": "ordinario-2024-I#41"
+  },
+  {
+   "n": 42,
+   "curso": "Filosofía",
+   "enunciado": "Para Inmanuel Kant «la racionalidad es exclusiva del hombre». Una pregunta que responde a esta concepción racionalista es, ________.",
+   "opciones": {
+    "a": "¿qué me cabe esperar?",
+    "b": "¿qué es el hombre?",
+    "c": "¿cómo debo obrar?",
+    "d": "¿qué puedo conocer?",
+    "e": "¿qué es la belleza?"
+   },
+   "clave": "b",
+   "solucion": "Las tres preguntas de Kant (¿qué puedo conocer?, ¿qué debo hacer?, ¿qué me cabe esperar?) se resumen en la pregunta antropológica **¿qué es el hombre?**, que define al hombre como ser racional.",
+   "puntua": true,
+   "id": "ordinario-2024-I#42"
+  },
+  {
+   "n": 43,
+   "curso": "Filosofía",
+   "enunciado": "Sobre la cuestión del origen el hombre, se plantea «que es producto de los cambios permanentes que ocurren en su entorno y en él mismo»; esto significa que el hombre es un(a) ________.",
+   "opciones": {
+    "a": "producto de la evolución de la materia",
+    "b": "realidad espiritual",
+    "c": "signo indescifrable",
+    "d": "ser sui generis",
+    "e": "ser histórico"
+   },
+   "clave": "a",
+   "solucion": "Explicar el **origen** del hombre por cambios permanentes en él y en su entorno es la tesis evolucionista y materialista: el hombre es **producto de la evolución de la materia**.",
+   "puntua": true,
+   "id": "ordinario-2024-I#43"
+  },
+  {
+   "n": 44,
+   "curso": "Geografía",
+   "enunciado": "El gráfico representa el campo magnético de la Tierra que protege del plasma solar (viento solar); se activa por ________ y es más intenso en los planetas de mayor rotación.",
+   "opciones": {
+    "a": "efecto rotacional",
+    "b": "efecto Coriolis",
+    "c": "efecto Foucault",
+    "d": "efecto traslacional",
+    "e": "distribución de energía solar"
+   },
+   "clave": "a",
+   "solucion": "El campo magnético se genera por el **efecto dínamo** del núcleo, ligado a la **rotación** del planeta (efecto rotacional).",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q44.jpg",
+   "id": "ordinario-2024-I#44"
+  },
+  {
+   "n": 45,
+   "curso": "Geografía",
+   "enunciado": "Si en Oslo (30° E) son las 3 horas (3 a.m.) del día lunes, ¿qué hora y día se registrará en Huancavelica (75° W)?",
+   "opciones": {
+    "a": "18 h - lunes",
+    "b": "20 h - lunes",
+    "c": "7 h - domingo",
+    "d": "20 h - domingo",
+    "e": "18 h - domingo"
+   },
+   "clave": "d",
+   "solucion": "Diferencia de longitud: $30^\\circ+75^\\circ=105^\\circ\\Rightarrow \\frac{105}{15}=7$ h.\nHuancavelica está al oeste, así que tiene **menos** hora: 3 h (lunes) − 7 h = **20 h del domingo**.",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q45.jpg",
+   "id": "ordinario-2024-I#45"
+  },
+  {
+   "n": 46,
+   "curso": "Geografía",
+   "enunciado": "Dentro de las principales geoformas de la costa, tenemos a ________ que son depresiones donde afloran aguas subterráneas y se desarrolla flora y fauna típica de humedales.",
+   "opciones": {
+    "a": "las salinas",
+    "b": "las albúferas",
+    "c": "las pampas",
+    "d": "los tablazos",
+    "e": "los valles costeños"
+   },
+   "clave": "b",
+   "solucion": "Las **albúferas** (p. ej., Medio Mundo, Villa) son lagunas costeras alimentadas por filtraciones, con fauna de humedal. Los tablazos son terrazas marinas elevadas.",
+   "puntua": true,
+   "id": "ordinario-2024-I#46"
+  },
+  {
+   "n": 47,
+   "curso": "Economía",
+   "enunciado": "El gráfico representa el instrumento que muestra la distribución desigual de los ingresos de una sociedad, a esto se denomina ________.",
+   "opciones": {
+    "a": "curva de Lafter",
+    "b": "Ley de Say",
+    "c": "índice de Gini",
+    "d": "curva de Engel",
+    "e": "curva de Lorenz"
+   },
+   "clave": "e",
+   "solucion": "El gráfico de % acumulado de población vs. % de ingresos, junto a la línea de igualdad, es la **curva de Lorenz**. (El índice de Gini es un número que se calcula a partir de ella.)",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q47.jpg",
+   "id": "ordinario-2024-I#47"
+  },
+  {
+   "n": 48,
+   "curso": "Economía",
+   "enunciado": "Es aquella fase del ciclo económico, en donde se manifiesta la existencia de sobreproducción, quiebra masiva de empresas, paro forzoso, etc.",
+   "opciones": {
+    "a": "recesión",
+    "b": "recuperación",
+    "c": "depresión",
+    "d": "crisis",
+    "e": "apogeo"
+   },
+   "clave": "d",
+   "solucion": "La **crisis** es el punto de quiebre: hay sobreproducción, quiebras y desempleo.",
+   "puntua": true,
+   "id": "ordinario-2024-I#48"
+  },
+  {
+   "n": 49,
+   "curso": "Historia",
+   "enunciado": "Señale la fuente histórica antropológica de la cultura popular.",
+   "opciones": {
+    "a": "Himno Nacional",
+    "b": "Sacsayhuaman",
+    "c": "danza de las tijeras",
+    "d": "crónicas",
+    "e": "restos del hombre de Lauricocha"
+   },
+   "clave": "c",
+   "solucion": "Las danzas y costumbres vivas son fuentes **etnográficas** (antropológicas) de la cultura popular. Sacsayhuamán y Lauricocha son fuentes arqueológicas; las crónicas, escritas.",
+   "puntua": true,
+   "id": "ordinario-2024-I#49"
+  },
+  {
+   "n": 50,
+   "curso": "Historia",
+   "enunciado": "En el siglo XVII se visualiza los potentes estados monárquicos de: I Francia, II Gran Bretaña, III Portugal, IV Sacro Imperio, ¿cuál es la relación correcta?",
+   "opciones": {
+    "a": "I D - II A - III D - IV B",
+    "b": "I C - II A - III E - IV B",
+    "c": "I C - II A - III B - IV D",
+    "d": "I D - II A - III B - IV E",
+    "e": "I D - II A - III C - IV B"
+   },
+   "clave": "b",
+   "solucion": "En el mapa: A = Gran Bretaña, B = Sacro Imperio, C = Francia, D = España, E = Portugal. → **IC - IIA - IIIE - IVB**.",
+   "puntua": true,
+   "imagen": "img/ordinario-2024-I_q50.jpg",
+   "id": "ordinario-2024-I#50"
+  },
+  {
+   "n": 51,
+   "curso": "Arte y Cultura",
+   "enunciado": "¿Es considerada por la UNESCO, patrimonio cultural inmaterial de la humanidad?",
+   "opciones": {
+    "a": "el baile de los negritos",
+    "b": "la trilla",
+    "c": "la danza de las tijeras",
+    "d": "el carnaval lirqueño",
+    "e": "el toril"
+   },
+   "clave": "c",
+   "solucion": "La **danza de las tijeras** fue inscrita por la UNESCO en 2010.",
+   "puntua": true,
+   "id": "ordinario-2024-I#51"
+  },
+  {
+   "n": 52,
+   "curso": "Inglés",
+   "enunciado": "La traducción correcta de la frase «I usually play with my sister and some friends».",
+   "opciones": {
+    "a": "Yo usualmente juego con mi hermana y muchos amigos.",
+    "b": "Yo usualmente juego con mi hermana y algunos amigos.",
+    "c": "Yo siempre juego con mi prima y algunos amigos.",
+    "d": "Yo normalmente juego con mi hermana y pocos amigos.",
+    "e": "Yo usualmente juego con mi sobrina y algunos amigos."
+   },
+   "clave": "b",
+   "solucion": "*usually* = usualmente; *sister* = hermana; *some friends* = **algunos** amigos.",
+   "puntua": true,
+   "id": "ordinario-2024-I#52"
+  },
+  {
+   "n": 53,
+   "curso": "Quechua",
+   "enunciado": "La traducción correcta de la oración «*Kay ayas ukupachapi sapa tuta qaparin*».",
+   "opciones": {
+    "a": "Esta difunta llora todos los días.",
+    "b": "Este alma implora sus gritos todos los días.",
+    "c": "Este cadáver grita bajo tierra todas las noches.",
+    "d": "El esqueleto baila todas las noches.",
+    "e": "Los espíritus bailan todas las noches."
+   },
+   "clave": "c",
+   "solucion": "*Kay* = este; *aya* = cadáver; *ukupachapi* = bajo tierra; *sapa tuta* = cada noche; *qaparin* = grita.",
+   "puntua": true,
+   "id": "ordinario-2024-I#53"
+  },
+  {
+   "n": 54,
+   "curso": "Educación Física",
+   "enunciado": "La altura de la red de voleibol en los juegos masculino y femenino son ________.",
+   "opciones": {
+    "a": "2,43 m y 2,24 m",
+    "b": "2,4 m para ambos",
+    "c": "2,5 m y 2,0 m",
+    "d": "1,8 m y 1,5 m",
+    "e": "2,45 m y 2,15 m"
+   },
+   "clave": "a",
+   "solucion": "Reglamento FIVB: varones **2,43 m**, mujeres **2,24 m**.",
+   "puntua": true,
+   "id": "ordinario-2024-I#54"
+  },
+  {
+   "n": 55,
+   "curso": "Educación para el Trabajo",
+   "enunciado": "Considerando el análisis FODA de un proyecto que consiste en brindar servicios de gimnasio, ¿cuál de las siguientes alternativas corresponde a una fortaleza?",
+   "opciones": {
+    "a": "Ausencia de gimnasios con infraestructura moderna en la zona.",
+    "b": "Personal capacitado y con experiencia para brindar entrenamiento físico y asesoría nutricional.",
+    "c": "Ingreso de competidores que ofrecen servicios similares y que cuenten con una fuerte presencia de su marca en el mercado.",
+    "d": "Flexibilidad temporal para contratar temporalmente operarios.",
+    "e": "Demanda de gimnasios en la localidad."
+   },
+   "clave": "b",
+   "solucion": "Una fortaleza es **interna y positiva**: personal capacitado. (a y e son oportunidades; c es una amenaza.)",
+   "puntua": true,
+   "id": "ordinario-2024-I#55"
+  },
+  {
+   "n": 56,
+   "curso": "Vocación Profesional",
+   "enunciado": "Cuando elegiste la carrera a la cual postulas, visualizaste el ámbito laboral donde te desempeñarás, sobre todo algo muy necesario e importante, te dará la satisfacción que buscas y por último analizaste, ¿cómo será un antes, durante y después de terminar la carrera?",
+   "opciones": {
+    "a": "totalmente de acuerdo",
+    "b": "de acuerdo",
+    "c": "ni de acuerdo, ni desacuerdo",
+    "d": "en desacuerdo",
+    "e": "totalmente en desacuerdo"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "ordinario-2024-I#56"
+  }
+ ],
+ "total": 56,
+ "puntuables": 55
+}

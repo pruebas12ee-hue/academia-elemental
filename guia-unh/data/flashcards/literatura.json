@@ -1,0 +1,175 @@
+{
+ "curso": "Literatura",
+ "tarjetas": [
+  {
+   "id": "literatura-c1",
+   "tipo": "concepto",
+   "frente": "Anáfora",
+   "reverso": "Repetir palabras al inicio de versos («Para que… / para que…»)."
+  },
+  {
+   "id": "literatura-c2",
+   "tipo": "concepto",
+   "frente": "Símil",
+   "reverso": "Comparación con nexo «como»."
+  },
+  {
+   "id": "literatura-c3",
+   "tipo": "concepto",
+   "frente": "Prosopografía / etopeya",
+   "reverso": "Prosopografía: rasgos físicos. Etopeya: rasgos morales."
+  },
+  {
+   "id": "literatura-c4",
+   "tipo": "concepto",
+   "frente": "Eguren",
+   "reverso": "Simbolismo peruano (*Simbólicas*)."
+  },
+  {
+   "id": "literatura-c5",
+   "tipo": "concepto",
+   "frente": "Lazarillo de Tormes",
+   "reverso": "Novela picaresca, narrador en primera persona."
+  },
+  {
+   "id": "literatura-c6",
+   "tipo": "concepto",
+   "frente": "Primeras manifestaciones literarias de la Conquista",
+   "reverso": "Las **coplas**."
+  },
+  {
+   "id": "literatura-c7",
+   "tipo": "concepto",
+   "frente": "Neoclasicismo",
+   "reverso": "Predominio de la razón (s. XVIII)."
+  },
+  {
+   "id": "cepre-2024-II-1#28",
+   "tipo": "pregunta",
+   "frente": "El «autosacramental» corresponde al género ________.",
+   "reverso": "**e)** dramático",
+   "rapida": "El auto sacramental es una pieza teatral religiosa (en un acto): pertenece al género **dramático**.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P28"
+  },
+  {
+   "id": "cepre-2024-II-1#29",
+   "tipo": "pregunta",
+   "frente": "¿Qué figura literaria presentan los siguientes versos? «Se apagaron los faroles / y se encendieron los grillos».",
+   "reverso": "**d)** antítesis",
+   "rapida": "Se contraponen ideas opuestas (**apagaron / encendieron**) en estructuras paralelas: **antítesis** (García Lorca).",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P29"
+  },
+  {
+   "id": "cepre-2024-II-1#30",
+   "tipo": "pregunta",
+   "frente": "«Me moriré en París con aguacero, / un día del cual tengo ya el recuerdo. / Me moriré en París y no me corro». Este fragmento pertenece a ________.",
+   "reverso": "**b)** Vallejo",
+   "rapida": "Es «Piedra negra sobre una piedra blanca» de **César Vallejo** (*Poemas humanos*).",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P30"
+  },
+  {
+   "id": "cepre-2024-II-2#28",
+   "tipo": "pregunta",
+   "frente": "¿En qué corriente literaria se ubica José María Eguren?",
+   "reverso": "**e)** Simbolismo",
+   "rapida": "Eguren (*Simbólicas*, 1911) es el gran poeta del **simbolismo** peruano.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P28"
+  },
+  {
+   "id": "cepre-2024-II-2#29",
+   "tipo": "pregunta",
+   "frente": "Identifique el tema central de Fuenteovejuna de Lope de Vega.",
+   "reverso": "**c)** el honor villano",
+   "rapida": "El pueblo de Fuenteovejuna se rebela contra el Comendador que ultraja su dignidad: el tema es el **honor villano** (la honra de los campesinos).",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P29"
+  },
+  {
+   "id": "cepre-2024-II-2#30",
+   "tipo": "pregunta",
+   "frente": "El poema del Mio Cid constituye ________ cuyo estilo presenta un carácter ________.",
+   "reverso": "**b)** un poema épico - nacionalista",
+   "rapida": "El *Cantar de Mio Cid* es un poema **épico** (cantar de gesta) realista que exalta al héroe castellano: carácter **nacionalista**. No es fantástico.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P30"
+  },
+  {
+   "id": "ordinario-2024-I#31",
+   "tipo": "pregunta",
+   "frente": "Identifique la figura literaria que se ha empleado en los siguientes versos: «Para que los leas con tus ojos grises, / para que los cantes con tu clara voz, / para que llenen de emoción tu pecho, / hice mis versos yo».",
+   "reverso": "**d)** anáfora",
+   "rapida": "Se repite «**para que**» al inicio de varios versos: **anáfora** (Bécquer).",
+   "fuente": "Examen Ordinario 2024-I · P31"
+  },
+  {
+   "id": "ordinario-2024-I#32",
+   "tipo": "pregunta",
+   "frente": "Jean Valjean, condenado por haber robado un pan para sus sobrinos, estuvo en la cárcel muchos años, había quedado libre y buscaba un albergue. Nadie le abría las puertas por sus antecedentes, hasta que alguien le indicó la casa del padre Myriel. Lo narrado anteriormente se encuentra en la obra ________.",
+   "reverso": "**c)** Los miserables",
+   "rapida": "Jean Valjean y monseñor Myriel son personajes de ***Los miserables*** de Victor Hugo.",
+   "fuente": "Examen Ordinario 2024-I · P32"
+  },
+  {
+   "id": "ordinario-2023-II#31",
+   "tipo": "pregunta",
+   "frente": "En la Odisea, ¿en qué aventura Ulises se encuentra con el adivino Tiresias?",
+   "reverso": "**a)** en el descenso al Hades",
+   "rapida": "Por consejo de Circe, Ulises **desciende al Hades** (canto XI) para consultar al adivino Tiresias.",
+   "fuente": "Examen Ordinario 2023-II · P31"
+  },
+  {
+   "id": "ordinario-2023-II#32",
+   "tipo": "pregunta",
+   "frente": "Lazarillo de Tormes es ________ que presenta ________.",
+   "reverso": "**c)** una novela - narrador en primera persona",
+   "rapida": "Es una **novela** picaresca narrada por Lázaro en **primera persona** (autobiografía ficticia).",
+   "fuente": "Examen Ordinario 2023-II · P32"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#28",
+   "tipo": "pregunta",
+   "frente": "Señale el tipo de descripción que se basa en la apariencia o rasgos externos de la persona o de un animal.",
+   "reverso": "**b)** prosopografía",
+   "rapida": "**Prosopografía**: descripción física. (Etopeya: rasgos morales; retrato: ambas.)",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P28"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#29",
+   "tipo": "pregunta",
+   "frente": "Identifique el tipo de narrador que conoce todas las acciones pasadas, presentes y futuras de todos los personajes.",
+   "reverso": "**a)** narrador omnisciente",
+   "rapida": "El narrador **omnisciente** lo sabe todo: hechos, pensamientos, pasado y futuro.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P29"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#30",
+   "tipo": "pregunta",
+   "frente": "¿Qué figura literaria identificas en «Tu ardiente fuego es como frío hielo de tu alma»?",
+   "reverso": "**e)** símil",
+   "rapida": "Compara dos elementos con el nexo «**como**»: es un **símil** (comparación).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P30"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#28",
+   "tipo": "pregunta",
+   "frente": "Las primeras manifestaciones literarias durante la invasión española se llamaron ________.",
+   "reverso": "**c)** coplas",
+   "rapida": "Las **coplas** de los soldados de Pizarro (p. ej., «Pues señor gobernador, mírelo bien por entero…», 1527) son las primeras manifestaciones literarias de la Conquista.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P28"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#29",
+   "tipo": "pregunta",
+   "frente": "La literatura que da a conocer la explotación, los abusos, la usurpación de tierras, en un mundo andino, agreste y vasto, se denomina ________.",
+   "reverso": "**d)** indigenismo",
+   "rapida": "El **indigenismo** (Alegría, Arguedas, López Albújar) denuncia la explotación del indígena.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P29"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#30",
+   "tipo": "pregunta",
+   "frente": "La literatura que se caracteriza por el predominio de la racionalidad (razón) pertenece a la escuela ________.",
+   "reverso": "**d)** neoclásica",
+   "rapida": "El **neoclasicismo** (s. XVIII, Ilustración) privilegia la razón.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P30"
+  }
+ ]
+}

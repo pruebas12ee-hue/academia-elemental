@@ -1,0 +1,92 @@
+{
+ "examenes": [
+  {
+   "id": "cepre-2024-II-1",
+   "titulo": "Primer Examen CEPRE Ciclo Regular 2024-II",
+   "tipo": "CEPRE",
+   "fecha": "Domingo 22 de octubre",
+   "canal": "B",
+   "total": 65,
+   "puntuables": 55,
+   "archivo": "data/examenes/cepre-2024-II-1.json",
+   "orden": 1
+  },
+  {
+   "id": "cepre-2024-II-2",
+   "titulo": "II Examen CEPRE Ciclo Regular 2024-II",
+   "tipo": "CEPRE",
+   "fecha": "Domingo 26 de noviembre",
+   "canal": "B",
+   "total": 55,
+   "puntuables": 55,
+   "archivo": "data/examenes/cepre-2024-II-2.json",
+   "orden": 2
+  },
+  {
+   "id": "ordinario-2024-I",
+   "titulo": "Examen Ordinario 2024-I",
+   "tipo": "Ordinario",
+   "fecha": "Domingo 27 de agosto",
+   "canal": "B",
+   "total": 56,
+   "puntuables": 55,
+   "archivo": "data/examenes/ordinario-2024-I.json",
+   "orden": 3
+  },
+  {
+   "id": "ordinario-2023-II",
+   "titulo": "Examen Ordinario 2023-II",
+   "tipo": "Ordinario",
+   "fecha": "Domingo 12 de marzo",
+   "canal": "B",
+   "total": 55,
+   "puntuables": 55,
+   "archivo": "data/examenes/ordinario-2023-II.json",
+   "orden": 4
+  },
+  {
+   "id": "cepre-intensivo-2023-1",
+   "titulo": "I Examen CEPRE Ciclo Intensivo 2023",
+   "tipo": "CEPRE",
+   "fecha": "Domingo 05 de febrero",
+   "canal": "B",
+   "total": 57,
+   "puntuables": 55,
+   "archivo": "data/examenes/cepre-intensivo-2023-1.json",
+   "orden": 5
+  },
+  {
+   "id": "cepre-intensivo-2023-2",
+   "titulo": "Segundo Examen CEPRE Ciclo Intensivo 2023",
+   "tipo": "CEPRE",
+   "fecha": "Domingo 05 de marzo",
+   "canal": "B",
+   "total": 55,
+   "puntuables": 55,
+   "archivo": "data/examenes/cepre-intensivo-2023-2.json",
+   "orden": 6
+  },
+  {
+   "id": "especial-2022-I",
+   "titulo": "Examen Especial 2022-I (Canal A-B)",
+   "tipo": "Especial",
+   "fecha": "Sábado 13 de noviembre",
+   "canal": "A-B",
+   "total": 28,
+   "puntuables": 28,
+   "archivo": "data/examenes/especial-2022-I.json",
+   "orden": 7
+  },
+  {
+   "id": "especial-2021-II",
+   "titulo": "Examen Especial 2021-II (Canal A y B)",
+   "tipo": "Especial",
+   "fecha": "Viernes 9 de abril",
+   "canal": "A-B",
+   "total": 28,
+   "puntuables": 28,
+   "archivo": "data/examenes/especial-2021-II.json",
+   "orden": 8
+  }
+ ]
+}

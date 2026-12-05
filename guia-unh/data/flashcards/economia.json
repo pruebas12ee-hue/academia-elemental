@@ -1,0 +1,189 @@
+{
+ "curso": "Economía",
+ "tarjetas": [
+  {
+   "id": "economia-c1",
+   "tipo": "concepto",
+   "frente": "Escuelas",
+   "reverso": "Mercantilistas: balanza positiva. Fisiócratas: producto neto. Clásicos: valor-trabajo. Neoclásicos: valor subjetivo. Keynes: demanda efectiva."
+  },
+  {
+   "id": "economia-c2",
+   "tipo": "concepto",
+   "frente": "Curva de Lorenz / Gini",
+   "reverso": "Lorenz: gráfico de la desigualdad del ingreso. Gini: índice numérico."
+  },
+  {
+   "id": "economia-c3",
+   "tipo": "concepto",
+   "frente": "Reflación",
+   "reverso": "Inflación inducida por el Estado para reactivar la producción."
+  },
+  {
+   "id": "economia-c4",
+   "tipo": "concepto",
+   "frente": "PBI vs PNB",
+   "reverso": "PBI: producido dentro del país. PNB: producido por nacionales, dentro o fuera."
+  },
+  {
+   "id": "economia-c5",
+   "tipo": "concepto",
+   "frente": "Bono",
+   "reverso": "Título de deuda emitido en serie."
+  },
+  {
+   "id": "economia-c6",
+   "tipo": "concepto",
+   "frente": "Tipo de cambio sube",
+   "reverso": "La moneda nacional se deprecia."
+  },
+  {
+   "id": "cepre-2024-II-1#45",
+   "tipo": "pregunta",
+   "frente": "Respecto a las escuelas económicas, marque lo correcto.",
+   "reverso": "**c)** Los neoclásicos plantean la teoría del valor subjetivo.",
+   "rapida": "Neoclásicos → valor **subjetivo** (utilidad marginal). Balanza positiva: mercantilistas; producto neto: fisiócratas; demanda efectiva: Keynes; valor objetivo: clásicos.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P45"
+  },
+  {
+   "id": "cepre-2024-II-1#46",
+   "tipo": "pregunta",
+   "frente": "Las necesidades son ________ del ________ y se satisfacen con ________.",
+   "reverso": "**a)** motor - proceso económico - bienes y servicios",
+   "rapida": "Las necesidades son el **motor del proceso económico** y se satisfacen con **bienes y servicios**.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P46"
+  },
+  {
+   "id": "cepre-2024-II-1#47",
+   "tipo": "pregunta",
+   "frente": "Cuando el precio es determinado unilateralmente por el ofertante, el modelo de mercado se denomina ________.",
+   "reverso": "**d)** monopolio",
+   "rapida": "Un solo ofertante fija el precio: **monopolio**. (El monopsonio es un solo comprador.)",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P47"
+  },
+  {
+   "id": "cepre-2024-II-2#45",
+   "tipo": "pregunta",
+   "frente": "El gráfico representa a la ________.",
+   "reverso": "**d)** ley de la demanda",
+   "rapida": "La curva tiene pendiente negativa: si el precio baja, la cantidad demandada sube. Es la **ley de la demanda**.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P45",
+   "imagen": "img/cepre-2024-II-2_q45.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#46",
+   "tipo": "pregunta",
+   "frente": "Las criptomonedas no cumplen con las siguientes características que presenta tradicionalmente el dinero.",
+   "reverso": "**e)** homogeneidad, divisibilidad, estabilidad",
+   "rapida": "Las criptomonedas son muy **volátiles** (no son estables) y no tienen respaldo físico homogéneo. La clave del examen es **e**. *(Clave por verificar: la pregunta es discutible.)*",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P46"
+  },
+  {
+   "id": "cepre-2024-II-2#47",
+   "tipo": "pregunta",
+   "frente": "En el comercio internacional, si el tipo de cambio sube; ________.",
+   "reverso": "**c)** la moneda nacional se deprecia",
+   "rapida": "Si sube el tipo de cambio (más soles por dólar), la **moneda nacional se deprecia**. (En la prueba, c y e dicen lo mismo.)",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P47"
+  },
+  {
+   "id": "ordinario-2024-I#47",
+   "tipo": "pregunta",
+   "frente": "El gráfico representa el instrumento que muestra la distribución desigual de los ingresos de una sociedad, a esto se denomina ________.",
+   "reverso": "**e)** curva de Lorenz",
+   "rapida": "El gráfico de % acumulado de población vs. % de ingresos, junto a la línea de igualdad, es la **curva de Lorenz**. (El índice de Gini es un número que se calcula a partir de ella.)",
+   "fuente": "Examen Ordinario 2024-I · P47",
+   "imagen": "img/ordinario-2024-I_q47.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#48",
+   "tipo": "pregunta",
+   "frente": "Es aquella fase del ciclo económico, en donde se manifiesta la existencia de sobreproducción, quiebra masiva de empresas, paro forzoso, etc.",
+   "reverso": "**d)** crisis",
+   "rapida": "La **crisis** es el punto de quiebre: hay sobreproducción, quiebras y desempleo.",
+   "fuente": "Examen Ordinario 2024-I · P48"
+  },
+  {
+   "id": "ordinario-2023-II#47",
+   "tipo": "pregunta",
+   "frente": "Es aquel documento de crédito, de emisión en serie y que representa una deuda para quien lo emita.",
+   "reverso": "**a)** bono",
+   "rapida": "El **bono** es un título de deuda que se emite **en serie** (muchos títulos iguales). El cheque y el pagaré son documentos individuales.",
+   "fuente": "Examen Ordinario 2023-II · P47"
+  },
+  {
+   "id": "ordinario-2023-II#48",
+   "tipo": "pregunta",
+   "frente": "Son actividades del sector secundario: I. la textilería · II. la metalurgia · III. la avicultura · IV. la ganadería · V. la agricultura",
+   "reverso": "**b)** I y II",
+   "rapida": "El sector secundario **transforma** materias primas: textilería y metalurgia.",
+   "fuente": "Examen Ordinario 2023-II · P48"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#45",
+   "tipo": "pregunta",
+   "frente": "Corresponde a la representación mental capaz de satisfacer necesidades. Es de carácter sicológico, resultado del instinto, la inversión o la casualidad.",
+   "reverso": "**a)** deseo",
+   "rapida": "El **deseo** es la representación mental del medio que satisface una necesidad. La sensación de carencia es la necesidad misma.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P45"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#46",
+   "tipo": "pregunta",
+   "frente": "Dentro de la clasificación de bienes económicos según su duración, las velas y los cigarros corresponden a bienes ________.",
+   "reverso": "**e)** fungibles",
+   "rapida": "Según su **duración**, los bienes son fungibles (se acaban al primer uso) o no fungibles (duraderos). Velas y cigarros son **fungibles**.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P46"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#47",
+   "tipo": "pregunta",
+   "frente": "Dentro de los sectores productivos también llamados sectores económicos tenemos a las industrias (textilería, siderurgia, entre otros); estos corresponden al sector:",
+   "reverso": "**c)** secundario",
+   "rapida": "Los sectores económicos son primario, **secundario** y terciario. La industria (que transforma) es el sector secundario.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P47"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#45",
+   "tipo": "pregunta",
+   "frente": "¿Cuál de las siguientes opciones representa la intersección entre la curva de la oferta y la demanda en el siguiente gráfico?",
+   "reverso": "**e)** equilibrio de mercado",
+   "rapida": "El cruce de oferta y demanda (P = 300, Q = 250) es el **equilibrio de mercado**.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P45",
+   "imagen": "img/cepre-intensivo-2023-2_q45.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#46",
+   "tipo": "pregunta",
+   "frente": "La gráfica representa la variación de una inflación artificial provocada por el Estado con el fin de promover la producción. Esto se refiere a ________.",
+   "reverso": "**b)** reflación",
+   "rapida": "La **reflación** es una inflación inducida a propósito por el Estado (más gasto o dinero) para reactivar la producción.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P46",
+   "imagen": "img/cepre-intensivo-2023-2_q46.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#47",
+   "tipo": "pregunta",
+   "frente": "Consiste en la medición de resultados de la actividad económica de un país, sin considerar si dicha producción se genera dentro o fuera del país.",
+   "reverso": "**e)** Producto Nacional Bruto (PNB)",
+   "rapida": "El **PNB** mide lo producido por los factores **nacionales**, estén dentro o fuera del país. (El PBI mide lo producido dentro del territorio.)",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P47"
+  },
+  {
+   "id": "especial-2022-I#22",
+   "tipo": "pregunta",
+   "frente": "El precio del dólar sube porque ________.",
+   "reverso": "**e)** hay escasez de dólares en el mercado",
+   "rapida": "Si la oferta de dólares baja respecto a su demanda (**escasez**), su precio sube.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P22"
+  },
+  {
+   "id": "especial-2021-II#22",
+   "tipo": "pregunta",
+   "frente": "Es una consecuencia económica de la pandemia de la COVID-19.",
+   "reverso": "**a)** desempleo masivo",
+   "rapida": "Por la cuarentena y la paralización de actividades hubo **desempleo masivo**.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P22"
+  }
+ ]
+}

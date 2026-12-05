@@ -1,0 +1,77 @@
+{
+ "curso": "Educación para el Trabajo",
+ "tarjetas": [
+  {
+   "id": "educacion-para-el-trabajo-c1",
+   "tipo": "concepto",
+   "frente": "FODA",
+   "reverso": "Fortalezas y Debilidades (internas); Oportunidades y Amenazas (externas)."
+  },
+  {
+   "id": "educacion-para-el-trabajo-c2",
+   "tipo": "concepto",
+   "frente": "Canvas",
+   "reverso": "Describe cómo la empresa crea, entrega y captura valor (9 bloques)."
+  },
+  {
+   "id": "educacion-para-el-trabajo-c3",
+   "tipo": "concepto",
+   "frente": "Empleabilidad",
+   "reverso": "Conseguir un empleo de calidad, mantenerlo y mejorarlo."
+  },
+  {
+   "id": "educacion-para-el-trabajo-c4",
+   "tipo": "concepto",
+   "frente": "Fases del proyecto",
+   "reverso": "Diagnóstico → planificación → ejecución → evaluación."
+  },
+  {
+   "id": "cepre-2024-II-1#55",
+   "tipo": "pregunta",
+   "frente": "¿Cuál es el paso inmediatamente anterior a la ejecución del proyecto productivo?",
+   "reverso": "**c)** planificación del proyecto",
+   "rapida": "Fases: diagnóstico → **planificación** → ejecución → evaluación.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P55"
+  },
+  {
+   "id": "cepre-2024-II-2#55",
+   "tipo": "pregunta",
+   "frente": "¿Cuál de las siguientes alternativas corresponde a la definición de marketing estratégico?",
+   "reverso": "**e)** Es el conjunto de estrategias que se orienta a retener a los clientes y construir fidelidad.",
+   "rapida": "El marketing estratégico define a largo plazo cómo **captar, retener y fidelizar** a los clientes. *(Clave por verificar.)*",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P55"
+  },
+  {
+   "id": "ordinario-2024-I#55",
+   "tipo": "pregunta",
+   "frente": "Considerando el análisis FODA de un proyecto que consiste en brindar servicios de gimnasio, ¿cuál de las siguientes alternativas corresponde a una fortaleza?",
+   "reverso": "**b)** Personal capacitado y con experiencia para brindar entrenamiento físico y asesoría nutricional.",
+   "rapida": "Una fortaleza es **interna y positiva**: personal capacitado. (a y e son oportunidades; c es una amenaza.)",
+   "fuente": "Examen Ordinario 2024-I · P55"
+  },
+  {
+   "id": "ordinario-2023-II#55",
+   "tipo": "pregunta",
+   "frente": "Es un conjunto de estrategias y métodos que se elaboran entorno a la promoción y cuenta de un producto o servicio, este enunciado corresponde a ________.",
+   "reverso": "**e)** marketing",
+   "rapida": "Las estrategias para **promocionar y vender** un producto son el **marketing**.",
+   "fuente": "Examen Ordinario 2023-II · P55"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#55",
+   "tipo": "pregunta",
+   "frente": "La empleabilidad se define como la ________.",
+   "reverso": "**b)** capacidad que tiene un candidato de conseguir un empleo de calidad, mantenerlo y mejorarlo en el tiempo",
+   "rapida": "**Empleabilidad**: conseguir un empleo de calidad, **mantenerlo y mejorarlo** en el tiempo.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P55"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#55",
+   "tipo": "pregunta",
+   "frente": "¿Cuál de las siguientes alternativas corresponde a la definición de un modelo de NEGOCIO CANVAS?",
+   "reverso": "**d)** Es una herramienta que describe el valor que la empresa crea, ofrece y comercializa.",
+   "rapida": "El lienzo **Canvas** (Osterwalder) describe en 9 bloques cómo una empresa **crea, entrega y captura valor**.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P55"
+  }
+ ]
+}

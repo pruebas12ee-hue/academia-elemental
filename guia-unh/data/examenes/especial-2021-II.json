@@ -1,0 +1,473 @@
+{
+ "id": "especial-2021-II",
+ "titulo": "Examen Especial 2021-II (Canal A y B)",
+ "tipo": "Especial",
+ "fecha": "Viernes 9 de abril",
+ "canal": "A-B",
+ "fuente": "Canal_B.pdf, págs. 41-45",
+ "orden": 8,
+ "preguntas": [
+  {
+   "n": 1,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Briana al ser interrogada por su edad responde: La suma de mi edad actual y de la edad que tendré dentro de cuatro años es igual al triple de mi edad hace cuatro años. ¿Qué edad tiene Briana?",
+   "opciones": {
+    "a": "17 años",
+    "b": "12 años",
+    "c": "13 años",
+    "d": "15 años",
+    "e": "16 años"
+   },
+   "clave": "e",
+   "solucion": "$x+(x+4)=3(x-4)\\Rightarrow2x+4=3x-12\\Rightarrow x=16$ años.",
+   "puntua": true,
+   "id": "especial-2021-II#1"
+  },
+  {
+   "n": 2,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "¿Qué porcentaje del área total representa el área de la región sombreada? (todos los cuadraditos son iguales)",
+   "opciones": {
+    "a": "20%",
+    "b": "30%",
+    "c": "40%",
+    "d": "50%",
+    "e": "60%"
+   },
+   "clave": "c",
+   "solucion": "La figura es una escalera de $5+4+3+2+1=15$ cuadraditos, de los cuales 6 están sombreados:\n$$\\frac{6}{15}\\times100\\%=40\\%$$",
+   "puntua": true,
+   "imagen": "img/especial-2021-II_q02.jpg",
+   "id": "especial-2021-II#2"
+  },
+  {
+   "n": 3,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Si: $\\overline{papap}\\times6=212118$. Halle: $p+a+p+a$.",
+   "opciones": {
+    "a": "8",
+    "b": "24",
+    "c": "18",
+    "d": "16",
+    "e": "22"
+   },
+   "clave": "d",
+   "solucion": "$\\overline{papap}=\\frac{212118}{6}=35353\\Rightarrow p=3,\\;a=5$.\n$$p+a+p+a=2(3+5)=16$$",
+   "puntua": true,
+   "id": "especial-2021-II#3"
+  },
+  {
+   "n": 4,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Señale el sinónimo de VELOZ.",
+   "opciones": {
+    "a": "rápido",
+    "b": "hábil",
+    "c": "liviano",
+    "d": "inusual",
+    "e": "inteligente"
+   },
+   "clave": "a",
+   "solucion": "Veloz = **rápido**.",
+   "puntua": true,
+   "id": "especial-2021-II#4"
+  },
+  {
+   "n": 5,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Identifique el término que incluye a los demás.",
+   "opciones": {
+    "a": "tenis",
+    "b": "deporte",
+    "c": "vóley",
+    "d": "natación",
+    "e": "básquet"
+   },
+   "clave": "b",
+   "solucion": "**Deporte** es el hiperónimo; los demás son tipos de deporte (hipónimos).",
+   "puntua": true,
+   "id": "especial-2021-II#5"
+  },
+  {
+   "n": 6,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Identifique el sustantivo colectivo.",
+   "opciones": {
+    "a": "manzana",
+    "b": "eucalipto",
+    "c": "librero",
+    "d": "ciprés",
+    "e": "bosque"
+   },
+   "clave": "e",
+   "solucion": "**Bosque** = conjunto de árboles: es un sustantivo colectivo.",
+   "puntua": true,
+   "id": "especial-2021-II#6"
+  },
+  {
+   "n": 7,
+   "curso": "Tecnologías Computacionales",
+   "enunciado": "Es un programa pensado para poder reproducirse por sí mismo, su funcionamiento es similar a cualquier enfermedad contagiosa, nos referimos a los(as) ________.",
+   "opciones": {
+    "a": "bases de datos",
+    "b": "virus informáticos",
+    "c": "procesadores de datos",
+    "d": "sistemas operativos",
+    "e": "programas de aplicación"
+   },
+   "clave": "b",
+   "solucion": "Los **virus informáticos** se replican e «infectan» otros archivos, como una enfermedad.",
+   "puntua": true,
+   "id": "especial-2021-II#7"
+  },
+  {
+   "n": 8,
+   "curso": "Aritmética",
+   "enunciado": "Por pandemia COVID-19 se sabe que el transporte vehicular de Yauli a Huancavelica se da de la siguiente forma: en las mañanas circulan 22 autos, en las tardes 18, en las noches 10, en las mañanas y las tardes 8, en las tardes y las noches 4, en las mañanas y las noches 5, además 3 autos trabajan todo el día. ¿Determine cuántos autos son en total?",
+   "opciones": {
+    "a": "42",
+    "b": "30",
+    "c": "36",
+    "d": "50",
+    "e": "26"
+   },
+   "clave": "c",
+   "solucion": "Principio de inclusión–exclusión con tres conjuntos:\n$$n(M\\cup T\\cup N)=22+18+10-8-4-5+3=36$$",
+   "puntua": true,
+   "id": "especial-2021-II#8"
+  },
+  {
+   "n": 9,
+   "curso": "Álgebra",
+   "enunciado": "Si $2^{8^{n-20}}=4^{4^{n+10}}$, halle el valor de «n + 1».",
+   "opciones": {
+    "a": "82",
+    "b": "81",
+    "c": "80",
+    "d": "84",
+    "e": "85"
+   },
+   "clave": "a",
+   "solucion": "$4^{4^{n+10}}=2^{2\\cdot4^{n+10}}\\Rightarrow 8^{n-20}=2\\cdot4^{n+10}$\n$$2^{3n-60}=2^{2n+21}\\Rightarrow n=81\\Rightarrow n+1=82$$",
+   "puntua": true,
+   "id": "especial-2021-II#9"
+  },
+  {
+   "n": 10,
+   "curso": "Geometría",
+   "enunciado": "En el trapecio ABCD, se sabe que las longitudes de las bases BC = 30 cm y AD = 54 cm, «P» es un punto en AD, si al unir «P» con «C» da como resultado dos áreas iguales, ¿halle la distancia de PA?",
+   "opciones": {
+    "a": "10 cm",
+    "b": "12 cm",
+    "c": "24 cm",
+    "d": "18 cm",
+    "e": "21 cm"
+   },
+   "clave": "b",
+   "solucion": "Área del trapecio $=\\frac{(30+54)h}{2}=42h$. El triángulo PCD debe tener la mitad:\n$$\\frac{PD\\cdot h}{2}=21h\\Rightarrow PD=42\\Rightarrow PA=54-42=12\\text{ cm}$$",
+   "puntua": true,
+   "imagen": "img/especial-2021-II_q10.jpg",
+   "id": "especial-2021-II#10"
+  },
+  {
+   "n": 11,
+   "curso": "Trigonometría",
+   "enunciado": "En el gráfico mostrado, halle el valor de $\\sec\\theta\\cdot\\csc\\theta$, si $(a+b)^2=5ab$.",
+   "opciones": {
+    "a": "1/2",
+    "b": "1/3",
+    "c": "6",
+    "d": "3",
+    "e": "1"
+   },
+   "clave": "d",
+   "solucion": "Catetos $a$ (opuesto) y $b$ (adyacente), hipotenusa $c$:\n$(a+b)^2=5ab\\Rightarrow a^2+b^2=3ab\\Rightarrow c^2=3ab$.\n$$\\sec\\theta\\csc\\theta=\\frac cb\\cdot\\frac ca=\\frac{c^2}{ab}=3$$",
+   "puntua": true,
+   "imagen": "img/especial-2021-II_q11.jpg",
+   "id": "especial-2021-II#11"
+  },
+  {
+   "n": 12,
+   "curso": "Estadística y Probabilidades",
+   "enunciado": "El cuadro de distribución de frecuencia muestra las calificaciones de 6 estudiantes. ¿Halle el valor de a + b?",
+   "opciones": {
+    "a": "50",
+    "b": "36",
+    "c": "47",
+    "d": "58",
+    "e": "69"
+   },
+   "clave": "e",
+   "solucion": "$a=21-11=10$; $b=49+10=59$. Entonces $a+b=69$.",
+   "puntua": true,
+   "imagen": "img/especial-2021-II_q12.jpg",
+   "id": "especial-2021-II#12"
+  },
+  {
+   "n": 13,
+   "curso": "Lenguaje",
+   "enunciado": "Señale la palabra que tiene prefijo.",
+   "opciones": {
+    "a": "lapicero",
+    "b": "césped",
+    "c": "destetar",
+    "d": "librero",
+    "e": "comentario"
+   },
+   "clave": "c",
+   "solucion": "**Des-tetar**: «des-» es un prefijo. Lapicero y librero llevan sufijos.",
+   "puntua": true,
+   "id": "especial-2021-II#13"
+  },
+  {
+   "n": 14,
+   "curso": "Física",
+   "enunciado": "Un vagón de 6 m de longitud se desplaza en MRU con una rapidez de 72 km/h, atraviesa un túnel en 2 s, ¿qué longitud mide el túnel?",
+   "opciones": {
+    "a": "36 m",
+    "b": "24 m",
+    "c": "20 m",
+    "d": "32 m",
+    "e": "34 m"
+   },
+   "clave": "e",
+   "solucion": "$72$ km/h $=20$ m/s. Para atravesarlo recorre túnel + vagón:\n$$20\\cdot2=L+6\\Rightarrow L=34\\text{ m}$$",
+   "puntua": true,
+   "imagen": "img/especial-2021-II_q14.jpg",
+   "id": "especial-2021-II#14"
+  },
+  {
+   "n": 15,
+   "curso": "Química",
+   "enunciado": "Luis desea preparar panqueques, para lo cual necesita como insumos: harina, agua, azúcar (sacarosa), aceite, bicarbonato de sodio, canela, clavo de olor. Determine la cantidad de sustancias que Luis necesita.",
+   "opciones": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4",
+    "e": "5"
+   },
+   "clave": "c",
+   "solucion": "Sustancias puras (composición fija): **agua, sacarosa y bicarbonato de sodio** = 3. La harina, el aceite, la canela y el clavo son mezclas.",
+   "puntua": true,
+   "id": "especial-2021-II#15"
+  },
+  {
+   "n": 16,
+   "curso": "Biología",
+   "enunciado": "Las proteínas son responsables de la mayoría de propiedades y funciones de la membrana celular. Relacione: I. Fosfolípidos, II. Glucolípidos, III. Esteroides — A. Disminuye la fluidez en la membrana. B. Determina la hidrofilia superficial e hidrofobia central de la membrana. C. Son moléculas anfipáticas que conforman la bicapa lipídica.",
+   "opciones": {
+    "a": "I A",
+    "b": "II B",
+    "c": "III C",
+    "d": "III A",
+    "e": "II C"
+   },
+   "clave": "d",
+   "solucion": "Los **esteroides** (colesterol) estabilizan la membrana y **disminuyen su fluidez**: III-A. (Los fosfolípidos son las moléculas anfipáticas de la bicapa: I-C.)",
+   "puntua": true,
+   "id": "especial-2021-II#16"
+  },
+  {
+   "n": 17,
+   "curso": "Ecología",
+   "enunciado": "Laura presenta un informe sobre la pirámide trófica. Marque la relación que no corresponde a los niveles y su ejemplo propuesto en el trabajo realizado por Laura.",
+   "opciones": {
+    "a": "carnívoro: lagartija",
+    "b": "carroñeros: culebras",
+    "c": "productores: fitoplancton",
+    "d": "omnívoros: oso de anteojos",
+    "e": "herbívoros: orugas"
+   },
+   "clave": "b",
+   "solucion": "Las **culebras** son depredadoras (carnívoras), no carroñeras. Carroñeros son, por ejemplo, el gallinazo o el cóndor.",
+   "puntua": true,
+   "id": "especial-2021-II#17"
+  },
+  {
+   "n": 18,
+   "curso": "Cívica",
+   "enunciado": "El nacimiento del hijo de mi amigo César, quien no se casó con mi prima Hilda, deberá ser inscrita en ________.",
+   "opciones": {
+    "a": "el hospital",
+    "b": "la RENIEC",
+    "c": "la municipalidad",
+    "d": "el ESSALUD",
+    "e": "el JNE"
+   },
+   "clave": "b",
+   "solucion": "Los nacimientos se inscriben en el **RENIEC** (registro civil), sin importar el estado civil de los padres.",
+   "puntua": true,
+   "id": "especial-2021-II#18"
+  },
+  {
+   "n": 19,
+   "curso": "Sicología",
+   "enunciado": "Alfredo al degustar un pollo a la brasa está integrando información visual, gustativa y olfativa. ¿Qué función de la percepción se está manifestando?",
+   "opciones": {
+    "a": "integración",
+    "b": "interpretación",
+    "c": "discriminación",
+    "d": "introducción",
+    "e": "socialización"
+   },
+   "clave": "a",
+   "solucion": "Unir datos de varios sentidos en una sola experiencia es la **integración** perceptual.",
+   "puntua": true,
+   "id": "especial-2021-II#19"
+  },
+  {
+   "n": 20,
+   "curso": "Filosofía",
+   "enunciado": "Cuando las personas emiten un juicio negativo o positivo sobre la conducta moral de un candidato político, están utilizando principios de la ________.",
+   "opciones": {
+    "a": "axiología",
+    "b": "epistemología",
+    "c": "ética filosófica",
+    "d": "noseología",
+    "e": "antropología filosófica"
+   },
+   "clave": "c",
+   "solucion": "Juzgar la **conducta moral** corresponde a la **ética**.",
+   "puntua": true,
+   "id": "especial-2021-II#20"
+  },
+  {
+   "n": 21,
+   "curso": "Geografía",
+   "enunciado": "Las siguientes viñetas (dilatación, contracción, exfoliación) nos muestran la ________.",
+   "opciones": {
+    "a": "erosión",
+    "b": "meteorización",
+    "c": "tectonismo",
+    "d": "orogénesis",
+    "e": "epirogénesis"
+   },
+   "clave": "b",
+   "solucion": "La dilatación y contracción por cambios de temperatura fracturan la roca en su sitio (exfoliación): **meteorización física**. La erosión implica transporte.",
+   "puntua": true,
+   "imagen": "img/especial-2021-II_q21.jpg",
+   "id": "especial-2021-II#21"
+  },
+  {
+   "n": 22,
+   "curso": "Economía",
+   "enunciado": "Es una consecuencia económica de la pandemia de la COVID-19.",
+   "opciones": {
+    "a": "desempleo masivo",
+    "b": "mejora de los ingresos de los consumidores",
+    "c": "exceso de demanda y oferta",
+    "d": "crecimiento del producto bruto interno",
+    "e": "disminución de la deuda externa"
+   },
+   "clave": "a",
+   "solucion": "Por la cuarentena y la paralización de actividades hubo **desempleo masivo**.",
+   "puntua": true,
+   "id": "especial-2021-II#22"
+  },
+  {
+   "n": 23,
+   "curso": "Historia",
+   "enunciado": "Los grupos políticos del APRA (Alianza Popular Revolucionaria Americana) y el Partido Socialista se originan criticando la situación de la sociedad semicolonial, en el gobierno ________.",
+   "opciones": {
+    "a": "civilista de Nicolás de Piérola",
+    "b": "militar de Velasco Alvarado",
+    "c": "acciopopulista de Fernando Belaunde Terry",
+    "d": "aprista de Alan García Pérez",
+    "e": "de la «Patria Nueva» de Augusto B. Leguía"
+   },
+   "clave": "e",
+   "solucion": "El APRA (1924) y el Partido Socialista de Mariátegui (1928) nacieron durante el **Oncenio de Leguía** (Patria Nueva, 1919-1930).",
+   "puntua": true,
+   "id": "especial-2021-II#23"
+  },
+  {
+   "n": 24,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Qué arco soportaría más peso?",
+   "opciones": {
+    "a": "A y C",
+    "b": "C",
+    "c": "A",
+    "d": "B",
+    "e": "B y C"
+   },
+   "clave": "c",
+   "solucion": "El **arco de medio punto (A)** reparte la carga por toda su curva hacia la base: es el que más soporta. El dintel recto (C) trabaja a flexión y es el más débil. *(Clave por verificar.)*",
+   "puntua": true,
+   "imagen": "img/especial-2021-II_q24.jpg",
+   "id": "especial-2021-II#24",
+   "verificar": true
+  },
+  {
+   "n": 25,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuál(es) de las alternativas contiene la vista incorrecta?",
+   "opciones": {
+    "a": "(vista a)",
+    "b": "(vista b)",
+    "c": "(vista c)",
+    "d": "(vista d)",
+    "e": "a y b"
+   },
+   "clave": "e",
+   "solucion": "Al comparar con el sólido, las vistas **a** y **b** no corresponden (no muestran correctamente la ranura y el plano inclinado). *(Clave según la prueba; por verificar.)*",
+   "puntua": true,
+   "imagen": "img/especial-2021-II_q25.jpg",
+   "id": "especial-2021-II#25",
+   "verificar": true
+  },
+  {
+   "n": 26,
+   "curso": "Sicotécnico",
+   "enunciado": "Indique la figura que continúa.",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "a",
+   "solucion": "- El cuadrado **sombreado** sube una casilla por la columna izquierda (fila 1 → 4 → 3 → 2) y vuelve a la **fila 1**.\n- El cuadrado **blanco**, en la columna derecha, se desplaza −1, +2, −3, +4 filas (de forma cíclica) y queda en la **fila 1**.\nAmbos quedan en la fila superior → **a**.",
+   "puntua": true,
+   "imagen": "img/especial-2021-II_q26.jpg",
+   "id": "especial-2021-II#26"
+  },
+  {
+   "n": 27,
+   "curso": "Sicotécnico",
+   "enunciado": "Indique el número de caras del siguiente sólido.",
+   "opciones": {
+    "a": "10",
+    "b": "11",
+    "c": "12",
+    "d": "13",
+    "e": "14"
+   },
+   "clave": "a",
+   "solucion": "Es un prisma cuya base tiene forma de «U» (un polígono de 8 lados):\n$$\\text{caras}=8\\text{ laterales}+2\\text{ bases}=10$$",
+   "puntua": true,
+   "imagen": "img/especial-2021-II_q27.jpg",
+   "id": "especial-2021-II#27"
+  },
+  {
+   "n": 28,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Qué número continúa? 4; 4; 8; 24; 96; …",
+   "opciones": {
+    "a": "440",
+    "b": "480",
+    "c": "450",
+    "d": "430",
+    "e": "420"
+   },
+   "clave": "b",
+   "solucion": "Se multiplica sucesivamente por $\\times1,\\times2,\\times3,\\times4,\\times5$:\n$$96\\times5=480$$",
+   "puntua": true,
+   "id": "especial-2021-II#28"
+  }
+ ],
+ "total": 28,
+ "puntuables": 28
+}

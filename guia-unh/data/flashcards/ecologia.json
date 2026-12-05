@@ -1,0 +1,55 @@
+{
+ "curso": "Ecología",
+ "tarjetas": [
+  {
+   "id": "ecologia-c1",
+   "tipo": "concepto",
+   "frente": "Nicho vs hábitat",
+   "reverso": "Nicho: función («profesión»). Hábitat: lugar («dirección»)."
+  },
+  {
+   "id": "ecologia-c2",
+   "tipo": "concepto",
+   "frente": "Lluvia ácida",
+   "reverso": "$SO_x$ y $NO_x$ + vapor de agua."
+  },
+  {
+   "id": "ecologia-c3",
+   "tipo": "concepto",
+   "frente": "Ecosistema más grande",
+   "reverso": "La ecósfera."
+  },
+  {
+   "id": "ordinario-2024-I#37",
+   "tipo": "pregunta",
+   "frente": "¿Cuáles son los gases que, en contacto con el vapor de agua, al ocurrir la reacción química, produce la lluvia ácida?",
+   "reverso": "**e)** óxido de azufre y nitrógeno",
+   "rapida": "$SO_x$ y $NO_x$ + agua → ácidos sulfúrico y nítrico (**lluvia ácida**).",
+   "fuente": "Examen Ordinario 2024-I · P37"
+  },
+  {
+   "id": "ordinario-2023-II#37",
+   "tipo": "pregunta",
+   "frente": "El más grande ecosistema del mundo es ________.",
+   "reverso": "**d)** la ecósfera",
+   "rapida": "La **ecósfera** (biósfera + todos los factores abióticos del planeta) es el ecosistema más grande.",
+   "fuente": "Examen Ordinario 2023-II · P37"
+  },
+  {
+   "id": "especial-2022-I#17",
+   "tipo": "pregunta",
+   "frente": "El papel o rol que desempeña una población en el ecosistema se denomina:",
+   "reverso": "**b)** nicho ecológico",
+   "rapida": "El **nicho ecológico** es la función o «profesión»; el hábitat es la «dirección».",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P17"
+  },
+  {
+   "id": "especial-2021-II#17",
+   "tipo": "pregunta",
+   "frente": "Laura presenta un informe sobre la pirámide trófica. Marque la relación que no corresponde a los niveles y su ejemplo propuesto en el trabajo realizado por Laura.",
+   "reverso": "**b)** carroñeros: culebras",
+   "rapida": "Las **culebras** son depredadoras (carnívoras), no carroñeras. Carroñeros son, por ejemplo, el gallinazo o el cóndor.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P17"
+  }
+ ]
+}

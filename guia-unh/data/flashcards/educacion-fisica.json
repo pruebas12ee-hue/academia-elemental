@@ -1,0 +1,78 @@
+{
+ "curso": "Educación Física",
+ "tarjetas": [
+  {
+   "id": "educacion-fisica-c1",
+   "tipo": "concepto",
+   "frente": "Red de vóley",
+   "reverso": "Varones 2,43 m; mujeres 2,24 m."
+  },
+  {
+   "id": "educacion-fisica-c2",
+   "tipo": "concepto",
+   "frente": "Relevos",
+   "reverso": "El testigo se entrega en la zona de transferencia."
+  },
+  {
+   "id": "educacion-fisica-c3",
+   "tipo": "concepto",
+   "frente": "Falta técnica (básquet)",
+   "reverso": "Señal en forma de «T»."
+  },
+  {
+   "id": "educacion-fisica-c4",
+   "tipo": "concepto",
+   "frente": "FIFA",
+   "reverso": "Federación Internacional de Fútbol Asociación."
+  },
+  {
+   "id": "cepre-2024-II-1#54",
+   "tipo": "pregunta",
+   "frente": "La sigla FIFA es comúnmente asociada a la ________.",
+   "reverso": "**a)** Federación Internacional de Fútbol Asociación",
+   "rapida": "FIFA = *Fédération Internationale de Football Association*: **Federación Internacional de Fútbol Asociación**.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P54"
+  },
+  {
+   "id": "cepre-2024-II-2#54",
+   "tipo": "pregunta",
+   "frente": "En el baloncesto, la siguiente figura representa una falta ________.",
+   "reverso": "**a)** técnica",
+   "rapida": "El árbitro forma una **«T»** con las manos: es la señal de **falta técnica**. (El bloqueo se indica con las manos en la cadera.)",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P54",
+   "imagen": "img/cepre-2024-II-2_q54.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#54",
+   "tipo": "pregunta",
+   "frente": "La altura de la red de voleibol en los juegos masculino y femenino son ________.",
+   "reverso": "**a)** 2,43 m y 2,24 m",
+   "rapida": "Reglamento FIVB: varones **2,43 m**, mujeres **2,24 m**.",
+   "fuente": "Examen Ordinario 2024-I · P54"
+  },
+  {
+   "id": "ordinario-2023-II#54",
+   "tipo": "pregunta",
+   "frente": "¿Cuál de las afirmaciones es correcta a la carrera de relevos?",
+   "reverso": "**b)** Se pasa en una determinada zona.",
+   "rapida": "El testigo se entrega en la **zona de transferencia** (30 m).",
+   "fuente": "Examen Ordinario 2023-II · P54"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#54",
+   "tipo": "pregunta",
+   "frente": "No es una característica de los deportes colectivos.",
+   "reverso": "**a)** El deportista establece las normas o reglas de la disciplina a practicar.",
+   "rapida": "Las reglas las fijan las **federaciones o reglamentos**, no cada deportista.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P54"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#54",
+   "tipo": "pregunta",
+   "frente": "En un partido de fútbol dos estudiantes se tropiezan al intentar alcanzar el balón y pierden el equilibrio. Uno de ellos se queja de dolor al intentar mover el tobillo izquierdo. Además, no se puede mover, está inflamado y morado, ¿qué lesión presenta el estudiante?",
+   "reverso": "**c)** esguince",
+   "rapida": "Una torcedura del tobillo con dolor, inflamación y moretón es un **esguince** (lesión de ligamentos). *(Clave por verificar: la prueba original podría considerar fractura.)*",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P54"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "curso": "Trigonometría",
+ "tarjetas": [
+  {
+   "id": "trigonometria-c1",
+   "tipo": "concepto",
+   "frente": "$\\sin^2x+\\cos^2x$",
+   "reverso": "= 1."
+  },
+  {
+   "id": "trigonometria-c2",
+   "tipo": "concepto",
+   "frente": "Reducción: 450°, 720°, 225°, 315°",
+   "reverso": "$\\csc450^\\circ=1$, $\\cos720^\\circ=1$, $\\tan225^\\circ=1$, $\\cot315^\\circ=-1$."
+  },
+  {
+   "id": "trigonometria-c3",
+   "tipo": "concepto",
+   "frente": "$\\sec\\theta\\csc\\theta$ en triángulo rectángulo",
+   "reverso": "$\\frac{c^2}{ab}$."
+  },
+  {
+   "id": "trigonometria-c4",
+   "tipo": "concepto",
+   "frente": "Cuerda en circunferencia de radio R con ángulo inscrito θ",
+   "reverso": "$2R\\sin\\theta$."
+  },
+  {
+   "id": "ordinario-2024-I#26",
+   "tipo": "pregunta",
+   "frente": "Calcule el valor de «M»: $M=\\left[\\dfrac{\\tan225^\\circ-\\cot315^\\circ}{\\csc450^\\circ+\\cos720^\\circ}\\right]^{\\sec442^\\circ}$",
+   "reverso": "**d)** 1",
+   "rapida": "$\\tan225^\\circ=1$, $\\cot315^\\circ=-1$ → numerador $=2$.",
+   "fuente": "Examen Ordinario 2024-I · P26"
+  },
+  {
+   "id": "ordinario-2023-II#26",
+   "tipo": "pregunta",
+   "frente": "Si $a\\sin x+\\dfrac{\\cos x}{b}=a$, determine $a\\cos x-\\dfrac{\\sin x}{b}$.",
+   "reverso": "**b)** 1/b",
+   "rapida": "Sean $P=a\\sin x+\\frac{\\cos x}{b}$ y $Q=a\\cos x-\\frac{\\sin x}{b}$. Los términos cruzados se cancelan:",
+   "fuente": "Examen Ordinario 2023-II · P26"
+  },
+  {
+   "id": "especial-2022-I#11",
+   "tipo": "pregunta",
+   "frente": "De la figura determine la longitud de «x».",
+   "reverso": "**c)** 9",
+   "rapida": "El ángulo de abajo a la derecha es $\\theta$ (complemento de $90^\\circ-\\theta$).",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P11",
+   "imagen": "img/especial-2022-I_q11.jpg"
+  },
+  {
+   "id": "especial-2021-II#11",
+   "tipo": "pregunta",
+   "frente": "En el gráfico mostrado, halle el valor de $\\sec\\theta\\cdot\\csc\\theta$, si $(a+b)^2=5ab$.",
+   "reverso": "**d)** 3",
+   "rapida": "Catetos $a$ (opuesto) y $b$ (adyacente), hipotenusa $c$:",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P11",
+   "imagen": "img/especial-2021-II_q11.jpg"
+  }
+ ]
+}

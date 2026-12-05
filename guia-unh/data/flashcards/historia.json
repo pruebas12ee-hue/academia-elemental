@@ -1,0 +1,187 @@
+{
+ "curso": "Historia",
+ "tarjetas": [
+  {
+   "id": "historia-c1",
+   "tipo": "concepto",
+   "frente": "Inicio de la historia",
+   "reverso": "Invención de la escritura (~4000 a. C.)."
+  },
+  {
+   "id": "historia-c2",
+   "tipo": "concepto",
+   "frente": "Teorías del origen de la cultura peruana",
+   "reverso": "Aloctonista: Uhle. Autoctonista: Tello. Hologenista: Kauffmann Doig / Lumbreras."
+  },
+  {
+   "id": "historia-c3",
+   "tipo": "concepto",
+   "frente": "Encomienda",
+   "reverso": "Indígenas «encomendados» a un español que cobraba tributo."
+  },
+  {
+   "id": "historia-c4",
+   "tipo": "concepto",
+   "frente": "Cabildo",
+   "reverso": "Gobierno municipal colonial."
+  },
+  {
+   "id": "historia-c5",
+   "tipo": "concepto",
+   "frente": "Plan Inca",
+   "reverso": "Velasco Alvarado (1968-1975)."
+  },
+  {
+   "id": "historia-c6",
+   "tipo": "concepto",
+   "frente": "APRA y Partido Socialista",
+   "reverso": "Nacen en el Oncenio de Leguía."
+  },
+  {
+   "id": "cepre-2024-II-1#48",
+   "tipo": "pregunta",
+   "frente": "La historia por sí misma no puede dar cuenta de la cultura humana, por ello; tiene que recurrir a las (los) ________.",
+   "reverso": "**e)** ciencias auxiliares",
+   "rapida": "La historia se apoya en las **ciencias auxiliares** (arqueología, paleografía, numismática, etc.).",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P48"
+  },
+  {
+   "id": "cepre-2024-II-1#49",
+   "tipo": "pregunta",
+   "frente": "Respecto a las civilizaciones clásicas: A = Egipto, B = Grecia, C = Esparta.",
+   "reverso": "**a)** B estaba organizado en: atenienses, metecos y esclavos.",
+   "rapida": "En Grecia (Atenas) la sociedad se dividía en **ciudadanos atenienses, metecos y esclavos**. Las polis son griegas, el Nilo es de Egipto y la educación militar es espartana.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P49"
+  },
+  {
+   "id": "cepre-2024-II-1#50",
+   "tipo": "pregunta",
+   "frente": "Una de las instituciones del virreynato en América que tuvo como función administrar las ciudades fue la (el) ________.",
+   "reverso": "**b)** cabildo",
+   "rapida": "El **cabildo** era el gobierno municipal de las ciudades coloniales.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P50"
+  },
+  {
+   "id": "cepre-2024-II-2#48",
+   "tipo": "pregunta",
+   "frente": "Sean los siguientes hechos históricos: A. La Revolución Francesa · B. La Independencia de Estados Unidos · C. La Emancipación de América. Marque lo correcto.",
+   "reverso": "**a)** Una de las causas de A fue la bancarrota fiscal por el despilfarro de la nobleza.",
+   "rapida": "La crisis fiscal de Francia (gastos de la corte y la nobleza, deudas de guerra) fue una de las causas de la **Revolución Francesa**. El movimiento separatista fue B, no A.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P48"
+  },
+  {
+   "id": "cepre-2024-II-2#49",
+   "tipo": "pregunta",
+   "frente": "Respecto a la Primera Guerra Mundial, marque lo incorrecto.",
+   "reverso": "**b)** En el frente oriental, Alemania enfrenta al imperio Austro - Húngaro.",
+   "rapida": "Alemania y Austria-Hungría eran **aliados** (Potencias Centrales). En el frente oriental Alemania enfrentó a **Rusia**.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P49"
+  },
+  {
+   "id": "cepre-2024-II-2#50",
+   "tipo": "pregunta",
+   "frente": "En el primer gobierno de Alan García Pérez, se desarrolló una política económica ________, un indicador de ello fue el ________.",
+   "reverso": "**d)** estatista - proteccionismo a la industria nacional",
+   "rapida": "El gobierno de 1985-1990 aplicó una política **heterodoxa y estatista**, con protección a la industria nacional (y el intento de estatizar la banca en 1987). No fue liberal ni neoliberal.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P50"
+  },
+  {
+   "id": "ordinario-2024-I#49",
+   "tipo": "pregunta",
+   "frente": "Señale la fuente histórica antropológica de la cultura popular.",
+   "reverso": "**c)** danza de las tijeras",
+   "rapida": "Las danzas y costumbres vivas son fuentes **etnográficas** (antropológicas) de la cultura popular. Sacsayhuamán y Lauricocha son fuentes arqueológicas; las crónicas, escritas.",
+   "fuente": "Examen Ordinario 2024-I · P49"
+  },
+  {
+   "id": "ordinario-2024-I#50",
+   "tipo": "pregunta",
+   "frente": "En el siglo XVII se visualiza los potentes estados monárquicos de: I Francia, II Gran Bretaña, III Portugal, IV Sacro Imperio, ¿cuál es la relación correcta?",
+   "reverso": "**b)** I C - II A - III E - IV B",
+   "rapida": "En el mapa: A = Gran Bretaña, B = Sacro Imperio, C = Francia, D = España, E = Portugal. → **IC - IIA - IIIE - IVB**.",
+   "fuente": "Examen Ordinario 2024-I · P50",
+   "imagen": "img/ordinario-2024-I_q50.jpg"
+  },
+  {
+   "id": "ordinario-2023-II#49",
+   "tipo": "pregunta",
+   "frente": "A inicios de los años 90 (siglo XX), las primeras repúblicas que se declararon independientes de Yugoslavia fueron:",
+   "reverso": "**c)** Croacia y Eslovenia",
+   "rapida": "**Eslovenia y Croacia** declararon su independencia el 25 de junio de 1991. Montenegro se independizó en 2006.",
+   "fuente": "Examen Ordinario 2023-II · P49"
+  },
+  {
+   "id": "ordinario-2023-II#50",
+   "tipo": "pregunta",
+   "frente": "La captura de Vladimiro Montesinos se realizó durante el Gobierno de transición democrática (2000 – 2001) de:",
+   "reverso": "**a)** Valentín Paniagua",
+   "rapida": "Montesinos fue capturado en Venezuela en junio de 2001, durante el gobierno de transición de **Valentín Paniagua**.",
+   "fuente": "Examen Ordinario 2023-II · P50"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#48",
+   "tipo": "pregunta",
+   "frente": "En referencia al origen de la cultura peruana; Luis Guillermo Lumbreras sostiene que la cultura peruana recibió aportes culturales de diferentes culturas; corresponde a:",
+   "reverso": "**c)** La teoría hologenista",
+   "rapida": "Que la cultura andina se formó con elementos propios y aportes foráneos es la tesis **hologenista** (Kauffmann Doig; también Lumbreras).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P48"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#49",
+   "tipo": "pregunta",
+   "frente": "Según la periodificación de la historia; esta comienza desde:",
+   "reverso": "**d)** invención de la escritura",
+   "rapida": "La **historia** comienza con la **invención de la escritura** (≈ 4000 a. C.).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P49",
+   "imagen": "img/cepre-intensivo-2023-1_q49.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#50",
+   "tipo": "pregunta",
+   "frente": "Venció a los Chancas y estableció el Tahuantinsuyo en el Imperio incaico.",
+   "reverso": "**a)** Pachacútec",
+   "rapida": "**Pachacútec** venció a los chancas (≈1438) e inició el Tahuantinsuyo.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P50"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#48",
+   "tipo": "pregunta",
+   "frente": "Dentro de los mecanismos de control y explotación en la economía virreinal; se contaba con una institución por la cual los jefes militares o nobles, españoles, se repartían a los indígenas y beneficiaban con su fuerza de trabajo o cobrándoles un tributo; era conocido como:",
+   "reverso": "**a)** la encomienda",
+   "rapida": "En la **encomienda** se «encomendaba» un grupo de indígenas a un español, que cobraba su tributo o usaba su trabajo.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P48"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#49",
+   "tipo": "pregunta",
+   "frente": "La obra cumbre de Montesquieu es:",
+   "reverso": "**b)** El espíritu de las leyes",
+   "rapida": "***El espíritu de las leyes*** (1748), donde plantea la separación de poderes. (El contrato social es de Rousseau.)",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P49"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#50",
+   "tipo": "pregunta",
+   "frente": "La proclamación de la independencia de las 13 colonias liderado por Washington, Jefferson y Franklin se dio en:",
+   "reverso": "**a)** 3er congreso de Filadelfia 4 de julio de 1776.",
+   "rapida": "La Declaración de Independencia se aprobó el **4 de julio de 1776** en Filadelfia. (Históricamente fue el Segundo Congreso Continental; en las alternativas, la fecha correcta solo está en a.)",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P50"
+  },
+  {
+   "id": "especial-2022-I#23",
+   "tipo": "pregunta",
+   "frente": "El plan Inca orientó las reformas que desarrolló el gobierno de ________.",
+   "reverso": "**c)** Juan Velasco Alvarado",
+   "rapida": "El **Plan Inca** fue el programa del Gobierno Revolucionario de **Juan Velasco Alvarado** (1968-1975).",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P23"
+  },
+  {
+   "id": "especial-2021-II#23",
+   "tipo": "pregunta",
+   "frente": "Los grupos políticos del APRA (Alianza Popular Revolucionaria Americana) y el Partido Socialista se originan criticando la situación de la sociedad semicolonial, en el gobierno ________.",
+   "reverso": "**e)** de la «Patria Nueva» de Augusto B. Leguía",
+   "rapida": "El APRA (1924) y el Partido Socialista de Mariátegui (1928) nacieron durante el **Oncenio de Leguía** (Patria Nueva, 1919-1930).",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P23"
+  }
+ ]
+}

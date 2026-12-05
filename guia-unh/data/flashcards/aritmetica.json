@@ -1,0 +1,148 @@
+{
+ "curso": "Aritmética",
+ "tarjetas": [
+  {
+   "id": "aritmetica-c1",
+   "tipo": "concepto",
+   "frente": "Conjunto unitario",
+   "reverso": "Tiene un solo elemento: todos sus elementos escritos son iguales."
+  },
+  {
+   "id": "aritmetica-c2",
+   "tipo": "concepto",
+   "frente": "$\\mathrm{MCD}(A,B)\\cdot\\mathrm{MCM}(A,B)$",
+   "reverso": "$=A\\cdot B$."
+  },
+  {
+   "id": "aritmetica-c3",
+   "tipo": "concepto",
+   "frente": "Reparto: le da igual DP o IP a la edad",
+   "reverso": "Su edad es la media geométrica de las otras dos: $x=\\sqrt{ab}$."
+  },
+  {
+   "id": "aritmetica-c4",
+   "tipo": "concepto",
+   "frente": "Suma de 3 consecutivos",
+   "reverso": "$3n$ → siempre múltiplo de 3."
+  },
+  {
+   "id": "aritmetica-c5",
+   "tipo": "concepto",
+   "frente": "Condicional p → q es falso solo si…",
+   "reverso": "p = V y q = F."
+  },
+  {
+   "id": "cepre-2024-II-1#21",
+   "tipo": "pregunta",
+   "frente": "Si $(p\\wedge\\sim q)\\rightarrow r$ es falsa, determine el valor de $p$, $q$ y $r$.",
+   "reverso": "**e)** VFF",
+   "rapida": "Un condicional es falso solo si V → F. Entonces $r=F$ y $p\\wedge\\sim q=V$, así que $p=V$, $q=F$.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P21"
+  },
+  {
+   "id": "cepre-2024-II-1#22",
+   "tipo": "pregunta",
+   "frente": "Al sumar tres números consecutivos se obtiene como resultado $\\overline{A789A}$. Halle la suma de los posibles valores de A.",
+   "reverso": "**c)** 18",
+   "rapida": "$(n-1)+n+(n+1)=3n$, así que $\\overline{A789A}$ es múltiplo de 3:",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P22"
+  },
+  {
+   "id": "cepre-2024-II-2#21",
+   "tipo": "pregunta",
+   "frente": "En una fiesta se observa que el número de varones y el número de mujeres están en relación de 7 a 6. Además, los varones que bailan y las mujeres que no bailan son entre sí como 3 es a 5. Si 76 varones no bailan, ¿cuántas personas están bailando?",
+   "reverso": "**e)** 72",
+   "rapida": "$V=7k$, $M=6k$. Si $b$ parejas bailan, las mujeres que no bailan son $\\frac53b$:",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P21"
+  },
+  {
+   "id": "cepre-2024-II-2#22",
+   "tipo": "pregunta",
+   "frente": "Si: $\\mathrm{MCD}(\\overline{a(2a)};\\overline{(a-1)0})=6$ y $\\mathrm{MCM}(\\overline{a(2a)};\\overline{(a-1)0})=240$, determine $a^2$.",
+   "reverso": "**a)** 16",
+   "rapida": "$\\text{MCD}\\cdot\\text{MCM}=A\\cdot B$:",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P22"
+  },
+  {
+   "id": "ordinario-2024-I#21",
+   "tipo": "pregunta",
+   "frente": "Calcule el valor de «M»: $M=(0{,}5)^{-(0{,}25)^{(4^{-0{,}5}-1)}}$",
+   "reverso": "**a)** 4",
+   "rapida": "$4^{-0{,}5}=\\frac12\\Rightarrow \\frac12-1=-\\frac12$.",
+   "fuente": "Examen Ordinario 2024-I · P21"
+  },
+  {
+   "id": "ordinario-2024-I#22",
+   "tipo": "pregunta",
+   "frente": "Dado los conjuntos U, A, B y C, ¿cuál de las operaciones representa la región sombreada?",
+   "reverso": "**d)** [A − (B ∪ C)] ∪ [(B ∩ C) − A]",
+   "rapida": "Están sombreadas dos zonas: la parte de A que no está en B ni en C, $A-(B\\cup C)$, y la parte común de B y C que no está en A, $(B\\cap C)-A$. Su unión es la alternativa **d**.",
+   "fuente": "Examen Ordinario 2024-I · P22",
+   "imagen": "img/ordinario-2024-I_q22.jpg"
+  },
+  {
+   "id": "ordinario-2023-II#21",
+   "tipo": "pregunta",
+   "frente": "Tres hermanos se reparten una herencia, dos de ellos de 18 años y 32 años, discuten si hacerlo en forma DP o IP a sus edades, consultan con el tercero, este responde me da igual. Calcule la novena parte de la suma de cifras de dicha herencia, si el tercer hermano recibió S/ 4320.",
+   "reverso": "**b)** 1",
+   "rapida": "Al tercero le da igual si su edad es la media geométrica: $x=\\sqrt{18\\cdot32}=24$.",
+   "fuente": "Examen Ordinario 2023-II · P21"
+  },
+  {
+   "id": "ordinario-2023-II#22",
+   "tipo": "pregunta",
+   "frente": "En un sistema de base «x» se tiene: $63-27=35$, calcule el valor de $\\frac29x$.",
+   "reverso": "**a)** 2",
+   "rapida": "$(6x+3)-(2x+7)=3x+5\\Rightarrow 4x-4=3x+5\\Rightarrow x=9$.",
+   "fuente": "Examen Ordinario 2023-II · P22"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#21",
+   "tipo": "pregunta",
+   "frente": "Si los conjuntos A y B son unitarios: $A=\\{2m;\\,12;\\,n+2\\}$; $B=\\{20;\\,5p;\\,q\\}$, calcule $m+n+p+q$.",
+   "reverso": "**b)** 40",
+   "rapida": "Unitario = todos sus elementos son iguales:",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P21"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#22",
+   "tipo": "pregunta",
+   "frente": "Al escribir el número 3 a la derecha del número «N» que tiene dos cifras, se obtiene otro número que es igual a N aumentado en 246 unidades. El producto de las cifras de N es:",
+   "reverso": "**d)** 14",
+   "rapida": "$\\overline{N3}=10N+3=N+246\\Rightarrow9N=243\\Rightarrow N=27$.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P22"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#21",
+   "tipo": "pregunta",
+   "frente": "Halle el mayor de tres números proporcionales a 5; 10 y 15 con la condición de que el producto de los dos primeros números sea 800.",
+   "reverso": "**e)** 60",
+   "rapida": "Números $5k,10k,15k$: $(5k)(10k)=50k^2=800\\Rightarrow k=4$. El mayor es $15(4)=60$.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P21"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#22",
+   "tipo": "pregunta",
+   "frente": "Francois pensó hacer un trabajo en 20 días, pero tardó 20 días más por trabajar 3 horas menos por cada día, ¿cuántas horas diarias trabajó?",
+   "reverso": "**d)** 3",
+   "rapida": "Total de horas constante: $20h=40(h-3)\\Rightarrow h=6$ horas planeadas.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P22"
+  },
+  {
+   "id": "especial-2022-I#8",
+   "tipo": "pregunta",
+   "frente": "Si: $\\overline{(a-2)\\,b\\,(c-2)\\,(b+1)\\,(a+2)\\,(6-a)}$ es un numeral capicúa. Calcule: $a+b+c$.",
+   "reverso": "**c)** 19",
+   "rapida": "En un capicúa, las cifras equidistantes son iguales:",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P8"
+  },
+  {
+   "id": "especial-2021-II#8",
+   "tipo": "pregunta",
+   "frente": "Por pandemia COVID-19 se sabe que el transporte vehicular de Yauli a Huancavelica se da de la siguiente forma: en las mañanas circulan 22 autos, en las tardes 18, en las noches 10, en las mañanas y las tardes 8, en las tardes y las noches 4, en las mañanas y las noches 5, además 3 autos trabajan todo el día. ¿Determine cuántos autos son en total?",
+   "reverso": "**c)** 36",
+   "rapida": "Principio de inclusión–exclusión con tres conjuntos:",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P8"
+  }
+ ]
+}

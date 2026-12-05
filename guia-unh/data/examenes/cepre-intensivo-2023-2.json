@@ -1,0 +1,912 @@
+{
+ "id": "cepre-intensivo-2023-2",
+ "titulo": "Segundo Examen CEPRE Ciclo Intensivo 2023",
+ "tipo": "CEPRE",
+ "fecha": "Domingo 05 de marzo",
+ "canal": "B",
+ "fuente": "Canal_B.pdf, págs. 31-36",
+ "orden": 6,
+ "preguntas": [
+  {
+   "n": 1,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Convierte $0{,}43_{(9)}$ a base 10.",
+   "opciones": {
+    "a": "$0{,}\\overline{679}$",
+    "b": "0,324",
+    "c": "$0{,}\\overline{481}$",
+    "d": "0,817",
+    "e": "0,623"
+   },
+   "clave": "c",
+   "solucion": "$$0{,}43_{(9)}=\\frac{4}{9}+\\frac{3}{81}=\\frac{39}{81}=\\frac{13}{27}=0{,}\\overline{481}$$",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#1"
+  },
+  {
+   "n": 2,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Siendo A = 4000 ‰ y B = 7000 ‰, calcule A + B.",
+   "opciones": {
+    "a": "22",
+    "b": "220",
+    "c": "110",
+    "d": "11",
+    "e": "28"
+   },
+   "clave": "d",
+   "solucion": "$4000‰=\\frac{4000}{1000}=4$ y $7000‰=7$ → $A+B=11$.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#2"
+  },
+  {
+   "n": 3,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Tito y Liz realizan una mezcla de 40 litros de alcohol de 50° con 60 litros de alcohol de 20°. Determine el grado de la mezcla resultante.",
+   "opciones": {
+    "a": "60°",
+    "b": "80°",
+    "c": "10°",
+    "d": "40°",
+    "e": "32°"
+   },
+   "clave": "e",
+   "solucion": "$$G=\\frac{40(50)+60(20)}{40+60}=\\frac{3200}{100}=32^\\circ$$",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#3"
+  },
+  {
+   "n": 4,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Calcule la siguiente suma: $M=2+4+8+16+32+\\dots$",
+   "opciones": {
+    "a": "$2^n+1$",
+    "b": "62",
+    "c": "600",
+    "d": "$+\\infty$",
+    "e": "200"
+   },
+   "clave": "d",
+   "solucion": "Es una serie geométrica de razón $r=2>1$: no converge, así que la suma crece sin límite: $M=+\\infty$.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#4"
+  },
+  {
+   "n": 5,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Complete la siguiente oración: Al mal torero, ________ los cuernos ________.",
+   "opciones": {
+    "a": "con - disfruta",
+    "b": "hasta - le molestan",
+    "c": "en - se queda",
+    "d": "incluso - le fortalecen",
+    "e": "también - le animan"
+   },
+   "clave": "b",
+   "solucion": "El refrán es «Al mal torero, **hasta** los cuernos **le molestan**»: quien no sabe hacer algo pone excusas por todo.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#5"
+  },
+  {
+   "n": 6,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Complete la siguiente oración: Quien parte y reparte, se lleva siempre ________.",
+   "opciones": {
+    "a": "la peor parte",
+    "b": "una mala impresión",
+    "c": "el agradecimiento de los demás",
+    "d": "la última parte",
+    "e": "la mejor parte"
+   },
+   "clave": "e",
+   "solucion": "El refrán dice: «Quien parte y reparte se lleva **la mejor parte**».",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#6"
+  },
+  {
+   "n": 7,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "La afirmación: «Irá acompañado de una imagen gráfica que será encargada de enfatizar y de convencer» corresponde ________.",
+   "opciones": {
+    "a": "al afiche",
+    "b": "al periódico",
+    "c": "al texto",
+    "d": "a la publicidad",
+    "e": "al folleto"
+   },
+   "clave": "a",
+   "solucion": "El **afiche** combina una imagen llamativa con un texto breve para persuadir.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#7"
+  },
+  {
+   "n": 8,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Según la referencia gramatical, «allá» es un deíctico (deixis) ________.",
+   "opciones": {
+    "a": "temporal",
+    "b": "espacial",
+    "c": "de persona",
+    "d": "elipsis",
+    "e": "catáfora"
+   },
+   "clave": "b",
+   "solucion": "«Allá» señala un **lugar**: es un deíctico **espacial**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#8"
+  },
+  {
+   "n": 9,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Texto: «El movimiento pictórico conocido bajo el nombre de impresionismo, se originó en París, Francia, a mediados del siglo XIX. Este movimiento surge cuando un grupo de 39 pintores se reunieron con el objetivo de desafiar a una importante exposición de pinturas que iba a celebrarse en el salón oficial de París». En el texto leído, «este» hace referencia al ________.",
+   "opciones": {
+    "a": "movimiento pictórico",
+    "b": "siglo XIX",
+    "c": "impresionismo",
+    "d": "grupo de 39 pintores",
+    "e": "salón oficial de París"
+   },
+   "clave": "c",
+   "solucion": "«**Este** movimiento» retoma (anáfora) al movimiento ya nombrado: el **impresionismo**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#9"
+  },
+  {
+   "n": 10,
+   "curso": "Tecnologías Computacionales",
+   "enunciado": "No pertenece al Suite de Microsoft Office.",
+   "opciones": {
+    "a": "Paint",
+    "b": "Access",
+    "c": "Power Point",
+    "d": "Excel",
+    "e": "Word"
+   },
+   "clave": "a",
+   "solucion": "**Paint** es un accesorio de Windows; no forma parte de Microsoft Office.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#10"
+  },
+  {
+   "n": 11,
+   "curso": "Sicotécnico",
+   "enunciado": "Indique la figura que continúa en:",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "a",
+   "solucion": "Las 6 casillas forman un circuito: (centro) → (arriba) → (derecha) → (abajo der.) → (abajo centro) → (abajo izq.) → (centro).\nCada figura avanza **una casilla** en ese orden en cada paso:\n☆ va a abajo-derecha, H a abajo-izquierda, ♡ al centro y el sombreado a la derecha → alternativa **a**.",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q11.jpg",
+   "id": "cepre-intensivo-2023-2#11"
+  },
+  {
+   "n": 12,
+   "curso": "Sicotécnico",
+   "enunciado": "En la secuencia de figuras, halle la figura 7.",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "c",
+   "solucion": "Recorriendo las casillas en espiral (1, 2, 3, 6, 9, 8, 7, 4, 5) el triángulo avanza $+1,+2,+3,\\dots$ posiciones:\nf1→pos 1, f2→pos 2, f3→pos 4 (casilla 6), f4→pos 7 (casilla 7).\nf5 avanza 4, f6 avanza 5 y f7 avanza 6: posición $7+4+5+6=22\\equiv4\\pmod 9$ → casilla 6 (**fila 2, columna 3**).",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q12.jpg",
+   "id": "cepre-intensivo-2023-2#12"
+  },
+  {
+   "n": 13,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuál de las siguientes figuras se arma con el modelo?",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "b",
+   "solucion": "Con H al frente: arriba ■, abajo ●, derecha ▲, atrás ◆ e izquierda vacía.\n- a) tiene dos caras vacías ✗ (solo hay una).\n- c) ▲ arriba de H ✗ (arriba va ■).\n- d) muestra ■ y ● juntas, pero son opuestas ✗.\n- e) muestra H y ◆ juntas, pero son opuestas ✗.\nQueda **b**: H al frente, ■ arriba y ▲ a la derecha.",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q13.jpg",
+   "id": "cepre-intensivo-2023-2#13"
+  },
+  {
+   "n": 14,
+   "curso": "Sicotécnico",
+   "enunciado": "Indique la figura que ocupa la posición del casillero UNH.",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "e",
+   "solucion": "En cada fila, la tercera figura es igual a la primera (fila 1: sombreado izq./der./izq.; fila 2: der./izq./der.). Entonces la tercera de la fila 3 es igual a la primera: estrella arriba-izquierda y círculo abajo-derecha → **e**.",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q14.jpg",
+   "id": "cepre-intensivo-2023-2#14"
+  },
+  {
+   "n": 15,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuál (es) de los siguientes gráficos se puede realizar de un solo trazo y sin levantar el lápiz?",
+   "opciones": {
+    "a": "(II)",
+    "b": "(I)",
+    "c": "(III)",
+    "d": "I y II",
+    "e": "II y III"
+   },
+   "clave": "c",
+   "solucion": "Una figura se dibuja de un solo trazo si tiene **0 o 2 vértices impares** y es conexa. (I) tiene más de 2 vértices impares; (II) son letras separadas. Solo **(III)** cumple.",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q15.jpg",
+   "id": "cepre-intensivo-2023-2#15"
+  },
+  {
+   "n": 16,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuántos cuadriláteros hay en la figura?",
+   "opciones": {
+    "a": "7",
+    "b": "5",
+    "c": "8",
+    "d": "6",
+    "e": "9"
+   },
+   "clave": "a",
+   "solucion": "Se cuentan las regiones de 4 lados y las uniones de regiones vecinas que forman cuadriláteros: **7**. *(Clave según la prueba; conteo por verificar.)*",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q16.jpg",
+   "id": "cepre-intensivo-2023-2#16",
+   "verificar": true
+  },
+  {
+   "n": 17,
+   "curso": "Sicotécnico",
+   "enunciado": "Halle el número de segmentos que hay en la siguiente figura:",
+   "opciones": {
+    "a": "50",
+    "b": "53",
+    "c": "52",
+    "d": "51",
+    "e": "54"
+   },
+   "clave": "e",
+   "solucion": "Se cuentan los puntos de cada recta y se usa $\\binom n2$:\n- AB: 4 puntos → 6. DC: 4 → 6. HI: 6 → 15.\n- AD: 3 → 3. BC: 3 → 3. EG: 2 → 1.\n- FE: 5 → 10. FG: 5 → 10.\n$$6+6+15+3+3+1+10+10=54$$",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q17.jpg",
+   "id": "cepre-intensivo-2023-2#17"
+  },
+  {
+   "n": 18,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuántos cubitos hay en el siguiente sólido?",
+   "opciones": {
+    "a": "53",
+    "b": "57",
+    "c": "54",
+    "d": "55",
+    "e": "56"
+   },
+   "clave": "e",
+   "solucion": "Se cuenta por columnas verticales (alturas 4, 3, 2, 1 escalonadas hacia adelante) y se suman: **56**. *(Clave según la prueba; conteo por verificar.)*",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q18.jpg",
+   "id": "cepre-intensivo-2023-2#18",
+   "verificar": true
+  },
+  {
+   "n": 19,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuántos cubitos como mínimo habrá que agregarlo al sólido, para formar un cubo compacto?",
+   "opciones": {
+    "a": "8",
+    "b": "7",
+    "c": "6",
+    "d": "9",
+    "e": "10"
+   },
+   "clave": "a",
+   "solucion": "La mayor arista mide 3 cubitos, así que el cubo compacto es $3^3=27$. El sólido tiene $9+6+4=19$ cubitos.\n$$27-19=8$$ *(Conteo por verificar.)*",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q19.jpg",
+   "id": "cepre-intensivo-2023-2#19",
+   "verificar": true
+  },
+  {
+   "n": 20,
+   "curso": "Sicotécnico",
+   "enunciado": "En la figura se muestra un sistema formado por poleas. Si la polea «p» se mueve en sentido antihorario, ¿cuántas poleas se moverán en sentido horario?",
+   "opciones": {
+    "a": "8",
+    "b": "5",
+    "c": "7",
+    "d": "9",
+    "e": "6"
+   },
+   "clave": "e",
+   "solucion": "Faja abierta = **mismo** sentido; faja cruzada o contacto directo = sentido **contrario**.\nArriba: P (antihorario) → 3 (anti) → ✕ → 2 (**hor**) → 1 (**hor**).\nAbajo: 1 → 5 (**hor**) → 6 (**hor**) → 7 (**hor**) → contacto 8 (anti) → contacto 9 (**hor**) → ✕ → 10 (anti).\nHorario: 2, 1, 5, 6, 7 y 9 → **6** poleas.",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q20.jpg",
+   "id": "cepre-intensivo-2023-2#20"
+  },
+  {
+   "n": 21,
+   "curso": "Aritmética",
+   "enunciado": "Halle el mayor de tres números proporcionales a 5; 10 y 15 con la condición de que el producto de los dos primeros números sea 800.",
+   "opciones": {
+    "a": "20",
+    "b": "30",
+    "c": "40",
+    "d": "50",
+    "e": "60"
+   },
+   "clave": "e",
+   "solucion": "Números $5k,10k,15k$: $(5k)(10k)=50k^2=800\\Rightarrow k=4$. El mayor es $15(4)=60$.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#21"
+  },
+  {
+   "n": 22,
+   "curso": "Aritmética",
+   "enunciado": "Francois pensó hacer un trabajo en 20 días, pero tardó 20 días más por trabajar 3 horas menos por cada día, ¿cuántas horas diarias trabajó?",
+   "opciones": {
+    "a": "6",
+    "b": "5",
+    "c": "4",
+    "d": "3",
+    "e": "2"
+   },
+   "clave": "d",
+   "solucion": "Total de horas constante: $20h=40(h-3)\\Rightarrow h=6$ horas planeadas.\nTrabajó $6-3=$ **3 horas diarias**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#22"
+  },
+  {
+   "n": 23,
+   "curso": "Álgebra",
+   "enunciado": "Dada la ecuación $(x-1)^2-(x-1)+1=0$, indique la suma de raíces.",
+   "opciones": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5",
+    "e": "6"
+   },
+   "clave": "b",
+   "solucion": "Con $u=x-1$: $u^2-u+1=0\\Rightarrow u_1+u_2=1$.\n$x_1+x_2=(u_1+1)+(u_2+1)=3$. (Desarrollando: $x^2-3x+3=0$, suma $=3$.)",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#23"
+  },
+  {
+   "n": 24,
+   "curso": "Álgebra",
+   "enunciado": "Luego de resolver $(x-1)(x-2)(x-3)\\le0$, se tiene como $C.S.=\\langle-\\infty;U]\\cup[N;H]$, indique $U+N+H$.",
+   "opciones": {
+    "a": "6",
+    "b": "5",
+    "c": "4",
+    "d": "3",
+    "e": "2"
+   },
+   "clave": "a",
+   "solucion": "Puntos críticos 1, 2, 3; signos: $(-)\\,1\\,(+)\\,2\\,(-)\\,3\\,(+)$.\n$C.S.=\\langle-\\infty;1]\\cup[2;3]\\Rightarrow U+N+H=1+2+3=6$.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#24"
+  },
+  {
+   "n": 25,
+   "curso": "Geometría",
+   "enunciado": "En un triángulo rectángulo sus catetos miden 15 m y 20 m. Halle su inradio.",
+   "opciones": {
+    "a": "2",
+    "b": "5",
+    "c": "3",
+    "d": "7",
+    "e": "9"
+   },
+   "clave": "b",
+   "solucion": "Hipotenusa $=25$. En un triángulo rectángulo: $r=\\frac{a+b-c}{2}=\\frac{15+20-25}{2}=5$ m.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#25"
+  },
+  {
+   "n": 26,
+   "curso": "Geometría",
+   "enunciado": "Según la figura, el triángulo ABC es equilátero y PQRC es un cuadrado. Calcule BP, si PM = 6 y dichos polígonos son isoperimétricos.",
+   "opciones": {
+    "a": "8",
+    "b": "2",
+    "c": "7",
+    "d": "4",
+    "e": "3"
+   },
+   "clave": "d",
+   "solucion": "Isoperimétricos: $3\\ell=4a$. Con lado del cuadrado $a=6$: $\\ell=8$.\n$\\angle BCP=180^\\circ-60^\\circ-90^\\circ=30^\\circ$. Ley de cosenos:\n$$BP^2=8^2+6^2-2(8)(6)\\cos30^\\circ\\approx16{,}9\\Rightarrow BP\\approx4$$\n*(La figura no define bien M; se toma la clave de la prueba. Por verificar.)*",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q26.jpg",
+   "id": "cepre-intensivo-2023-2#26",
+   "verificar": true
+  },
+  {
+   "n": 27,
+   "curso": "Estadística y Probabilidades",
+   "enunciado": "Para un examen de cómputo se espera la llegada a lo más de 6 estudiantes, quienes serán ubicados por orden de llegada, de izquierda a derecha, en una fila donde hay 6 computadoras. Para el siguiente caso, indique el número de maneras en que los diferentes estudiantes pueden ser ubicados en las computadoras disponibles: solo llegan 4 estudiantes de los 6 convocados uno tras otro.",
+   "opciones": {
+    "a": "320",
+    "b": "330",
+    "c": "340",
+    "d": "350",
+    "e": "360"
+   },
+   "clave": "e",
+   "solucion": "Importa quiénes llegan y en qué orden (variación):\n$$V^6_4=\\frac{6!}{2!}=6\\cdot5\\cdot4\\cdot3=360$$",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#27"
+  },
+  {
+   "n": 28,
+   "curso": "Literatura",
+   "enunciado": "Las primeras manifestaciones literarias durante la invasión española se llamaron ________.",
+   "opciones": {
+    "a": "crónicas",
+    "b": "sonetos",
+    "c": "coplas",
+    "d": "harawis",
+    "e": "comentarios"
+   },
+   "clave": "c",
+   "solucion": "Las **coplas** de los soldados de Pizarro (p. ej., «Pues señor gobernador, mírelo bien por entero…», 1527) son las primeras manifestaciones literarias de la Conquista.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#28"
+  },
+  {
+   "n": 29,
+   "curso": "Literatura",
+   "enunciado": "La literatura que da a conocer la explotación, los abusos, la usurpación de tierras, en un mundo andino, agreste y vasto, se denomina ________.",
+   "opciones": {
+    "a": "vanguardismo",
+    "b": "costumbrismo",
+    "c": "romanticismo",
+    "d": "indigenismo",
+    "e": "clasicismo"
+   },
+   "clave": "d",
+   "solucion": "El **indigenismo** (Alegría, Arguedas, López Albújar) denuncia la explotación del indígena.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#29"
+  },
+  {
+   "n": 30,
+   "curso": "Literatura",
+   "enunciado": "La literatura que se caracteriza por el predominio de la racionalidad (razón) pertenece a la escuela ________.",
+   "opciones": {
+    "a": "romántica",
+    "b": "barroca",
+    "c": "realista",
+    "d": "neoclásica",
+    "e": "renacentista"
+   },
+   "clave": "d",
+   "solucion": "El **neoclasicismo** (s. XVIII, Ilustración) privilegia la razón.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#30"
+  },
+  {
+   "n": 31,
+   "curso": "Lenguaje",
+   "enunciado": "Un sustantivo común puede ser escrito con mayúscula inicial cuando ________.",
+   "opciones": {
+    "a": "forme parte de un nombre propio",
+    "b": "nomine a una especie",
+    "c": "se refiere a las estrellas del firmamento",
+    "d": "signifique alto cargo",
+    "e": "se nomine a una profesión"
+   },
+   "clave": "a",
+   "solucion": "Ejemplos: Golfo de México, Mar Muerto, Universidad Nacional: el común **forma parte de un nombre propio**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#31"
+  },
+  {
+   "n": 32,
+   "curso": "Lenguaje",
+   "enunciado": "¿Qué oración presenta uso correcto de la coma?",
+   "opciones": {
+    "a": "Los que terminaron acérquense, al atril.",
+    "b": "Luis viajó a Lima; su hermano, a Tacna.",
+    "c": "Juan, el vecino, de la esquina se incorporó a la marcha.",
+    "d": "Raúl estudió mucho, pero, no aprobó.",
+    "e": "Amigo no te olvides, de avisarme."
+   },
+   "clave": "b",
+   "solucion": "En **b** la coma marca la elisión del verbo (*su hermano [viajó] a Tacna*): **coma elíptica**. Las demás separan elementos que van unidos.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#32"
+  },
+  {
+   "n": 33,
+   "curso": "Lenguaje",
+   "enunciado": "Señale la palabra formada por composición.",
+   "opciones": {
+    "a": "girasol",
+    "b": "desigual",
+    "c": "mesita",
+    "d": "amador",
+    "e": "encantado"
+   },
+   "clave": "a",
+   "solucion": "**Girasol** = gira + sol (dos lexemas). Las demás son derivadas.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#33"
+  },
+  {
+   "n": 34,
+   "curso": "Cívica",
+   "enunciado": "El gobierno peruano estableció el «estado de emergencia» en ciertas regiones del Perú. Una de las causas es la perturbación ________ y se suspende la ________.",
+   "opciones": {
+    "a": "del orden público - libertad de empresa",
+    "b": "del orden interno - libertad y seguridad personal",
+    "c": "externa - inviolabilidad de domicilio",
+    "d": "de la tranquilidad - libertad reunión",
+    "e": "por guerra civil - libertad de prensa"
+   },
+   "clave": "b",
+   "solucion": "Art. 137: el estado de emergencia procede por perturbación de la paz o del **orden interno** y puede suspender la **libertad y seguridad personales**, la inviolabilidad de domicilio, y las libertades de reunión y tránsito.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#34"
+  },
+  {
+   "n": 35,
+   "curso": "Cívica",
+   "enunciado": "La fiscal de la Nación está siendo investigada por presuntos delitos cometidos en su gestión. El organismo constitucional que puede aplicarle sanción previa investigación, es el (la) ________.",
+   "opciones": {
+    "a": "Jurado Nacional de Elecciones",
+    "b": "Tribunal Constitucional",
+    "c": "Ministerio Público",
+    "d": "Defensoría del Pueblo",
+    "e": "Junta Nacional de Justicia"
+   },
+   "clave": "e",
+   "solucion": "La **Junta Nacional de Justicia** (art. 154) investiga y sanciona a jueces y fiscales supremos, incluido el Fiscal de la Nación.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#35"
+  },
+  {
+   "n": 36,
+   "curso": "Cívica",
+   "enunciado": "Cuando un funcionario público se apropia y utiliza dinero o bienes que le hayan confiado por razón de su cargo; es ________.",
+   "opciones": {
+    "a": "colusión",
+    "b": "cohecho",
+    "c": "peculado",
+    "d": "coima",
+    "e": "tráfico de influencias"
+   },
+   "clave": "c",
+   "solucion": "Apropiarse de caudales públicos a su cargo es **peculado**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#36"
+  },
+  {
+   "n": 37,
+   "curso": "Sicología",
+   "enunciado": "Sean las siguientes actividades sicológicas. A = consciente, B = inconsciente. Marque lo incorrecto.",
+   "opciones": {
+    "a": "en A la actividad es mutable",
+    "b": "en B la actividad es atemporal",
+    "c": "en A la actividad es intencional",
+    "d": "en A y B nos damos cuenta del mundo exterior e interior",
+    "e": "en B predomina el principio del placer"
+   },
+   "clave": "d",
+   "solucion": "En lo **inconsciente** (B) **no nos damos cuenta** de lo que ocurre; eso solo pasa en A.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#37"
+  },
+  {
+   "n": 38,
+   "curso": "Sicología",
+   "enunciado": "Cuando los estudiantes reciben clases en el CEPRE-UNH, hacen uso predominantemente de la memoria ________ y el tipo de imaginación ________.",
+   "opciones": {
+    "a": "sensorial - creativa",
+    "b": "ecoica - dominante",
+    "c": "icónica - plástica",
+    "d": "largo plazo - inmediata",
+    "e": "corto plazo - reproductora"
+   },
+   "clave": "e",
+   "solucion": "En clase se retiene y procesa la información recién recibida (**memoria a corto plazo**) y se reconstruyen mentalmente las imágenes explicadas (**imaginación reproductora**). *(Clave por verificar.)*",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#38",
+   "verificar": true
+  },
+  {
+   "n": 39,
+   "curso": "Sicología",
+   "enunciado": "Cuando usamos las capacidades cognitivas en la resolución de problemas, estamos desarrollando la ________ que está condicionada por factores ________.",
+   "opciones": {
+    "a": "inteligencia - genéticos y ambientales",
+    "b": "imaginación - sociales y culturales",
+    "c": "creatividad - genéticos y sociales",
+    "d": "percepción - ambientales",
+    "e": "conciencia - conscientes e inconscientes"
+   },
+   "clave": "a",
+   "solucion": "La **inteligencia** (capacidad de resolver problemas) depende de la herencia y del ambiente.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#39"
+  },
+  {
+   "n": 40,
+   "curso": "Filosofía",
+   "enunciado": "Marque (V) o (F) según corresponda. I. El empirismo no niega las ideas innatas. II. El racionalismo señala que los sentidos son engañosos. III. El empirismo usa el método inductivo para conocer la realidad. IV. El conocimiento debe ser producto de la razón; plantea el empirismo. V. El criterio de verdad para el empirismo es lo sensible.",
+   "opciones": {
+    "a": "FVFVV",
+    "b": "VFVFV",
+    "c": "VVVVV",
+    "d": "FFFFF",
+    "e": "FVVFV"
+   },
+   "clave": "e",
+   "solucion": "I F (el empirismo niega las ideas innatas: «tabula rasa»); II V; III V; IV F (eso es racionalismo); V V → **FVVFV**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#40"
+  },
+  {
+   "n": 41,
+   "curso": "Filosofía",
+   "enunciado": "La interrogante que hace la antropología filosófica es:",
+   "opciones": {
+    "a": "¿cómo se origina el conocimiento?",
+    "b": "¿qué es lo primario en relación al ser - pensar?",
+    "c": "¿de dónde proviene el ser humano?",
+    "d": "¿cómo se produce el eclipse?",
+    "e": "¿cuál es la naturaleza del valor?"
+   },
+   "clave": "c",
+   "solucion": "La antropología filosófica pregunta por el **hombre** (su origen, naturaleza y destino). a: gnoseología; b: ontología; e: axiología.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#41"
+  },
+  {
+   "n": 42,
+   "curso": "Filosofía",
+   "enunciado": "La pregunta ¿Cómo se produce un eclipse? Es un(a) ________.",
+   "opciones": {
+    "a": "teoría científica",
+    "b": "hipótesis científica",
+    "c": "contrastación científica",
+    "d": "problema científico",
+    "e": "ley científica"
+   },
+   "clave": "d",
+   "solucion": "Una pregunta sobre un hecho que se quiere explicar es un **problema científico** (el inicio de la investigación).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#42"
+  },
+  {
+   "n": 43,
+   "curso": "Geografía",
+   "enunciado": "Son áreas destinadas a la protección y propagación de la fauna, cuya conservación es de interés nacional; y a la protección de los ambientes naturales de las especies que allí viven. Entre sus exponentes tenemos a Tambopata en Madre de Dios.",
+   "opciones": {
+    "a": "Santuario nacional",
+    "b": "Santuario histórico",
+    "c": "Reserva nacional",
+    "d": "Parque nacional",
+    "e": "Reserva paisajista"
+   },
+   "clave": "c",
+   "solucion": "**Tambopata** es Reserva Nacional: conserva fauna y flora y permite el aprovechamiento sostenible.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#43"
+  },
+  {
+   "n": 44,
+   "curso": "Geografía",
+   "enunciado": "Está referido, al regreso de la población a su lugar de origen. Este concepto corresponde a:",
+   "opciones": {
+    "a": "reemigración",
+    "b": "emigración",
+    "c": "inmigración",
+    "d": "turismo",
+    "e": "éxodo"
+   },
+   "clave": "a",
+   "solucion": "El **retorno** de los migrantes a su lugar de origen es la **reemigración** (migración de retorno).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#44"
+  },
+  {
+   "n": 45,
+   "curso": "Economía",
+   "enunciado": "¿Cuál de las siguientes opciones representa la intersección entre la curva de la oferta y la demanda en el siguiente gráfico?",
+   "opciones": {
+    "a": "aumento de la oferta",
+    "b": "exceso de demanda",
+    "c": "oferta elástica",
+    "d": "oferta inelástica",
+    "e": "equilibrio de mercado"
+   },
+   "clave": "e",
+   "solucion": "El cruce de oferta y demanda (P = 300, Q = 250) es el **equilibrio de mercado**.",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q45.jpg",
+   "id": "cepre-intensivo-2023-2#45"
+  },
+  {
+   "n": 46,
+   "curso": "Economía",
+   "enunciado": "La gráfica representa la variación de una inflación artificial provocada por el Estado con el fin de promover la producción. Esto se refiere a ________.",
+   "opciones": {
+    "a": "deflación",
+    "b": "reflación",
+    "c": "estanflación",
+    "d": "hiperinflación",
+    "e": "distribución de ingreso"
+   },
+   "clave": "b",
+   "solucion": "La **reflación** es una inflación inducida a propósito por el Estado (más gasto o dinero) para reactivar la producción.",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-2_q46.jpg",
+   "id": "cepre-intensivo-2023-2#46"
+  },
+  {
+   "n": 47,
+   "curso": "Economía",
+   "enunciado": "Consiste en la medición de resultados de la actividad económica de un país, sin considerar si dicha producción se genera dentro o fuera del país.",
+   "opciones": {
+    "a": "Producto Nacional (PN)",
+    "b": "Ingreso Nacional (YN)",
+    "c": "Producto Bruto Interno (PBI)",
+    "d": "Producto Nacional Neto (PNN)",
+    "e": "Producto Nacional Bruto (PNB)"
+   },
+   "clave": "e",
+   "solucion": "El **PNB** mide lo producido por los factores **nacionales**, estén dentro o fuera del país. (El PBI mide lo producido dentro del territorio.)",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#47"
+  },
+  {
+   "n": 48,
+   "curso": "Historia",
+   "enunciado": "Dentro de los mecanismos de control y explotación en la economía virreinal; se contaba con una institución por la cual los jefes militares o nobles, españoles, se repartían a los indígenas y beneficiaban con su fuerza de trabajo o cobrándoles un tributo; era conocido como:",
+   "opciones": {
+    "a": "la encomienda",
+    "b": "las reducciones",
+    "c": "los repartos mercantiles",
+    "d": "la mita colonial",
+    "e": "el consulado"
+   },
+   "clave": "a",
+   "solucion": "En la **encomienda** se «encomendaba» un grupo de indígenas a un español, que cobraba su tributo o usaba su trabajo.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#48"
+  },
+  {
+   "n": 49,
+   "curso": "Historia",
+   "enunciado": "La obra cumbre de Montesquieu es:",
+   "opciones": {
+    "a": "El contrato social",
+    "b": "El espíritu de las leyes",
+    "c": "Cartas sobre los ingleses",
+    "d": "La enciclopedia",
+    "e": "La riqueza de las naciones"
+   },
+   "clave": "b",
+   "solucion": "***El espíritu de las leyes*** (1748), donde plantea la separación de poderes. (El contrato social es de Rousseau.)",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#49"
+  },
+  {
+   "n": 50,
+   "curso": "Historia",
+   "enunciado": "La proclamación de la independencia de las 13 colonias liderado por Washington, Jefferson y Franklin se dio en:",
+   "opciones": {
+    "a": "3er congreso de Filadelfia 4 de julio de 1776.",
+    "b": "2do congreso de Filadelfia 4 de julio de 1775.",
+    "c": "1er congreso de Filadelfia 4 de julio de 1774.",
+    "d": "Batalla de Yorktown 1781.",
+    "e": "Batalla de Saratoga 1777."
+   },
+   "clave": "a",
+   "solucion": "La Declaración de Independencia se aprobó el **4 de julio de 1776** en Filadelfia. (Históricamente fue el Segundo Congreso Continental; en las alternativas, la fecha correcta solo está en a.)",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#50"
+  },
+  {
+   "n": 51,
+   "curso": "Arte y Cultura",
+   "enunciado": "¿Quién pintó la obra Gioconda?",
+   "opciones": {
+    "a": "Miguel Ángel",
+    "b": "Rafael Sanzio",
+    "c": "Sandro Botticelli",
+    "d": "Leonardo Da Vinci",
+    "e": "Franz Marc"
+   },
+   "clave": "d",
+   "solucion": "*La Gioconda* (Mona Lisa) es de **Leonardo da Vinci**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#51"
+  },
+  {
+   "n": 52,
+   "curso": "Inglés",
+   "enunciado": "Correlaciona las siguientes preguntas con las respuestas: 1. What's your name? 2. Where are you from? 3. Are you a student? 4. See you next time? — a. I'm from Huancavelica, Perú. b. Ok, bye. c. Yes, I'm a student. d. I'm Pedro.",
+   "opciones": {
+    "a": "1d - 2a - 3c - 4b",
+    "b": "1b - 2c - 3d - 4a",
+    "c": "1b - 2a - 3c - 4d",
+    "d": "1b - 2d - 3a - 4c",
+    "e": "1d – 2c - 3a - 4b"
+   },
+   "clave": "a",
+   "solucion": "Name → I'm Pedro (d); from → Huancavelica (a); student → yes (c); see you → bye (b).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#52"
+  },
+  {
+   "n": 53,
+   "curso": "Quechua",
+   "enunciado": "¿Imaynataq achkapi kay rimay kanman? (¿Cómo sería en plural la expresión «Qamta yuyariyki»?)",
+   "opciones": {
+    "a": "Qamta yuyariyki.",
+    "b": "Qamta yuyarini.",
+    "c": "Qamta yuyariykichik.",
+    "d": "Qamta yuyarikuni.",
+    "e": "Qamkunata yuyariykichik."
+   },
+   "clave": "e",
+   "solucion": "En plural se pluralizan el pronombre (*qam* → **qamkuna**) y el verbo (-yki → **-ykichik**): *Qamkunata yuyariykichik* (los recuerdo a ustedes).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#53"
+  },
+  {
+   "n": 54,
+   "curso": "Educación Física",
+   "enunciado": "En un partido de fútbol dos estudiantes se tropiezan al intentar alcanzar el balón y pierden el equilibrio. Uno de ellos se queja de dolor al intentar mover el tobillo izquierdo. Además, no se puede mover, está inflamado y morado, ¿qué lesión presenta el estudiante?",
+   "opciones": {
+    "a": "desgarro",
+    "b": "luxación",
+    "c": "esguince",
+    "d": "fractura",
+    "e": "rotura"
+   },
+   "clave": "c",
+   "solucion": "Una torcedura del tobillo con dolor, inflamación y moretón es un **esguince** (lesión de ligamentos). *(Clave por verificar: la prueba original podría considerar fractura.)*",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#54",
+   "verificar": true
+  },
+  {
+   "n": 55,
+   "curso": "Educación para el Trabajo",
+   "enunciado": "¿Cuál de las siguientes alternativas corresponde a la definición de un modelo de NEGOCIO CANVAS?",
+   "opciones": {
+    "a": "Es una herramienta que fortalece las habilidades del emprendedor para innovar un bien o servicio.",
+    "b": "Es una herramienta que permite identificar el conocimiento técnico para elaborar un bien.",
+    "c": "Es una herramienta que nos ayuda a fortalecer nuestro conocimiento.",
+    "d": "Es una herramienta que describe el valor que la empresa crea, ofrece y comercializa.",
+    "e": "Es una herramienta para fortalecer nuestras habilidades de emprender un negocio."
+   },
+   "clave": "d",
+   "solucion": "El lienzo **Canvas** (Osterwalder) describe en 9 bloques cómo una empresa **crea, entrega y captura valor**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-2#55"
+  }
+ ],
+ "total": 55,
+ "puntuables": 55
+}

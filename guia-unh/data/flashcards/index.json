@@ -1,0 +1,160 @@
+{
+ "mazos": [
+  {
+   "curso": "Aptitud Comunicativa",
+   "slug": "aptitud-comunicativa",
+   "total": 44,
+   "archivo": "data/flashcards/aptitud-comunicativa.json"
+  },
+  {
+   "curso": "Aptitud Lógico Matemática",
+   "slug": "aptitud-logico-matematica",
+   "total": 43,
+   "archivo": "data/flashcards/aptitud-logico-matematica.json"
+  },
+  {
+   "curso": "Aritmética",
+   "slug": "aritmetica",
+   "total": 19,
+   "archivo": "data/flashcards/aritmetica.json"
+  },
+  {
+   "curso": "Arte y Cultura",
+   "slug": "arte-y-cultura",
+   "total": 9,
+   "archivo": "data/flashcards/arte-y-cultura.json"
+  },
+  {
+   "curso": "Biología",
+   "slug": "biologia",
+   "total": 11,
+   "archivo": "data/flashcards/biologia.json"
+  },
+  {
+   "curso": "Cívica",
+   "slug": "civica",
+   "total": 24,
+   "archivo": "data/flashcards/civica.json"
+  },
+  {
+   "curso": "Ecología",
+   "slug": "ecologia",
+   "total": 7,
+   "archivo": "data/flashcards/ecologia.json"
+  },
+  {
+   "curso": "Economía",
+   "slug": "economia",
+   "total": 24,
+   "archivo": "data/flashcards/economia.json"
+  },
+  {
+   "curso": "Educación Física",
+   "slug": "educacion-fisica",
+   "total": 10,
+   "archivo": "data/flashcards/educacion-fisica.json"
+  },
+  {
+   "curso": "Educación para el Trabajo",
+   "slug": "educacion-para-el-trabajo",
+   "total": 10,
+   "archivo": "data/flashcards/educacion-para-el-trabajo.json"
+  },
+  {
+   "curso": "Estadística y Probabilidades",
+   "slug": "estadistica-y-probabilidades",
+   "total": 13,
+   "archivo": "data/flashcards/estadistica-y-probabilidades.json"
+  },
+  {
+   "curso": "Filosofía",
+   "slug": "filosofia",
+   "total": 23,
+   "archivo": "data/flashcards/filosofia.json"
+  },
+  {
+   "curso": "Física",
+   "slug": "fisica",
+   "total": 7,
+   "archivo": "data/flashcards/fisica.json"
+  },
+  {
+   "curso": "Geografía",
+   "slug": "geografia",
+   "total": 22,
+   "archivo": "data/flashcards/geografia.json"
+  },
+  {
+   "curso": "Geometría",
+   "slug": "geometria",
+   "total": 18,
+   "archivo": "data/flashcards/geometria.json"
+  },
+  {
+   "curso": "Historia",
+   "slug": "historia",
+   "total": 24,
+   "archivo": "data/flashcards/historia.json"
+  },
+  {
+   "curso": "Inglés",
+   "slug": "ingles",
+   "total": 9,
+   "archivo": "data/flashcards/ingles.json"
+  },
+  {
+   "curso": "Lenguaje",
+   "slug": "lenguaje",
+   "total": 25,
+   "archivo": "data/flashcards/lenguaje.json"
+  },
+  {
+   "curso": "Literatura",
+   "slug": "literatura",
+   "total": 23,
+   "archivo": "data/flashcards/literatura.json"
+  },
+  {
+   "curso": "Quechua",
+   "slug": "quechua",
+   "total": 9,
+   "archivo": "data/flashcards/quechua.json"
+  },
+  {
+   "curso": "Química",
+   "slug": "quimica",
+   "total": 8,
+   "archivo": "data/flashcards/quimica.json"
+  },
+  {
+   "curso": "Sicología",
+   "slug": "sicologia",
+   "total": 23,
+   "archivo": "data/flashcards/sicologia.json"
+  },
+  {
+   "curso": "Sicotécnico",
+   "slug": "sicotecnico",
+   "total": 65,
+   "archivo": "data/flashcards/sicotecnico.json"
+  },
+  {
+   "curso": "Tecnologías Computacionales",
+   "slug": "tecnologias-computacionales",
+   "total": 15,
+   "archivo": "data/flashcards/tecnologias-computacionales.json"
+  },
+  {
+   "curso": "Trigonometría",
+   "slug": "trigonometria",
+   "total": 8,
+   "archivo": "data/flashcards/trigonometria.json"
+  },
+  {
+   "curso": "Álgebra",
+   "slug": "algebra",
+   "total": 19,
+   "archivo": "data/flashcards/algebra.json"
+  }
+ ]
+}

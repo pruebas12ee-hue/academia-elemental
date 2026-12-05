@@ -1,0 +1,905 @@
+{
+ "id": "ordinario-2023-II",
+ "titulo": "Examen Ordinario 2023-II",
+ "tipo": "Ordinario",
+ "fecha": "Domingo 12 de marzo",
+ "canal": "B",
+ "fuente": "Canal_B.pdf, págs. 19-24",
+ "orden": 4,
+ "preguntas": [
+  {
+   "n": 1,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Se juega un triangular de fútbol entre los equipos «Unión San Cristóbal, Unión Deportivo Ascensión y Club Social Diablos Rojos». La tabla de goles a favor (GF) y en contra (GC) queda así: Unión San Cristóbal GF 3, GC 6; Unión Deportivo Ascensión GF 5, GC 1; Club Social Diablos Rojos GF 3, GC 4. ¿Cuántos goles se anotaron en el partido Unión San Cristóbal versus Club Social Diablos Rojos?",
+   "opciones": {
+    "a": "1",
+    "b": "2",
+    "c": "5",
+    "d": "4",
+    "e": "6"
+   },
+   "clave": "c",
+   "solucion": "Partido USC–CSDR: USC anota $c$ y recibe $d$. Partido UDA–CSDR: CSDR anota $f$.\n- Goles a favor de USC: $a+c=3$ ($a$ = goles de USC a UDA).\n- Goles a favor de CSDR: $d+f=3$.\n- Goles en contra de UDA: $a+f=1$.\n$$c+d=(a+c)+(d+f)-(a+f)=3+3-1=5$$",
+   "puntua": true,
+   "id": "ordinario-2023-II#1"
+  },
+  {
+   "n": 2,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Calcule «M» en: $M=\\sqrt[2^{2023}]{\\underbrace{(3\\times5\\times17\\times257\\times\\dots)}_{2023\\text{ factores}}+1}$",
+   "opciones": {
+    "a": "15",
+    "b": "2",
+    "c": "2023",
+    "d": "4",
+    "e": "8"
+   },
+   "clave": "b",
+   "solucion": "Los factores son $2^{2^k}+1$ para $k=0,1,\\dots,2022$. Usando $(2-1)(2+1)(2^2+1)\\cdots(2^{2^{n-1}}+1)=2^{2^n}-1$:\n$$3\\cdot5\\cdot17\\cdots=2^{2^{2023}}-1\\Rightarrow M=\\sqrt[2^{2023}]{2^{2^{2023}}}=2$$",
+   "puntua": true,
+   "id": "ordinario-2023-II#2"
+  },
+  {
+   "n": 3,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Celso y Elizabeth tienen la misma cantidad de dinero. Para que Celso tenga S/ 2024 más, ¿cuánto tiene que darle Elizabeth a Celso?",
+   "opciones": {
+    "a": "2024",
+    "b": "1000",
+    "c": "2000",
+    "d": "1012",
+    "e": "1020"
+   },
+   "clave": "d",
+   "solucion": "Si le da $x$: $(c+x)-(c-x)=2x=2024\\Rightarrow x=1012$.",
+   "puntua": true,
+   "id": "ordinario-2023-II#3"
+  },
+  {
+   "n": 4,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Tengo el doble de tu edad; pero él tiene el triple de la mía, si dentro de 6 años tu edad sumada a la mía será 30 años menos que la edad de él, ¿qué edad tengo?",
+   "opciones": {
+    "a": "18",
+    "b": "24",
+    "c": "20",
+    "d": "10",
+    "e": "12"
+   },
+   "clave": "b",
+   "solucion": "Tú $=t$, yo $=2t$, él $=6t$.\n$$(t+6)+(2t+6)=(6t+6)-30\\Rightarrow 3t+12=6t-24\\Rightarrow t=12$$\nYo tengo $2t=24$.",
+   "puntua": true,
+   "id": "ordinario-2023-II#4"
+  },
+  {
+   "n": 5,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "En el gráfico, los segmentos internos del triángulo ABC son medianas. Si el área del triángulo ABC es 168 m², halle el área de la región sombreada.",
+   "opciones": {
+    "a": "15 m²",
+    "b": "10 m²",
+    "c": "22 m²",
+    "d": "21 m²",
+    "e": "20 m²"
+   },
+   "clave": "d",
+   "solucion": "Cada mediana divide un triángulo en dos de igual área:\n$168\\xrightarrow{\\;CM\\;}84\\xrightarrow{\\;MN\\;}42\\xrightarrow{\\;NP\\;}21$ m².",
+   "puntua": true,
+   "imagen": "img/ordinario-2023-II_q05.jpg",
+   "id": "ordinario-2023-II#5"
+  },
+  {
+   "n": 6,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "La familia Maldini, compuesta por la madre Liz y el padre Tito y sus 7 hijos van al cine, ¿de cuántas maneras diferentes se puede colocar en una fila los 9 miembros de la familia, si Liz y Tito en particular siempre van a estar juntos?",
+   "opciones": {
+    "a": "80640",
+    "b": "80030",
+    "c": "88460",
+    "d": "86660",
+    "e": "70740"
+   },
+   "clave": "a",
+   "solucion": "Liz y Tito forman un bloque, así que se ordenan 8 elementos y el bloque puede ir en 2 órdenes:\n$$8!\\times2!=40320\\times2=80640$$",
+   "puntua": true,
+   "id": "ordinario-2023-II#6"
+  },
+  {
+   "n": 7,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Añade los conectores que precisen el contenido de la siguiente oración: Cuando me lo contaron, no lo creí ________ me parecía algo del todo inverosímil. Hoy estoy seguro de que es verdad, ________ no quisiera saberlo.",
+   "opciones": {
+    "a": "si - entonces",
+    "b": "ni - porque",
+    "c": "porque - pero",
+    "d": "pues - ya que",
+    "e": "dado que - si"
+   },
+   "clave": "c",
+   "solucion": "No lo creí **porque** (causa) me parecía inverosímil… es verdad, **pero** (contraste) no quisiera saberlo.",
+   "puntua": true,
+   "id": "ordinario-2023-II#7"
+  },
+  {
+   "n": 8,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Complete la oración siguiente: Ayer me sucedió algo que no ________; lo que confirma que la vida puede darte muchas ________.",
+   "opciones": {
+    "a": "deseaba - aventuras",
+    "b": "creí - amarguras",
+    "c": "previa - miserias",
+    "d": "esperaba - sorpresas",
+    "e": "creía - insidias"
+   },
+   "clave": "d",
+   "solucion": "Algo que no se **esperaba** es, justamente, una **sorpresa**.",
+   "puntua": true,
+   "id": "ordinario-2023-II#8"
+  },
+  {
+   "n": 9,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Identifique la oración que debes eliminar. (I) La respiración aporta a las células el oxígeno que necesitan. (II) Las libera también del dióxido de carbono producido en el curso de las «combustiones viales». (III) La respiración es vital para que el organismo pueda cumplir con sus funciones. (IV) En la respiración intervienen diversos órganos del cuerpo. (V) Existe relación entre las células y la respiración.",
+   "opciones": {
+    "a": "I",
+    "b": "IV",
+    "c": "II",
+    "d": "III",
+    "e": "V"
+   },
+   "clave": "e",
+   "solucion": "La oración V es **redundante**: la relación entre células y respiración ya está dicha en I y II.",
+   "puntua": true,
+   "id": "ordinario-2023-II#9"
+  },
+  {
+   "n": 10,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Lea el texto: El distrito de Yuraq Paqcha tiene una larga historia de conflicto sobre tierras con las haciendas que lo rodean por todos lados. La postura defensiva con que resiste la presencia de forasteros es conscientemente económica. Los paqchanos suponen que todo el mundo está buscando constantemente más tierras, animales y bienes (en ese orden de importancia). Los hombres hablan con romántica imaginación de «enamorarse» de una chacra o de una huerta. Muchos paqchanos han luchado con parientes o vecinos para obtener o defender sus propiedades. Los forasteros representan una amenaza desconocida pero evidente y poderosa para el bienestar de los paqchanos. Los abuelos de algunas familias ricas y poderosas compraron tierras en Yuraq Paqcha a comienzos del siglo XX, pero ahora las presiones demográficas han elevado los precios y han aumentado la presión social contra cualquier paqchano que quisiera vender tierras a un forastero. También existe la creencia de que los forasteros o sus descendientes están más dispuestos a robar, y en la gente con apellidos «foráneos» recae la mayor sospecha, aun cuando hayan nacido en la comunidad. — Los paqchanos rechazan a los foráneos fundamentalmente porque ________.",
+   "opciones": {
+    "a": "su presencia afecta las creencias de los comuneros",
+    "b": "los foráneos atentan contra la identidad cultural",
+    "c": "suponen que todos están buscando tierras y otros bienes",
+    "d": "los forasteros representan a los invasores de tierras",
+    "e": "los paqchanos son hostiles con los invasores"
+   },
+   "clave": "c",
+   "solucion": "El texto dice que la postura defensiva es **económica**: los paqchanos suponen que todos buscan tierras, animales y bienes.",
+   "puntua": true,
+   "id": "ordinario-2023-II#10"
+  },
+  {
+   "n": 11,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "(Texto de Yuraq Paqcha) Si hubiera robo en la comunidad, el paqchano lo atribuiría a ________.",
+   "opciones": {
+    "a": "un paqchano pobre",
+    "b": "un hijo de forastero",
+    "c": "un ser desconocido",
+    "d": "un error involuntario",
+    "e": "una costumbre ancestral"
+   },
+   "clave": "b",
+   "solucion": "Según el texto, los forasteros **o sus descendientes** son vistos como más dispuestos a robar.",
+   "puntua": true,
+   "id": "ordinario-2023-II#11"
+  },
+  {
+   "n": 12,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "(Texto de Yuraq Paqcha) Para los paqchanos, la amenaza de los forasteros es fundamentalmente de índole ________.",
+   "opciones": {
+    "a": "económico",
+    "b": "cultural",
+    "c": "religioso",
+    "d": "artística",
+    "e": "político"
+   },
+   "clave": "a",
+   "solucion": "«La postura defensiva… es conscientemente **económica**».",
+   "puntua": true,
+   "id": "ordinario-2023-II#12"
+  },
+  {
+   "n": 13,
+   "curso": "Tecnologías Computacionales",
+   "enunciado": "El software libre, se utiliza para elaborar con rapidez y facilidad entornos modulares personalizados y abiertos, a diferencia de las plataformas comerciales. Indique lo que no corresponde a la plataforma virtual de software libre.",
+   "opciones": {
+    "a": "Claro line",
+    "b": "Moodle",
+    "c": "Dokeos",
+    "d": "GNU/Linux",
+    "e": "Chamilo"
+   },
+   "clave": "d",
+   "solucion": "Claroline, Moodle, Dokeos y Chamilo son **plataformas virtuales de aprendizaje** libres. **GNU/Linux** es un sistema operativo, no una plataforma virtual.",
+   "puntua": true,
+   "id": "ordinario-2023-II#13"
+  },
+  {
+   "n": 14,
+   "curso": "Tecnologías Computacionales",
+   "enunciado": "Las redes sociales ofrecen un amplio abanico de posibilidades para la interacción entre docentes, estudiantes, padres de familia y autoridades de una institución educativa. Indique lo que no corresponde a una red social en el uso de la educación.",
+   "opciones": {
+    "a": "Twitter",
+    "b": "Classroom",
+    "c": "Global Education Collaborative",
+    "d": "Edutac",
+    "e": "Comenius Programme Network"
+   },
+   "clave": "b",
+   "solucion": "Google **Classroom** es una plataforma de gestión del aprendizaje (LMS), no una red social. *(Clave por verificar.)*",
+   "puntua": true,
+   "id": "ordinario-2023-II#14",
+   "verificar": true
+  },
+  {
+   "n": 15,
+   "curso": "Sicotécnico",
+   "enunciado": "Halle el término que continúa en: $\\frac{\\sqrt2}{O};\\frac{2}{S};\\frac{\\sqrt6}{E};\\frac{2\\sqrt2}{R};\\frac{\\sqrt{10}}{G};\\frac{2\\sqrt3}{N};\\dots$",
+   "opciones": {
+    "a": "$\\frac{\\sqrt{14}}{I}$",
+    "b": "$\\frac{\\sqrt{12}}{Y}$",
+    "c": "$\\frac{\\sqrt{15}}{M}$",
+    "d": "$\\frac{\\sqrt{14}}{N}$",
+    "e": "$\\frac{\\sqrt{12}}{I}$"
+   },
+   "clave": "a",
+   "solucion": "Numeradores: $\\sqrt2,\\sqrt4,\\sqrt6,\\sqrt8,\\sqrt{10},\\sqrt{12}\\Rightarrow\\sqrt{14}$.\nPara las letras se toma la clave del examen: **I**. *(La regla de las letras no es clara; clave por verificar.)*",
+   "puntua": true,
+   "id": "ordinario-2023-II#15",
+   "verificar": true
+  },
+  {
+   "n": 16,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuántos palitos hay que mover como mínimo para que la igualdad incorrecta que se da a continuación (8 + 6 = 10), se convierta en una igualdad verdadera?",
+   "opciones": {
+    "a": "5",
+    "b": "4",
+    "c": "1",
+    "d": "3",
+    "e": "2"
+   },
+   "clave": "e",
+   "solucion": "- **Movimiento 1:** el palito inferior izquierdo del **8** se pasa al medio del **0**: el 8 queda como **9** y el 0 como **8**.\n- **Movimiento 2:** en el **6** el palito inferior izquierdo se pasa arriba a la derecha: queda **9**.\n$$9+9=18$$\nBastan **2 movimientos**.",
+   "puntua": true,
+   "id": "ordinario-2023-II#16"
+  },
+  {
+   "n": 17,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Qué número falta? Fila superior: 3, 12, 60, 60, ? · Fila inferior: 4, 5, 1, 3, 2",
+   "opciones": {
+    "a": "150",
+    "b": "152",
+    "c": "180",
+    "d": "120",
+    "e": "160"
+   },
+   "clave": "c",
+   "solucion": "Cada número de arriba es el anterior por el número de abajo:\n$3\\cdot4=12$, $12\\cdot5=60$, $60\\cdot1=60$, $60\\cdot3=180$.",
+   "puntua": true,
+   "id": "ordinario-2023-II#17"
+  },
+  {
+   "n": 18,
+   "curso": "Sicotécnico",
+   "enunciado": "Determine el número que falta.",
+   "opciones": {
+    "a": "60",
+    "b": "44",
+    "c": "40",
+    "d": "50",
+    "e": "36"
+   },
+   "clave": "e",
+   "solucion": "Centro $=$ (suma de las esquinas superiores) × (diferencia de las inferiores):\n$(3+2)(13-8)=25$ ✓; $(5+6)(9-5)=44$ ✓.\n$$x=(2+7)(8-4)=36$$",
+   "puntua": true,
+   "imagen": "img/ordinario-2023-II_q18.jpg",
+   "id": "ordinario-2023-II#18"
+  },
+  {
+   "n": 19,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuántos cuadriláteros hay en la siguiente figura?",
+   "opciones": {
+    "a": "35",
+    "b": "32",
+    "c": "33",
+    "d": "36",
+    "e": "37"
+   },
+   "clave": "a",
+   "solucion": "- Cabeza: columnas laterales $3+3$, fila inferior $4$ más, ojos y boca $3$ → 13.\n- Cuello: 1. Cuerpo (3 partes en fila): $6$.\n- Brazos: barra + franja inclinada $2+2=4$.\n- Piernas: cada una con su pie da $5$ (pierna, 2 celdas del pie, pie completo, pierna + celda), más el travesaño: $5+5+1=11$.\n$$13+1+6+4+11=35$$\n*(Conteo por verificar con la figura original.)*",
+   "puntua": true,
+   "imagen": "img/ordinario-2023-II_q19.jpg",
+   "id": "ordinario-2023-II#19",
+   "verificar": true
+  },
+  {
+   "n": 20,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Con cuántos colores como mínimo se puede pintar la siguiente figura de modo que los cuadraditos vecinos tengan colores diferentes?",
+   "opciones": {
+    "a": "5",
+    "b": "4",
+    "c": "1",
+    "d": "3",
+    "e": "2"
+   },
+   "clave": "d",
+   "solucion": "Las filas están desfasadas (como ladrillos): cada cuadradito toca a dos de la fila de arriba que también se tocan entre sí. Se forman tríos de vecinos mutuos, así que se necesitan **3 colores**, y con 3 alcanza.",
+   "puntua": true,
+   "imagen": "img/ordinario-2023-II_q20.jpg",
+   "id": "ordinario-2023-II#20"
+  },
+  {
+   "n": 21,
+   "curso": "Aritmética",
+   "enunciado": "Tres hermanos se reparten una herencia, dos de ellos de 18 años y 32 años, discuten si hacerlo en forma DP o IP a sus edades, consultan con el tercero, este responde me da igual. Calcule la novena parte de la suma de cifras de dicha herencia, si el tercer hermano recibió S/ 4320.",
+   "opciones": {
+    "a": "2",
+    "b": "1",
+    "c": "3",
+    "d": "6",
+    "e": "5"
+   },
+   "clave": "b",
+   "solucion": "Al tercero le da igual si su edad es la media geométrica: $x=\\sqrt{18\\cdot32}=24$.\nDP: $\\frac{24}{18+32+24}H=\\frac{24}{74}H=4320\\Rightarrow H=13\\,320$.\nSuma de cifras $=9\\Rightarrow \\frac99=1$.",
+   "puntua": true,
+   "id": "ordinario-2023-II#21"
+  },
+  {
+   "n": 22,
+   "curso": "Aritmética",
+   "enunciado": "En un sistema de base «x» se tiene: $63-27=35$, calcule el valor de $\\frac29x$.",
+   "opciones": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5",
+    "e": "6"
+   },
+   "clave": "a",
+   "solucion": "$(6x+3)-(2x+7)=3x+5\\Rightarrow 4x-4=3x+5\\Rightarrow x=9$.\n$$\\tfrac29\\cdot9=2$$",
+   "puntua": true,
+   "id": "ordinario-2023-II#22"
+  },
+  {
+   "n": 23,
+   "curso": "Álgebra",
+   "enunciado": "Determine el valor de «M» en: $M=\\dfrac{\\frac{2023}{2022}\\div\\frac{2021}{2020}\\div\\frac{2019}{2018}}{\\frac{2023}{2022}\\times\\frac{2020}{2021}\\times\\frac{2018}{2019}}$",
+   "opciones": {
+    "a": "½",
+    "b": "4",
+    "c": "3",
+    "d": "2",
+    "e": "1"
+   },
+   "clave": "e",
+   "solucion": "Dividir es multiplicar por el inverso: el numerador es $\\frac{2023}{2022}\\cdot\\frac{2020}{2021}\\cdot\\frac{2018}{2019}$, igual al denominador → $M=1$.",
+   "puntua": true,
+   "id": "ordinario-2023-II#23"
+  },
+  {
+   "n": 24,
+   "curso": "Álgebra",
+   "enunciado": "Calcule $M=-\\begin{vmatrix}1&2\\\\3&4\\end{vmatrix}-\\begin{vmatrix}4&5\\\\6&7\\end{vmatrix}-\\begin{vmatrix}8&9\\\\10&11\\end{vmatrix}-\\begin{vmatrix}11&12\\\\13&14\\end{vmatrix}$",
+   "opciones": {
+    "a": "6",
+    "b": "8",
+    "c": "10",
+    "d": "12",
+    "e": "14"
+   },
+   "clave": "b",
+   "solucion": "Cada determinante de la forma $\\begin{vmatrix}a&a+1\\\\a+2&a+3\\end{vmatrix}=a(a+3)-(a+1)(a+2)=-2$.\n$$M=-(-2)\\cdot4=8$$",
+   "puntua": true,
+   "id": "ordinario-2023-II#24"
+  },
+  {
+   "n": 25,
+   "curso": "Geometría",
+   "enunciado": "Un postulante de la «UNH» está practicando problemas del tema de cuadriláteros inscritos en una circunferencia y se encuentra frente al gráfico mostrado, donde $\\alpha=2\\theta$ y la medida de su radio es de $\\frac{2\\sqrt3}{3}$ cm, «o» centro de la circunferencia, ¿cuál será la longitud de la cuerda BD?",
+   "opciones": {
+    "a": "$\\sqrt2$ cm",
+    "b": "$\\sqrt3$ cm",
+    "c": "3 cm",
+    "d": "1 cm",
+    "e": "2 cm"
+   },
+   "clave": "e",
+   "solucion": "En un cuadrilátero inscrito, los ángulos opuestos suman $180^\\circ$: $\\alpha+\\theta=3\\theta=180^\\circ\\Rightarrow\\theta=60^\\circ$.\nLey de senos (cuerda $=2R\\sin\\theta$):\n$$BD=2\\cdot\\tfrac{2\\sqrt3}{3}\\cdot\\tfrac{\\sqrt3}{2}=2\\text{ cm}$$",
+   "puntua": true,
+   "imagen": "img/ordinario-2023-II_q25.jpg",
+   "id": "ordinario-2023-II#25"
+  },
+  {
+   "n": 26,
+   "curso": "Trigonometría",
+   "enunciado": "Si $a\\sin x+\\dfrac{\\cos x}{b}=a$, determine $a\\cos x-\\dfrac{\\sin x}{b}$.",
+   "opciones": {
+    "a": "b",
+    "b": "1/b",
+    "c": "2/b",
+    "d": "b/2",
+    "e": "2b"
+   },
+   "clave": "b",
+   "solucion": "Sean $P=a\\sin x+\\frac{\\cos x}{b}$ y $Q=a\\cos x-\\frac{\\sin x}{b}$. Los términos cruzados se cancelan:\n$$P^2+Q^2=a^2+\\tfrac1{b^2}$$\nCon $P=a$: $Q^2=\\frac1{b^2}\\Rightarrow Q=\\frac1b$ (tomando el valor positivo).",
+   "puntua": true,
+   "id": "ordinario-2023-II#26"
+  },
+  {
+   "n": 27,
+   "curso": "Estadística y Probabilidades",
+   "enunciado": "Con el propósito de conocer las causas por las que los estudiantes no consumen productos naturales enlatados, la consultora PATA MINING TODAY aplicó una encuesta a 400 estudiantes de diferentes instituciones educativas del nivel superior de la ciudad de Arequipa. Los resultados obtenidos en relación al género se muestran en la tabla de contingencia. Si se selecciona un estudiante al azar, ¿cuál es la probabilidad, que sea hombre o afirme que el motivo del no consumo de productos naturales sea frescura?",
+   "opciones": {
+    "a": "0,255",
+    "b": "0,505",
+    "c": "0,725",
+    "d": "0,705",
+    "e": "0,815"
+   },
+   "clave": "c",
+   "solucion": "$$P(H\\cup F)=P(H)+P(F)-P(H\\cap F)=\\frac{223+140-73}{400}=\\frac{290}{400}=0{,}725$$",
+   "puntua": true,
+   "imagen": "img/ordinario-2023-II_q27.jpg",
+   "id": "ordinario-2023-II#27"
+  },
+  {
+   "n": 28,
+   "curso": "Lenguaje",
+   "enunciado": "¿Cuántos sustantivos contiene la oración «La flor de retama florece amarillita en la plazuela de Huanta»?",
+   "opciones": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5",
+    "e": "6"
+   },
+   "clave": "c",
+   "solucion": "Sustantivos: **flor, retama, plazuela, Huanta** = 4. (Amarillita es adjetivo.)",
+   "puntua": true,
+   "id": "ordinario-2023-II#28"
+  },
+  {
+   "n": 29,
+   "curso": "Lenguaje",
+   "enunciado": "¿Cuál de las oraciones presenta un verbo transitivo?",
+   "opciones": {
+    "a": "Pedro llegó tarde a su casa.",
+    "b": "Elías escribe una carta a su madre.",
+    "c": "Llueve mucho en Huancavelica.",
+    "d": "Tu casa parece un palacio.",
+    "e": "Las estrellas tiritan allá, en la bóveda celeste."
+   },
+   "clave": "b",
+   "solucion": "«Escribe» lleva objeto directo (**una carta**): es transitivo.",
+   "puntua": true,
+   "id": "ordinario-2023-II#29"
+  },
+  {
+   "n": 30,
+   "curso": "Lenguaje",
+   "enunciado": "Señale la palabra donde una sílaba merece acento gráfico.",
+   "opciones": {
+    "a": "corrector",
+    "b": "craneofacial",
+    "c": "crepusculo",
+    "d": "deshumanizante",
+    "e": "quebrantamiento"
+   },
+   "clave": "c",
+   "solucion": "**Cre-pús-cu-lo** es esdrújula: siempre lleva tilde.",
+   "puntua": true,
+   "id": "ordinario-2023-II#30"
+  },
+  {
+   "n": 31,
+   "curso": "Literatura",
+   "enunciado": "En la Odisea, ¿en qué aventura Ulises se encuentra con el adivino Tiresias?",
+   "opciones": {
+    "a": "en el descenso al Hades",
+    "b": "en su retorno al palacio",
+    "c": "en su encuentro con el cíclope Polifemo",
+    "d": "en el país de los feacios",
+    "e": "en la isla de la hechicera Circe"
+   },
+   "clave": "a",
+   "solucion": "Por consejo de Circe, Ulises **desciende al Hades** (canto XI) para consultar al adivino Tiresias.",
+   "puntua": true,
+   "id": "ordinario-2023-II#31"
+  },
+  {
+   "n": 32,
+   "curso": "Literatura",
+   "enunciado": "Lazarillo de Tormes es ________ que presenta ________.",
+   "opciones": {
+    "a": "una novela - narración en tercera persona",
+    "b": "una epopeya - narrador autofiográfico",
+    "c": "una novela - narrador en primera persona",
+    "d": "un relato - narraciones intercoladas",
+    "e": "un cuento - diversos tipos de narrados"
+   },
+   "clave": "c",
+   "solucion": "Es una **novela** picaresca narrada por Lázaro en **primera persona** (autobiografía ficticia).",
+   "puntua": true,
+   "id": "ordinario-2023-II#32"
+  },
+  {
+   "n": 33,
+   "curso": "Física",
+   "enunciado": "Un auto de 2,5 m de longitud que experimenta un MRU demora 6 s en pasar completamente por el puente (48,5 m). Determine su rapidez.",
+   "opciones": {
+    "a": "13,0 m/s",
+    "b": "12,4 m/s",
+    "c": "10,4 m/s",
+    "d": "8,5 m/s",
+    "e": "6,5 m/s"
+   },
+   "clave": "d",
+   "solucion": "Para pasar **completamente** recorre el puente más su propia longitud:\n$$v=\\frac{48{,}5+2{,}5}{6}=\\frac{51}{6}=8{,}5\\text{ m/s}$$",
+   "puntua": true,
+   "imagen": "img/ordinario-2023-II_q33.jpg",
+   "id": "ordinario-2023-II#33"
+  },
+  {
+   "n": 34,
+   "curso": "Química",
+   "enunciado": "En un recipiente se almacena 2 mol de hidrógeno gaseoso en condiciones normales, ¿cuál es el volumen o capacidad del recipiente?",
+   "opciones": {
+    "a": "22,4 L",
+    "b": "44,8 L",
+    "c": "36,2 L",
+    "d": "12,0 L",
+    "e": "2,0 L"
+   },
+   "clave": "b",
+   "solucion": "En condiciones normales, 1 mol de gas ocupa 22,4 L: $V=2\\times22{,}4=44{,}8$ L.",
+   "puntua": true,
+   "id": "ordinario-2023-II#34"
+  },
+  {
+   "n": 35,
+   "curso": "Biología",
+   "enunciado": "Con respeto al núcleo, determine la verdad (V) o falsedad (F): I. El nucléolo forma las proteínas histonas. II. El carioplasma es la matriz del núcleo. III. La cromatina está formada por ADN e histonas. IV. La heterocromatina de una célula generalmente está inactiva.",
+   "opciones": {
+    "a": "VVFF",
+    "b": "VVFV",
+    "c": "FVFF",
+    "d": "FFFF",
+    "e": "FVVV"
+   },
+   "clave": "e",
+   "solucion": "I es falsa: el nucléolo forma **ribosomas** (ARNr); las histonas se sintetizan en el citoplasma. II, III y IV son verdaderas → **FVVV**.",
+   "puntua": true,
+   "id": "ordinario-2023-II#35"
+  },
+  {
+   "n": 36,
+   "curso": "Biología",
+   "enunciado": "La no disyunción del cromosoma sexual «X» en los humanos puede ocasionar el nacimiento de ________.",
+   "opciones": {
+    "a": "una superhembra",
+    "b": "una niña con síndrome de Cri Du Chat",
+    "c": "un niño con cariotipo XYY",
+    "d": "un niño con síndrome de Down",
+    "e": "una niña con síndrome de Patau"
+   },
+   "clave": "a",
+   "solucion": "La no disyunción del X puede producir **XXX (superhembra)**, XXY (Klinefelter) o X0 (Turner). Down (21) y Patau (13) son autosómicos; XYY viene del Y; Cri du Chat es una deleción.",
+   "puntua": true,
+   "id": "ordinario-2023-II#36"
+  },
+  {
+   "n": 37,
+   "curso": "Ecología",
+   "enunciado": "El más grande ecosistema del mundo es ________.",
+   "opciones": {
+    "a": "la biósfera más la atmósfera",
+    "b": "la biósfera más la litósfera",
+    "c": "la comunidad y su ambiente",
+    "d": "la ecósfera",
+    "e": "un bioma"
+   },
+   "clave": "d",
+   "solucion": "La **ecósfera** (biósfera + todos los factores abióticos del planeta) es el ecosistema más grande.",
+   "puntua": true,
+   "id": "ordinario-2023-II#37"
+  },
+  {
+   "n": 38,
+   "curso": "Cívica",
+   "enunciado": "Ante la inminente situación ocasionada por el ciclón «Yaku» en el norte del Perú, la institución que coordina la respuesta para enfrentar el desastre es el ________ desarrollando así la gestión ________.",
+   "opciones": {
+    "a": "Instituto Nacional de Economía - prospectiva",
+    "b": "Instituto Nacional de Meteorología - prospectiva",
+    "c": "Instituto Geofísico del Perú - correctiva",
+    "d": "Instituto de Gestión de Riesgos y Desastres - activa",
+    "e": "Instituto Nacional de Defensa Civil - reactiva"
+   },
+   "clave": "e",
+   "solucion": "La respuesta ante la emergencia la coordina el **INDECI**: es gestión **reactiva**.",
+   "puntua": true,
+   "id": "ordinario-2023-II#38"
+  },
+  {
+   "n": 39,
+   "curso": "Cívica",
+   "enunciado": "Cuando el congreso de la república del Perú, interpela la actuación de un ministro, está cumpliendo su función ________.",
+   "opciones": {
+    "a": "legislativa",
+    "b": "política",
+    "c": "administrativa",
+    "d": "económica",
+    "e": "ejecutiva"
+   },
+   "clave": "b",
+   "solucion": "La interpelación es un mecanismo de **control político** (fiscalización) del Congreso, no de su función legislativa.",
+   "puntua": true,
+   "id": "ordinario-2023-II#39"
+  },
+  {
+   "n": 40,
+   "curso": "Sicología",
+   "enunciado": "No es un planteamiento de la teoría del aprendizaje sociocultural de Lev Vigotsky.",
+   "opciones": {
+    "a": "El hombre se apropia de la cultura de manera activa",
+    "b": "El lenguaje es un mediador de la cultura.",
+    "c": "El mediador interviene en la zona de desarrollo próximo.",
+    "d": "La zona de desarrollo próximo es la distancia entre la zona de desarrollo real y potencial.",
+    "e": "El nivel de desarrollo potencial es cuando el sujeto realiza una tarea sin ayuda."
+   },
+   "clave": "e",
+   "solucion": "Hacer la tarea **sin ayuda** corresponde al nivel de desarrollo **real**. El potencial es lo que logra **con ayuda**.",
+   "puntua": true,
+   "id": "ordinario-2023-II#40"
+  },
+  {
+   "n": 41,
+   "curso": "Sicología",
+   "enunciado": "Según Maslow, cuando una persona aporta dinero para su jubilación está motivado por necesidades de ________; mientras si busca prestigio y reconocimiento lo hace por necesidades de ________.",
+   "opciones": {
+    "a": "seguridad - estimación",
+    "b": "pertenencia - seguridad",
+    "c": "autorrealización - pertenencia",
+    "d": "seguridad - autorrealización",
+    "e": "estimación - seguridad"
+   },
+   "clave": "a",
+   "solucion": "Jubilación → **seguridad**; prestigio y reconocimiento → **estima**.",
+   "puntua": true,
+   "id": "ordinario-2023-II#41"
+  },
+  {
+   "n": 42,
+   "curso": "Filosofía",
+   "enunciado": "Si pensáramos que el mundo produce angustia, miedo, sufrimiento y el hombre es un ser para la muerte, estamos asumiendo una postura ________.",
+   "opciones": {
+    "a": "voluntarista",
+    "b": "intuicionista",
+    "c": "pragmática",
+    "d": "existencialista",
+    "e": "realista"
+   },
+   "clave": "d",
+   "solucion": "Angustia y «ser para la muerte» (Heidegger) son ideas del **existencialismo**.",
+   "puntua": true,
+   "id": "ordinario-2023-II#42"
+  },
+  {
+   "n": 43,
+   "curso": "Filosofía",
+   "enunciado": "Ante la pregunta, ¿existe Dios?",
+   "opciones": {
+    "a": "El crítico considera que es posible dar respuesta solo por intelectuales.",
+    "b": "El racionalista asume que solo se puede responder cotejando con la realidad.",
+    "c": "El agnóstico no da respuesta alguna porque es un ente metafísico.",
+    "d": "El relativista afirma que es posible conocer a Dios por todos los hombres.",
+    "e": "El escéptico afirma la posibilidad de conocer solo una parte de la respuesta."
+   },
+   "clave": "c",
+   "solucion": "El **agnóstico** suspende el juicio: Dios, como realidad metafísica, está más allá de lo que se puede conocer.",
+   "puntua": true,
+   "id": "ordinario-2023-II#43"
+  },
+  {
+   "n": 44,
+   "curso": "Geografía",
+   "enunciado": "Relacione, según corresponda: I. Luna nueva · II. Luna llena · III. Cuarto creciente · IV. Cuarto decreciente (ver figuras A, B, C, D).",
+   "opciones": {
+    "a": "ID, IIB, IIIC, IVA",
+    "b": "IB, IID, IIIA, IVC",
+    "c": "ID, IIB, IIIA, IVC",
+    "d": "IB, IID, IIIC, IVA",
+    "e": "IA, IIB, IIIC, IVD"
+   },
+   "clave": "c",
+   "solucion": "Luna entre el Sol y la Tierra → **nueva (D)**; Luna al lado opuesto del Sol → **llena (B)**. La Luna gira en sentido antihorario: desde la nueva pasa primero a A (**creciente**) y después de la llena a C (**menguante**).",
+   "puntua": true,
+   "imagen": "img/ordinario-2023-II_q44.jpg",
+   "id": "ordinario-2023-II#44"
+  },
+  {
+   "n": 45,
+   "curso": "Geografía",
+   "enunciado": "Son áreas creadas con el objeto de proteger una especie o comunidad específica de flora y fauna, así como las formaciones naturales de interés científico o paisajístico. A ellos se les conoce como:",
+   "opciones": {
+    "a": "santuario histórico",
+    "b": "reservas comunales",
+    "c": "bosques de protección",
+    "d": "reservas nacionales",
+    "e": "santuarios nacionales"
+   },
+   "clave": "e",
+   "solucion": "Esa es la definición del SERNANP de **santuario nacional** (p. ej., Ampay, Huayllay). Las reservas nacionales permiten el aprovechamiento sostenible.",
+   "puntua": true,
+   "id": "ordinario-2023-II#45"
+  },
+  {
+   "n": 46,
+   "curso": "Geografía",
+   "enunciado": "El Perú forma parte del tratado Antártico desde 1981 tal como se muestra en el gráfico. Producto de ello, ha instalado una base permanente de investigación llamada:",
+   "opciones": {
+    "a": "Tordesillas",
+    "b": "Miguel Grau",
+    "c": "Machu Picchu",
+    "d": "Drake",
+    "e": "Base polo sur"
+   },
+   "clave": "c",
+   "solucion": "La Estación Científica Antártica **Machu Picchu** está en la isla Rey Jorge (1989).",
+   "puntua": true,
+   "imagen": "img/ordinario-2023-II_q46.jpg",
+   "id": "ordinario-2023-II#46"
+  },
+  {
+   "n": 47,
+   "curso": "Economía",
+   "enunciado": "Es aquel documento de crédito, de emisión en serie y que representa una deuda para quien lo emita.",
+   "opciones": {
+    "a": "bono",
+    "b": "cheque",
+    "c": "pagaré",
+    "d": "warrant",
+    "e": "certificado de depósito"
+   },
+   "clave": "a",
+   "solucion": "El **bono** es un título de deuda que se emite **en serie** (muchos títulos iguales). El cheque y el pagaré son documentos individuales.",
+   "puntua": true,
+   "id": "ordinario-2023-II#47"
+  },
+  {
+   "n": 48,
+   "curso": "Economía",
+   "enunciado": "Son actividades del sector secundario: I. la textilería · II. la metalurgia · III. la avicultura · IV. la ganadería · V. la agricultura",
+   "opciones": {
+    "a": "IV y V",
+    "b": "I y II",
+    "c": "II y III",
+    "d": "I y V",
+    "e": "II y V"
+   },
+   "clave": "b",
+   "solucion": "El sector secundario **transforma** materias primas: textilería y metalurgia.",
+   "puntua": true,
+   "id": "ordinario-2023-II#48"
+  },
+  {
+   "n": 49,
+   "curso": "Historia",
+   "enunciado": "A inicios de los años 90 (siglo XX), las primeras repúblicas que se declararon independientes de Yugoslavia fueron:",
+   "opciones": {
+    "a": "Eslovenia y Montenegro",
+    "b": "Montenegro y Macedonia",
+    "c": "Croacia y Eslovenia",
+    "d": "Croacia y Serbia",
+    "e": "Kosovo y Serbia"
+   },
+   "clave": "c",
+   "solucion": "**Eslovenia y Croacia** declararon su independencia el 25 de junio de 1991. Montenegro se independizó en 2006.",
+   "puntua": true,
+   "id": "ordinario-2023-II#49"
+  },
+  {
+   "n": 50,
+   "curso": "Historia",
+   "enunciado": "La captura de Vladimiro Montesinos se realizó durante el Gobierno de transición democrática (2000 – 2001) de:",
+   "opciones": {
+    "a": "Valentín Paniagua",
+    "b": "Ollanta Humala",
+    "c": "Alan García",
+    "d": "Alejandro Toledo",
+    "e": "Pedro Pablo Kuczynski"
+   },
+   "clave": "a",
+   "solucion": "Montesinos fue capturado en Venezuela en junio de 2001, durante el gobierno de transición de **Valentín Paniagua**.",
+   "puntua": true,
+   "id": "ordinario-2023-II#50"
+  },
+  {
+   "n": 51,
+   "curso": "Arte y Cultura",
+   "enunciado": "Es una danza ritual que proviene del pueblo Chanka, los bailarines llevan en sus manos dos hojas de acero sueltas en sí, hacen sonar mientras realizan los pasos y acrobacias que requiere de fuerza y precisión, se denomina ________.",
+   "opciones": {
+    "a": "danza de tipaki tipaki",
+    "b": "danza de las tijeras",
+    "c": "danza de los negritos de Huancavelica",
+    "d": "danza de cabra kintuy",
+    "e": "danza de chuñu saruy"
+   },
+   "clave": "b",
+   "solucion": "Las dos hojas de acero son las «tijeras»: **danza de las tijeras** (*dansaq*).",
+   "puntua": true,
+   "id": "ordinario-2023-II#51"
+  },
+  {
+   "n": 52,
+   "curso": "Inglés",
+   "enunciado": "Match the question parts: 1. Where are · 2. Whinch · 3. Are you · 4. Where — a. exactly? · b. you from? · c. form Perú? · d. city?",
+   "opciones": {
+    "a": "1c, 2b, 3a, 4d",
+    "b": "1a, 2c, 3b, 4d",
+    "c": "1b, 2d, 3c, 4a",
+    "d": "1d, 2a, 3c, 4b",
+    "e": "1c, 2b, 3d, 4a"
+   },
+   "clave": "c",
+   "solucion": "*Where are you from?* · *Which city?* · *Are you from Perú?* · *Where exactly?* → **1b, 2d, 3c, 4a**.",
+   "puntua": true,
+   "id": "ordinario-2023-II#52"
+  },
+  {
+   "n": 53,
+   "curso": "Quechua",
+   "enunciado": "Kay rimayta «Mamay chakrapi llamkan». Hamuq pachaman (tiempo futuro nisqanman) tikray.",
+   "opciones": {
+    "a": "Mamay chakrapi llamkarqa.",
+    "b": "Mamay chakrapi llamkachkan.",
+    "c": "Mamay chakrapi llamkaniku.",
+    "d": "Mamay chakrapi llamkanqa.",
+    "e": "Mamay chakrapi llamkan."
+   },
+   "clave": "d",
+   "solucion": "El futuro de 3.ª persona lleva el sufijo **-nqa**: *llamkanqa* = trabajará. (-rqa es pasado; -chka, progresivo.)",
+   "puntua": true,
+   "id": "ordinario-2023-II#53"
+  },
+  {
+   "n": 54,
+   "curso": "Educación Física",
+   "enunciado": "¿Cuál de las afirmaciones es correcta a la carrera de relevos?",
+   "opciones": {
+    "a": "El testigo se pasa lanzándole al participante.",
+    "b": "Se pasa en una determinada zona.",
+    "c": "Cada corredor lleva su propio testigo.",
+    "d": "Se pasa el testigo de manera intercalada.",
+    "e": "El testigo se entrega a la mitad de carrera."
+   },
+   "clave": "b",
+   "solucion": "El testigo se entrega en la **zona de transferencia** (30 m).",
+   "puntua": true,
+   "id": "ordinario-2023-II#54"
+  },
+  {
+   "n": 55,
+   "curso": "Educación para el Trabajo",
+   "enunciado": "Es un conjunto de estrategias y métodos que se elaboran entorno a la promoción y cuenta de un producto o servicio, este enunciado corresponde a ________.",
+   "opciones": {
+    "a": "redes de trabajo",
+    "b": "economía",
+    "c": "consumo",
+    "d": "venta",
+    "e": "marketing"
+   },
+   "clave": "e",
+   "solucion": "Las estrategias para **promocionar y vender** un producto son el **marketing**.",
+   "puntua": true,
+   "id": "ordinario-2023-II#55"
+  }
+ ],
+ "total": 55,
+ "puntuables": 55
+}

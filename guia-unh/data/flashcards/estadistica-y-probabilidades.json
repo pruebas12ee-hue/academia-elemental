@@ -1,0 +1,101 @@
+{
+ "curso": "Estadística y Probabilidades",
+ "tarjetas": [
+  {
+   "id": "estadistica-y-probabilidades-c1",
+   "tipo": "concepto",
+   "frente": "Mediana con n par",
+   "reverso": "Promedio de los dos datos centrales (ordenados)."
+  },
+  {
+   "id": "estadistica-y-probabilidades-c2",
+   "tipo": "concepto",
+   "frente": "Moda",
+   "reverso": "Dato con mayor frecuencia."
+  },
+  {
+   "id": "estadistica-y-probabilidades-c3",
+   "tipo": "concepto",
+   "frente": "P(A ∪ B)",
+   "reverso": "$P(A)+P(B)-P(A\\cap B)$."
+  },
+  {
+   "id": "estadistica-y-probabilidades-c4",
+   "tipo": "concepto",
+   "frente": "Variación (ordenar r de n)",
+   "reverso": "$V^n_r=\\frac{n!}{(n-r)!}$."
+  },
+  {
+   "id": "estadistica-y-probabilidades-c5",
+   "tipo": "concepto",
+   "frente": "n personas en fila con 2 siempre juntas",
+   "reverso": "$(n-1)!\\cdot2!$."
+  },
+  {
+   "id": "cepre-2024-II-1#27",
+   "tipo": "pregunta",
+   "frente": "Luego del examen final de Aptitud Matemática, se obtiene el siguiente cuadro (N° de estudiantes – Nota): 10 – 4; 20 – 8; 25 – 12; 15 – 16; 5 – 20. ¿Qué porcentaje de estudiantes desaprobaron?",
+   "reverso": "**d)** 40%",
+   "rapida": "Total: $10+20+25+15+5=75$. Desaprueban (nota menor que 11): $10+20=30$.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P27"
+  },
+  {
+   "id": "cepre-2024-II-2#27",
+   "tipo": "pregunta",
+   "frente": "¿Cuál es la probabilidad de que gane un atleta los 200 m planos, si en el primer grupo corren 15 y en el segundo grupo corren 20?",
+   "reverso": "**b)** 0,33%",
+   "rapida": "Para ganar debe vencer en ambos grupos (sucesos independientes):",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P27"
+  },
+  {
+   "id": "ordinario-2024-I#27",
+   "tipo": "pregunta",
+   "frente": "En relación al experimento aleatorio de lanzar un dado y observar el lado superior, se define los siguientes eventos: I. A: sale un número 6, A = {6}; II. B: se obtiene un número par, B = {2, 4, 6}; III. C: se obtiene un número mayor que 3, C = {4, 5, 6}; IV. D: se obtiene un número mayor que 7, D = ∅; V. E: se obtiene un número menor que 7, E = {1, 2, 3, 4, 5, 6}. Determine, cuáles son verdaderos (V) y falsos (F).",
+   "reverso": "**b)** VVVVV",
+   "rapida": "Todos los conjuntos están bien escritos: D es imposible (∅) y E es el evento seguro. **VVVVV**.",
+   "fuente": "Examen Ordinario 2024-I · P27"
+  },
+  {
+   "id": "ordinario-2023-II#27",
+   "tipo": "pregunta",
+   "frente": "Con el propósito de conocer las causas por las que los estudiantes no consumen productos naturales enlatados, la consultora PATA MINING TODAY aplicó una encuesta a 400 estudiantes de diferentes instituciones educativas del nivel superior de la ciudad de Arequipa. Los resultados obtenidos en relación al género se muestran en la tabla de contingencia. Si se selecciona un estudiante al azar, ¿cuál es la probabilidad, que sea hombre o afirme que el motivo del no consumo de productos naturales sea frescura?",
+   "reverso": "**c)** 0,725",
+   "rapida": "$$P(H\\cup F)=P(H)+P(F)-P(H\\cap F)=\\frac{223+140-73}{400}=\\frac{290}{400}=0{,}725$$",
+   "fuente": "Examen Ordinario 2023-II · P27",
+   "imagen": "img/ordinario-2023-II_q27.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#27",
+   "tipo": "pregunta",
+   "frente": "¿Cuál es la mediana que representa al siguiente grupo de datos? 12, 15, 18, 20, 22, 25, 30, 32, 36, 40, 43 y 49",
+   "reverso": "**d)** 27.5",
+   "rapida": "Son 12 datos ordenados; la mediana es el promedio del 6.º y el 7.º:",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P27"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#27",
+   "tipo": "pregunta",
+   "frente": "Para un examen de cómputo se espera la llegada a lo más de 6 estudiantes, quienes serán ubicados por orden de llegada, de izquierda a derecha, en una fila donde hay 6 computadoras. Para el siguiente caso, indique el número de maneras en que los diferentes estudiantes pueden ser ubicados en las computadoras disponibles: solo llegan 4 estudiantes de los 6 convocados uno tras otro.",
+   "reverso": "**e)** 360",
+   "rapida": "Importa quiénes llegan y en qué orden (variación):",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P27"
+  },
+  {
+   "id": "especial-2022-I#12",
+   "tipo": "pregunta",
+   "frente": "La tabla muestra el resultado de una encuesta de tallas de zapatos que utilizan los estudiantes de una institución educativa: talla 32→2, 33→1, 34→5, 35→10, 36→7, 37→6, 38→2, 39→3. ¿A cuántos estudiantes se les encuestó y cuál es la talla más usada?",
+   "reverso": "**e)** 36 - 35",
+   "rapida": "Total: $2+1+5+10+7+6+2+3=36$. La moda (frecuencia 10) es la talla **35**.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P12"
+  },
+  {
+   "id": "especial-2021-II#12",
+   "tipo": "pregunta",
+   "frente": "El cuadro de distribución de frecuencia muestra las calificaciones de 6 estudiantes. ¿Halle el valor de a + b?",
+   "reverso": "**e)** 69",
+   "rapida": "$a=21-11=10$; $b=49+10=59$. Entonces $a+b=69$.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P12",
+   "imagen": "img/especial-2021-II_q12.jpg"
+  }
+ ]
+}

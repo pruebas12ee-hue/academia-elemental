@@ -1,0 +1,1061 @@
+{
+ "id": "cepre-2024-II-1",
+ "titulo": "Primer Examen CEPRE Ciclo Regular 2024-II",
+ "tipo": "CEPRE",
+ "fecha": "Domingo 22 de octubre",
+ "canal": "B",
+ "fuente": "Canal_B.pdf, págs. 1-6",
+ "orden": 1,
+ "preguntas": [
+  {
+   "n": 1,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "El dado común de la figura se voltea sobre sus caras a lo largo de la franja. Si lo volteamos 2025 veces, ¿qué cara del dado queda en la parte superior?",
+   "opciones": {
+    "a": "1",
+    "b": "4",
+    "c": "3",
+    "d": "2",
+    "e": "5"
+   },
+   "clave": "c",
+   "solucion": "En la figura: cara superior $=2$, frontal $=1$, derecha $=4$ (su opuesta, la izquierda, es $7-4=3$).\nAl voltear hacia la derecha, la cara izquierda pasa arriba; cada **4 volteos** el dado vuelve a su posición.\n$$2025 = 4\\cdot 506 + 1$$\nEquivale a **1 volteo**: sube la cara izquierda $=3$.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-1_q01.jpg",
+   "id": "cepre-2024-II-1#1"
+  },
+  {
+   "n": 2,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Se sabe que: $M(1)=1+100\\times 50$; $M(2)=2+99\\times 49$; $M(3)=3+98\\times 48$; $M(4)=4+97\\times 47$; … Calcule $M(47)$.",
+   "opciones": {
+    "a": "243",
+    "b": "263",
+    "c": "273",
+    "d": "293",
+    "e": "253"
+   },
+   "clave": "b",
+   "solucion": "Ley de formación: $M(n)=n+(101-n)(51-n)$.\n$$M(47)=47+54\\times 4=47+216=263$$",
+   "puntua": true,
+   "id": "cepre-2024-II-1#2"
+  },
+  {
+   "n": 3,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Juan le dice a Pedro: yo peso 35 kg más la mitad de mi peso; Pedro responde: yo peso 90 kg menos la mitad de mi peso. Halle la suma de los pesos de Juan y Pedro.",
+   "opciones": {
+    "a": "150 kg",
+    "b": "160 kg",
+    "c": "140 kg",
+    "d": "120 kg",
+    "e": "130 kg"
+   },
+   "clave": "e",
+   "solucion": "Juan: $J=35+\\frac{J}{2}\\Rightarrow J=70$. Pedro: $P=90-\\frac{P}{2}\\Rightarrow \\frac{3P}{2}=90\\Rightarrow P=60$.\n$$J+P=130\\text{ kg}$$",
+   "puntua": true,
+   "id": "cepre-2024-II-1#3"
+  },
+  {
+   "n": 4,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Si hace 8 años tenía la mitad de la edad que tendré dentro de 4 años, ¿hace cuántos años tuve la mitad de la edad que tengo ahora?",
+   "opciones": {
+    "a": "10",
+    "b": "15",
+    "c": "20",
+    "d": "16",
+    "e": "12"
+   },
+   "clave": "a",
+   "solucion": "Edad actual $x$: $x-8=\\frac{x+4}{2}\\Rightarrow 2x-16=x+4\\Rightarrow x=20$.\nLa mitad de 20 es 10, que tuve hace $20-10=$ **10 años**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#4"
+  },
+  {
+   "n": 5,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "¿Cuál es el antónimo gramatical de TEMPORAL?",
+   "opciones": {
+    "a": "tiempo",
+    "b": "temporalidad",
+    "c": "atemporal",
+    "d": "lapso",
+    "e": "periodo"
+   },
+   "clave": "c",
+   "solucion": "El antónimo **gramatical** se forma con un prefijo negativo: a- + temporal = **atemporal**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#5"
+  },
+  {
+   "n": 6,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Son merónimos de LIBRO ________.",
+   "opciones": {
+    "a": "introducción - referencias bibliográficas",
+    "b": "artículo científico - discusión",
+    "c": "mesa - tablero",
+    "d": "monografía - introducción",
+    "e": "página - libro"
+   },
+   "clave": "a",
+   "solucion": "Merónimo = parte de un todo. Partes de un libro: **introducción** y **referencias bibliográficas**. (En «página - libro» el segundo término es el todo, no una parte.)",
+   "puntua": true,
+   "id": "cepre-2024-II-1#6"
+  },
+  {
+   "n": 7,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "En la oración «Las personas que viven en asentamientos *adolecen* de servicios básicos», sustituya la palabra subrayada para precisar el sentido léxico de la oración.",
+   "opciones": {
+    "a": "padecen",
+    "b": "recortan",
+    "c": "carecen",
+    "d": "limitan",
+    "e": "necesitan"
+   },
+   "clave": "c",
+   "solucion": "La oración quiere decir que a esas personas les **faltan** servicios básicos: el término preciso es **carecen**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#7"
+  },
+  {
+   "n": 8,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Identifique el término excluido del vocablo HOSPEDAR.",
+   "opciones": {
+    "a": "cobijar",
+    "b": "auxiliar",
+    "c": "albergar",
+    "d": "alojar",
+    "e": "aposentar"
+   },
+   "clave": "b",
+   "solucion": "Cobijar, albergar, alojar y aposentar son sinónimos de hospedar (dar alojamiento). **Auxiliar** (ayudar) no lo es.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#8"
+  },
+  {
+   "n": 9,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Señale la oración que presente conjunción condicional.",
+   "opciones": {
+    "a": "En mi salón, algunos compañeros requieren más atención que otros.",
+    "b": "Tiene quince años, es decir, la edad de las ilusiones.",
+    "c": "Estamos muy ocupados ya que nos mudaremos en breve.",
+    "d": "Estudiaré todo el fin de semana con tal de aprobar ese examen.",
+    "e": "Entiendo lo que dice, pero no me convence."
+   },
+   "clave": "d",
+   "solucion": "«**Con tal de**» expresa condición. (a: comparativa, b: explicativa, c: causal, e: adversativa.)",
+   "puntua": true,
+   "id": "cepre-2024-II-1#9"
+  },
+  {
+   "n": 10,
+   "curso": "Tecnologías Computacionales",
+   "enunciado": "¿Cuál no representa un navegador?",
+   "opciones": {
+    "a": "Mozilla Firefox",
+    "b": "Explorer",
+    "c": "Opera",
+    "d": "Microsoft Word",
+    "e": "Google Chrome"
+   },
+   "clave": "d",
+   "solucion": "**Microsoft Word** es un procesador de textos; los demás son navegadores web.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#10"
+  },
+  {
+   "n": 11,
+   "curso": "Sicotécnico",
+   "enunciado": "Se ha formado un pentágono, en un lado hay 8 personas, en el segundo 10, en el tercero 12, en el cuarto 14 y en el quinto 16, ¿cuántas personas hay en total, si en cada vértice hay dos personas?",
+   "opciones": {
+    "a": "46",
+    "b": "52",
+    "c": "54",
+    "d": "48",
+    "e": "50"
+   },
+   "clave": "e",
+   "solucion": "Al sumar por lados, cada vértice se cuenta dos veces:\n$$8+10+12+14+16=60$$\nSe resta una vez lo de los 5 vértices: $60-5\\times 2=50$.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#11"
+  },
+  {
+   "n": 12,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Qué ficha completa la secuencia?",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "b",
+   "solucion": "Fichas: $(1|3),(3|5),(5|6),(6|2),(?|?),(4|5)$.\nCada ficha **empieza con el número con que termina la anterior** (como en el dominó):\nel lado izquierdo debe ser 2 y el derecho 4 (porque la siguiente empieza con 4). Ficha $(2|4)$.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-1_q12.jpg",
+   "id": "cepre-2024-II-1#12"
+  },
+  {
+   "n": 13,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Qué ficha completa la secuencia?",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "c",
+   "solucion": "Lado **interior** (hacia el centro), en sentido horario desde la ficha de arriba a la izquierda: $0,1,2,\\boxed{3},4,5$.\nLado **exterior**, en el mismo sentido: $6,5,4,\\boxed{3},2,1$.\nLa ficha que falta es $(3|3)$.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-1_q13.jpg",
+   "id": "cepre-2024-II-1#13"
+  },
+  {
+   "n": 14,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuántos fósforos debes mover como mínimo para formar cinco cuadrados iguales?",
+   "opciones": {
+    "a": "5",
+    "b": "3",
+    "c": "4",
+    "d": "2",
+    "e": "6"
+   },
+   "clave": "d",
+   "solucion": "La figura tiene 15 fósforos (marco de $2\\times 3$ con solo el palito horizontal central). Una cuadrícula $2\\times 3$ sin una esquina usa exactamente 15 fósforos y forma 5 cuadrados.\nSe retiran los 2 fósforos de la esquina superior derecha y se colocan como palitos horizontales centrales en las columnas izquierda y derecha: **2 movimientos**.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-1_q14.jpg",
+   "id": "cepre-2024-II-1#14"
+  },
+  {
+   "n": 15,
+   "curso": "Sicotécnico",
+   "enunciado": "Halle «x».",
+   "opciones": {
+    "a": "13",
+    "b": "11",
+    "c": "12",
+    "d": "10",
+    "e": "9"
+   },
+   "clave": "b",
+   "solucion": "Cabeza = (brazo izq. + brazo der.) − (pie izq. − pie der.):\n$9+5-(3-1)=12$ ✓, $6+4-(8-5)=7$ ✓.\n$$x=8+7-(6-2)=11$$",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-1_q15.jpg",
+   "id": "cepre-2024-II-1#15"
+  },
+  {
+   "n": 16,
+   "curso": "Sicotécnico",
+   "enunciado": "Halle «x».",
+   "opciones": {
+    "a": "300",
+    "b": "145",
+    "c": "288",
+    "d": "280",
+    "e": "150"
+   },
+   "clave": "c",
+   "solucion": "Número de arriba $=\\sqrt{\\text{cuerpo}}\\times(\\text{suma de patas})\\times 2$:\n$\\sqrt{25}\\cdot 5\\cdot 2=50$ ✓, $\\sqrt{36}\\cdot 6\\cdot 2=72$ ✓.\n$$x=\\sqrt{144}\\cdot(5+7)\\cdot 2=12\\cdot 12\\cdot 2=288$$",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-1_q16.jpg",
+   "id": "cepre-2024-II-1#16"
+  },
+  {
+   "n": 17,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Se define en $\\mathbb{R}$ la siguiente operación: ⓧ $=\\sqrt{6+\\sqrt{6+\\sqrt{6+\\dots}}}$. Calcule: ⑦ + ⑨ + ⑮.",
+   "opciones": {
+    "a": "12",
+    "b": "−6",
+    "c": "15",
+    "d": "9",
+    "e": "18"
+   },
+   "clave": "d",
+   "solucion": "El radical infinito no depende de $x$: si $y=\\sqrt{6+y}$, entonces $y^2-y-6=0\\Rightarrow y=3$.\nCada operador vale 3: $3+3+3=9$.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#17"
+  },
+  {
+   "n": 18,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Se define en $\\mathbb{R}$ una operación mediante la tabla: filas $a=2,4,6,8$; columnas $b=2,4,6,8$. Fila 2: 30, 38, 46, 54 · Fila 4: 26, 34, 42, 50 · Fila 6: 22, 30, 38, 46 · Fila 8: 18, 26, 34, 42. Calcule: $10*10+14*14$.",
+   "opciones": {
+    "a": "92",
+    "b": "96",
+    "c": "108",
+    "d": "104",
+    "e": "100"
+   },
+   "clave": "e",
+   "solucion": "Por columna aumenta 8 cada 2 unidades (+4 por unidad); por fila disminuye 4 cada 2 (−2 por unidad):\n$$a*b=4b-2a+26$$\n$10*10=40-20+26=46$, $\\;14*14=56-28+26=54$. Total $=100$.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#18"
+  },
+  {
+   "n": 19,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Luana acostumbra descansar bajo la sombra de un inmenso manzano. Cierto día cayeron 28 manzanas, de las que recogió 1, al día siguiente cayeron 36 de las que recogió 4, al día siguiente cayeron 44 manzanas de las que recogió 9 y así sucesivamente, ¿qué fecha será cuando recoja todas las que cayeron ese día, si todo empezó el día de su cumpleaños que fue el 23 de octubre?",
+   "opciones": {
+    "a": "03 nov.",
+    "b": "30 oct.",
+    "c": "01 nov.",
+    "d": "31 oct.",
+    "e": "02 nov."
+   },
+   "clave": "c",
+   "solucion": "Día $n$: caen $28+8(n-1)=8n+20$ y recoge $n^2$.\n$$n^2=8n+20\\Rightarrow (n-10)(n+2)=0\\Rightarrow n=10$$\nEl día 1 es el 23 oct; el día 10 es el **1 de noviembre**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#19"
+  },
+  {
+   "n": 20,
+   "curso": "Sicotécnico",
+   "enunciado": "Halle la figura que continúa en la secuencia.",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "b",
+   "solucion": "La región sombreada, la estrella y el punto giran un cuadrante en sentido horario en cada paso. Tras 4 giros se vuelve a la figura 1: estrella arriba-izquierda, sombreado arriba-derecha y punto abajo-izquierda → alternativa **b**.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-1_q20.jpg",
+   "id": "cepre-2024-II-1#20"
+  },
+  {
+   "n": 21,
+   "curso": "Aritmética",
+   "enunciado": "Si $(p\\wedge\\sim q)\\rightarrow r$ es falsa, determine el valor de $p$, $q$ y $r$.",
+   "opciones": {
+    "a": "VFV",
+    "b": "VVV",
+    "c": "FVV",
+    "d": "FFV",
+    "e": "VFF"
+   },
+   "clave": "e",
+   "solucion": "Un condicional es falso solo si V → F. Entonces $r=F$ y $p\\wedge\\sim q=V$, así que $p=V$, $q=F$.\nResultado: **VFF**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#21"
+  },
+  {
+   "n": 22,
+   "curso": "Aritmética",
+   "enunciado": "Al sumar tres números consecutivos se obtiene como resultado $\\overline{A789A}$. Halle la suma de los posibles valores de A.",
+   "opciones": {
+    "a": "12",
+    "b": "15",
+    "c": "18",
+    "d": "21",
+    "e": "24"
+   },
+   "clave": "c",
+   "solucion": "$(n-1)+n+(n+1)=3n$, así que $\\overline{A789A}$ es múltiplo de 3:\n$$2A+7+8+9=2A+24=\\dot 3\\Rightarrow A=\\dot 3$$\n$A\\in\\{3,6,9\\}$ (no puede ser 0). Suma $=18$.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#22"
+  },
+  {
+   "n": 23,
+   "curso": "Álgebra",
+   "enunciado": "Si $f(x)$ es un polinomio lineal, tal que $2f(2)-f(1)=5$, calcule el valor de $f(3)$.",
+   "opciones": {
+    "a": "6",
+    "b": "5",
+    "c": "4",
+    "d": "3",
+    "e": "2"
+   },
+   "clave": "b",
+   "solucion": "$f(x)=ax+b$: $2(2a+b)-(a+b)=3a+b=5$.\nPero $f(3)=3a+b=5$.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#23"
+  },
+  {
+   "n": 24,
+   "curso": "Álgebra",
+   "enunciado": "Si $5M$ es la edad de Rogelio, además $x=\\sqrt{2}+1$ y $M=\\dfrac{x^4+1}{x^2}$, calcule la edad de Rogelio.",
+   "opciones": {
+    "a": "15",
+    "b": "20",
+    "c": "25",
+    "d": "30",
+    "e": "35"
+   },
+   "clave": "d",
+   "solucion": "$M=x^2+\\frac{1}{x^2}$. Con $x^2=3+2\\sqrt2$ y $\\frac1{x^2}=3-2\\sqrt2$:\n$$M=6\\Rightarrow 5M=30$$",
+   "puntua": true,
+   "id": "cepre-2024-II-1#24"
+  },
+  {
+   "n": 25,
+   "curso": "Geometría",
+   "enunciado": "Sobre una línea recta se ubican los puntos consecutivos M, N, P y Q; tal que $\\overline{MP}=18{,}5$ m y $\\overline{NQ}=14{,}3$ m. A y B son puntos medios de $\\overline{MN}$ y $\\overline{PQ}$ respectivamente, calcule $\\overline{AB}$.",
+   "opciones": {
+    "a": "12,4 m",
+    "b": "13,4 m",
+    "c": "14,4 m",
+    "d": "15,4 m",
+    "e": "16,4 m"
+   },
+   "clave": "e",
+   "solucion": "$AB=\\frac{MN}{2}+NP+\\frac{PQ}{2}=\\frac{(MN+NP)+(NP+PQ)}{2}=\\frac{MP+NQ}{2}$\n$$AB=\\frac{18{,}5+14{,}3}{2}=16{,}4\\text{ m}$$",
+   "puntua": true,
+   "id": "cepre-2024-II-1#25"
+  },
+  {
+   "n": 26,
+   "curso": "Geometría",
+   "enunciado": "Del gráfico, si $m+n=140^\\circ$, calcule $x+y$.",
+   "opciones": {
+    "a": "140°",
+    "b": "150°",
+    "c": "160°",
+    "d": "170°",
+    "e": "180°"
+   },
+   "clave": "b",
+   "solucion": "El tercer ángulo del triángulo: $180^\\circ-140^\\circ=40^\\circ$.\nEn el cuadrilátero formado por la quebrada y el vértice de $40^\\circ$, los ángulos interiores en los extremos de la quebrada son $180^\\circ-x$ y $180^\\circ-y$:\n$$(180^\\circ-x)+(180^\\circ-y)+110^\\circ+40^\\circ=360^\\circ\\Rightarrow x+y=150^\\circ$$",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-1_q26.jpg",
+   "id": "cepre-2024-II-1#26"
+  },
+  {
+   "n": 27,
+   "curso": "Estadística y Probabilidades",
+   "enunciado": "Luego del examen final de Aptitud Matemática, se obtiene el siguiente cuadro (N° de estudiantes – Nota): 10 – 4; 20 – 8; 25 – 12; 15 – 16; 5 – 20. ¿Qué porcentaje de estudiantes desaprobaron?",
+   "opciones": {
+    "a": "10%",
+    "b": "20%",
+    "c": "30%",
+    "d": "40%",
+    "e": "50%"
+   },
+   "clave": "d",
+   "solucion": "Total: $10+20+25+15+5=75$. Desaprueban (nota menor que 11): $10+20=30$.\n$$\\frac{30}{75}\\times100\\%=40\\%$$",
+   "puntua": true,
+   "id": "cepre-2024-II-1#27"
+  },
+  {
+   "n": 28,
+   "curso": "Literatura",
+   "enunciado": "El «autosacramental» corresponde al género ________.",
+   "opciones": {
+    "a": "épico",
+    "b": "lírico",
+    "c": "égloga",
+    "d": "comedia",
+    "e": "dramático"
+   },
+   "clave": "e",
+   "solucion": "El auto sacramental es una pieza teatral religiosa (en un acto): pertenece al género **dramático**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#28"
+  },
+  {
+   "n": 29,
+   "curso": "Literatura",
+   "enunciado": "¿Qué figura literaria presentan los siguientes versos? «Se apagaron los faroles / y se encendieron los grillos».",
+   "opciones": {
+    "a": "metáfora",
+    "b": "sinécdoque",
+    "c": "hipérbaton",
+    "d": "antítesis",
+    "e": "epíteto"
+   },
+   "clave": "d",
+   "solucion": "Se contraponen ideas opuestas (**apagaron / encendieron**) en estructuras paralelas: **antítesis** (García Lorca).",
+   "puntua": true,
+   "id": "cepre-2024-II-1#29"
+  },
+  {
+   "n": 30,
+   "curso": "Literatura",
+   "enunciado": "«Me moriré en París con aguacero, / un día del cual tengo ya el recuerdo. / Me moriré en París y no me corro». Este fragmento pertenece a ________.",
+   "opciones": {
+    "a": "Segura",
+    "b": "Vallejo",
+    "c": "Eguren",
+    "d": "Chocano",
+    "e": "Palma"
+   },
+   "clave": "b",
+   "solucion": "Es «Piedra negra sobre una piedra blanca» de **César Vallejo** (*Poemas humanos*).",
+   "puntua": true,
+   "id": "cepre-2024-II-1#30"
+  },
+  {
+   "n": 31,
+   "curso": "Lenguaje",
+   "enunciado": "El tipo de comunicación bidireccional se da en el siguiente ejemplo:",
+   "opciones": {
+    "a": "Juan estudió la lengua shipiba.",
+    "b": "La tía Marcelina oyó misa en TV Perú.",
+    "c": "Un estudiante lee a Vallejo en su salón.",
+    "d": "Luis busca entender el significado de ASIR.",
+    "e": "Yolanda chatea con un amigo coreano."
+   },
+   "clave": "e",
+   "solucion": "Es bidireccional cuando emisor y receptor intercambian roles: en un **chat** ambos envían y responden mensajes.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#31"
+  },
+  {
+   "n": 32,
+   "curso": "Lenguaje",
+   "enunciado": "¿En qué aspecto, la lengua española varía cuando oímos decir «De la María su hija caprichosa había sido»?",
+   "opciones": {
+    "a": "sintáctico",
+    "b": "léxico",
+    "c": "fonético",
+    "d": "semántico",
+    "e": "morfológico"
+   },
+   "clave": "a",
+   "solucion": "Las palabras son las mismas, pero cambia el **orden y la construcción** de la oración (posesivo duplicado, verbo al final): variación **sintáctica** (español andino).",
+   "puntua": true,
+   "id": "cepre-2024-II-1#32"
+  },
+  {
+   "n": 33,
+   "curso": "Lenguaje",
+   "enunciado": "Identifique la palabra que contiene un hiato simple.",
+   "opciones": {
+    "a": "picardía",
+    "b": "indigencia",
+    "c": "bahía",
+    "d": "cohetería",
+    "e": "pensamiento"
+   },
+   "clave": "d",
+   "solucion": "Hiato simple: dos vocales abiertas juntas. En **co-he-te-rí-a**, «o-e» forma hiato simple. (picardía y bahía tienen hiato acentual; indigencia y pensamiento, diptongo.)",
+   "puntua": true,
+   "id": "cepre-2024-II-1#33"
+  },
+  {
+   "n": 34,
+   "curso": "Cívica",
+   "enunciado": "Es el vínculo jurídico que se establece entre las personas y el Estado a través del cual se respetan deberes y derechos de mutua reciprocidad, esta definición corresponde a la ________.",
+   "opciones": {
+    "a": "nacionalidad",
+    "b": "patria",
+    "c": "nación",
+    "d": "ciudadanía",
+    "e": "cultura"
+   },
+   "clave": "d",
+   "solucion": "La **ciudadanía** es el vínculo jurídico-político entre la persona y el Estado, con derechos y deberes recíprocos.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#34"
+  },
+  {
+   "n": 35,
+   "curso": "Cívica",
+   "enunciado": "Es una clase de Ley que regula la estructura y funcionamiento de las entidades previstas en la Constitución Política del Estado; su aprobación requiere mayoría absoluta.",
+   "opciones": {
+    "a": "Ley de reforma constitucional",
+    "b": "Ley ordinaria",
+    "c": "Ley orgánica",
+    "d": "Ley congresal",
+    "e": "Decretos Ley"
+   },
+   "clave": "c",
+   "solucion": "Art. 106 de la Constitución: las **leyes orgánicas** regulan la estructura y funcionamiento de las entidades del Estado y requieren más de la mitad del número legal de congresistas.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#35"
+  },
+  {
+   "n": 36,
+   "curso": "Cívica",
+   "enunciado": "Es la norma jurídica suprema que rige la organización de un Estado, estableciendo: la autoridad, la forma de ejercicio de esa autoridad, límites de los órganos públicos, defendiendo los derechos y deberes de los ciudadanos.",
+   "opciones": {
+    "a": "Ley de reforma constitucional",
+    "b": "las garantías constitucionales",
+    "c": "normas con rango constitucional",
+    "d": "Constitución Política del Perú",
+    "e": "normas con rango de Ley"
+   },
+   "clave": "d",
+   "solucion": "La norma suprema del Estado es la **Constitución Política del Perú**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#36"
+  },
+  {
+   "n": 37,
+   "curso": "Sicología",
+   "enunciado": "Es un proceso mental, que nos permite almacenar, retener y recuperar información sobre acontecimientos pasados.",
+   "opciones": {
+    "a": "la percepción",
+    "b": "la atención",
+    "c": "la memoria",
+    "d": "la ilusión",
+    "e": "la imaginación"
+   },
+   "clave": "c",
+   "solucion": "La **memoria** codifica, almacena y recupera información.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#37"
+  },
+  {
+   "n": 38,
+   "curso": "Sicología",
+   "enunciado": "Es una alteración del proceso perceptivo que crea una percepción errónea: pueden ser objetivas (ilusión óptica) o subjetivos (agentes emocionales).",
+   "opciones": {
+    "a": "ilusión",
+    "b": "alucinación",
+    "c": "agnosia",
+    "d": "estímulo",
+    "e": "olvido"
+   },
+   "clave": "a",
+   "solucion": "La **ilusión** es una percepción distorsionada de un estímulo real; puede ser objetiva (ilusión óptica) o subjetiva (emociones). La alucinación no tiene estímulo real.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#38"
+  },
+  {
+   "n": 39,
+   "curso": "Sicología",
+   "enunciado": "Pertenece a la escuela sicológica estadounidense, cuyo representante es: William James, su postulado se basa en que la sicología debería preocuparse por descubrir cómo funciona la conciencia para adaptarse a las exigencias del continuo cambio.",
+   "opciones": {
+    "a": "Estructuralismo",
+    "b": "Reflexología",
+    "c": "Conductista",
+    "d": "Funcionalismo",
+    "e": "Cognitivismo"
+   },
+   "clave": "d",
+   "solucion": "William James fundó el **funcionalismo**: estudia para qué sirve la conciencia en la adaptación al medio.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#39"
+  },
+  {
+   "n": 40,
+   "curso": "Filosofía",
+   "enunciado": "Relacione las disciplinas filosóficas con su respectivo campo de estudio. A. Axiología, B. Epistemología, C. Noseología — I. Relación de realidad y la persona cognoscente. II. La jerarquía de valores de una determinada sociedad. III. El método científico, sus alcances y limitaciones.",
+   "opciones": {
+    "a": "AI - BII - CIII",
+    "b": "AIII - BII - CI",
+    "c": "AIII - BI - CII",
+    "d": "AI - BIII - CII",
+    "e": "AII - BIII - CI"
+   },
+   "clave": "e",
+   "solucion": "Axiología → valores (II); Epistemología → conocimiento científico (III); Gnoseología → relación sujeto-objeto (I). **AII - BIII - CI**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#40"
+  },
+  {
+   "n": 41,
+   "curso": "Filosofía",
+   "enunciado": "Los grandes problemas de la filosofía lo constituyeron «Dios», «la relación entre la fe y razón» y «los universales», la siguiente afirmación corresponde a la ________.",
+   "opciones": {
+    "a": "Edad Antigua",
+    "b": "Edad Contemporánea",
+    "c": "Edad Moderna",
+    "d": "Edad Media",
+    "e": "Edad de los Metales"
+   },
+   "clave": "d",
+   "solucion": "Dios, fe-razón y la querella de los universales son temas de la filosofía medieval (escolástica): **Edad Media**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#41"
+  },
+  {
+   "n": 42,
+   "curso": "Filosofía",
+   "enunciado": "Es llamada como *ciencias de las esencias*, fundada por Husserl.",
+   "opciones": {
+    "a": "la fenomenología",
+    "b": "el existencialismo",
+    "c": "el pragmatismo",
+    "d": "el materialismo",
+    "e": "el positivismo"
+   },
+   "clave": "a",
+   "solucion": "Edmund Husserl fundó la **fenomenología**, «ciencia de las esencias» (reducción eidética).",
+   "puntua": true,
+   "id": "cepre-2024-II-1#42"
+  },
+  {
+   "n": 43,
+   "curso": "Geografía",
+   "enunciado": "El profesor señala a los estudiantes que Huancavelica está ubicada a 74° oeste. De lo que se deduce que está haciendo referencia a la ________.",
+   "opciones": {
+    "a": "longitud",
+    "b": "latitud",
+    "c": "altitud",
+    "d": "proyección",
+    "e": "escala"
+   },
+   "clave": "a",
+   "solucion": "Este/oeste respecto al meridiano de Greenwich indica la **longitud**. (La latitud se expresa en norte/sur.)",
+   "puntua": true,
+   "id": "cepre-2024-II-1#43"
+  },
+  {
+   "n": 44,
+   "curso": "Geografía",
+   "enunciado": "Fomentar la libre competencia, libertad de precios; son principios del modelo de desarrollo ________.",
+   "opciones": {
+    "a": "postextrativista",
+    "b": "sin crecimiento",
+    "c": "multifactorial",
+    "d": "neoliberal",
+    "e": "tecnológico"
+   },
+   "clave": "d",
+   "solucion": "Libre mercado, libre competencia y libertad de precios son principios del modelo **neoliberal**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#44"
+  },
+  {
+   "n": 45,
+   "curso": "Economía",
+   "enunciado": "Respecto a las escuelas económicas, marque lo correcto.",
+   "opciones": {
+    "a": "La balanza comercial positiva es planteamiento de los clásicos.",
+    "b": "La tesis de los fisiócratas es la teoría del valor objetivo.",
+    "c": "Los neoclásicos plantean la teoría del valor subjetivo.",
+    "d": "El producto neto, es un planteamiento Keynesiano.",
+    "e": "Los mercantilistas plantean el concepto de demanda efectiva."
+   },
+   "clave": "c",
+   "solucion": "Neoclásicos → valor **subjetivo** (utilidad marginal). Balanza positiva: mercantilistas; producto neto: fisiócratas; demanda efectiva: Keynes; valor objetivo: clásicos.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#45"
+  },
+  {
+   "n": 46,
+   "curso": "Economía",
+   "enunciado": "Las necesidades son ________ del ________ y se satisfacen con ________.",
+   "opciones": {
+    "a": "motor - proceso económico - bienes y servicios",
+    "b": "concurrentes - ser humano - servicios",
+    "c": "ilimitadas - Estado - recursos económicos",
+    "d": "sustituible - mercado - bienes de capital",
+    "e": "complementarias - acto económico - bienes de consumo"
+   },
+   "clave": "a",
+   "solucion": "Las necesidades son el **motor del proceso económico** y se satisfacen con **bienes y servicios**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#46"
+  },
+  {
+   "n": 47,
+   "curso": "Economía",
+   "enunciado": "Cuando el precio es determinado unilateralmente por el ofertante, el modelo de mercado se denomina ________.",
+   "opciones": {
+    "a": "oligopolio",
+    "b": "competencia monopolística",
+    "c": "monopsonio",
+    "d": "monopolio",
+    "e": "cartel"
+   },
+   "clave": "d",
+   "solucion": "Un solo ofertante fija el precio: **monopolio**. (El monopsonio es un solo comprador.)",
+   "puntua": true,
+   "id": "cepre-2024-II-1#47"
+  },
+  {
+   "n": 48,
+   "curso": "Historia",
+   "enunciado": "La historia por sí misma no puede dar cuenta de la cultura humana, por ello; tiene que recurrir a las (los) ________.",
+   "opciones": {
+    "a": "fuentes históricas",
+    "b": "teorías históricas",
+    "c": "hechos históricos",
+    "d": "tiempos históricos",
+    "e": "ciencias auxiliares"
+   },
+   "clave": "e",
+   "solucion": "La historia se apoya en las **ciencias auxiliares** (arqueología, paleografía, numismática, etc.).",
+   "puntua": true,
+   "id": "cepre-2024-II-1#48"
+  },
+  {
+   "n": 49,
+   "curso": "Historia",
+   "enunciado": "Respecto a las civilizaciones clásicas: A = Egipto, B = Grecia, C = Esparta.",
+   "opciones": {
+    "a": "B estaba organizado en: atenienses, metecos y esclavos.",
+    "b": "C fue un Estado monárquico - religioso.",
+    "c": "A estaba organizado en polis.",
+    "d": "B usó adecuadamente la cuenca de Nilo.",
+    "e": "A educaba para ser buenos soldados."
+   },
+   "clave": "a",
+   "solucion": "En Grecia (Atenas) la sociedad se dividía en **ciudadanos atenienses, metecos y esclavos**. Las polis son griegas, el Nilo es de Egipto y la educación militar es espartana.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#49"
+  },
+  {
+   "n": 50,
+   "curso": "Historia",
+   "enunciado": "Una de las instituciones del virreynato en América que tuvo como función administrar las ciudades fue la (el) ________.",
+   "opciones": {
+    "a": "audiencia",
+    "b": "cabildo",
+    "c": "intendencia",
+    "d": "corregimiento",
+    "e": "encomienda"
+   },
+   "clave": "b",
+   "solucion": "El **cabildo** era el gobierno municipal de las ciudades coloniales.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#50"
+  },
+  {
+   "n": 51,
+   "curso": "Arte y Cultura",
+   "enunciado": "La danza de las tijeras fue declarada patrimonio cultural inmaterial de la humanidad por la UNESCO el ________.",
+   "opciones": {
+    "a": "16 de noviembre de 2011",
+    "b": "15 de noviembre de 2010",
+    "c": "26 de noviembre de 2010",
+    "d": "16 de noviembre de 2010",
+    "e": "16 de diciembre de 2010"
+   },
+   "clave": "d",
+   "solucion": "La UNESCO inscribió la danza de tijeras el **16 de noviembre de 2010** (Nairobi).",
+   "puntua": true,
+   "id": "cepre-2024-II-1#51"
+  },
+  {
+   "n": 52,
+   "curso": "Inglés",
+   "enunciado": "Marca la oración que está mal escrita gramaticalmente en inglés.",
+   "opciones": {
+    "a": "You are my best friend.",
+    "b": "Carlos is work in Lima.",
+    "c": "She's your mother.",
+    "d": "Marco's father is in Huancavelica.",
+    "e": "They are in the garden."
+   },
+   "clave": "b",
+   "solucion": "«Carlos is work» mezcla *to be* con un verbo en forma base. Lo correcto: *Carlos **works** in Lima* o *Carlos **is working** in Lima*.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#52"
+  },
+  {
+   "n": 53,
+   "curso": "Quechua",
+   "enunciado": "Traduce al castellano la siguiente frase: *Illay, llaqtaykita kallpaspa wistu qina*.",
+   "opciones": {
+    "a": "Regresa, muy pronto a tu pueblo.",
+    "b": "Corre a tu pueblo con el caballo.",
+    "c": "Viaja, a tu pueblo corriendo como el caballo.",
+    "d": "Ve a tu pueblo a comprar una yegua.",
+    "e": "Camina lentamente a tu pueblo a comprar un burro."
+   },
+   "clave": "c",
+   "solucion": "*Illay* = viaja; *llaqtaykita* = a tu pueblo; *kallpaspa* = corriendo; *qina* = como. → «Viaja a tu pueblo corriendo como el caballo».",
+   "puntua": true,
+   "id": "cepre-2024-II-1#53"
+  },
+  {
+   "n": 54,
+   "curso": "Educación Física",
+   "enunciado": "La sigla FIFA es comúnmente asociada a la ________.",
+   "opciones": {
+    "a": "Federación Internacional de Fútbol Asociación",
+    "b": "Fundación para la Investigación de Fútbol Americano",
+    "c": "Federación Intergubernamental de Fanáticos Asociados",
+    "d": "Federación Internacional de Fútbol Asociados",
+    "e": "Federación Internacional de Fútbol Atlético"
+   },
+   "clave": "a",
+   "solucion": "FIFA = *Fédération Internationale de Football Association*: **Federación Internacional de Fútbol Asociación**.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#54"
+  },
+  {
+   "n": 55,
+   "curso": "Educación para el Trabajo",
+   "enunciado": "¿Cuál es el paso inmediatamente anterior a la ejecución del proyecto productivo?",
+   "opciones": {
+    "a": "evaluación del proyecto",
+    "b": "control del proyecto",
+    "c": "planificación del proyecto",
+    "d": "determinación del proyecto",
+    "e": "diagnóstico del proyecto"
+   },
+   "clave": "c",
+   "solucion": "Fases: diagnóstico → **planificación** → ejecución → evaluación.",
+   "puntua": true,
+   "id": "cepre-2024-II-1#55"
+  },
+  {
+   "n": 56,
+   "curso": "Vocación Profesional",
+   "enunciado": "¿Te pusiste a pensar un poco, a visualizar el camino que recorrerás para terminar tus estudios universitarios?",
+   "opciones": {
+    "a": "totalmente de acuerdo",
+    "b": "de acuerdo",
+    "c": "ni de acuerdo, ni desacuerdo",
+    "d": "en desacuerdo",
+    "e": "totalmente en desacuerdo"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-2024-II-1#56"
+  },
+  {
+   "n": 57,
+   "curso": "Vocación Profesional",
+   "enunciado": "¿Pediste algún consejo a tus familiares o amigos más cercanos para que puedas elegir la carrera a la cual postulas?",
+   "opciones": {
+    "a": "totalmente de acuerdo",
+    "b": "de acuerdo",
+    "c": "ni de acuerdo, ni desacuerdo",
+    "d": "en desacuerdo",
+    "e": "totalmente en desacuerdo"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-2024-II-1#57"
+  },
+  {
+   "n": 58,
+   "curso": "Vocación Profesional",
+   "enunciado": "¿Tus intereses predominantes tienen alguna relación con la carrera a la cual postulas?",
+   "opciones": {
+    "a": "totalmente de acuerdo",
+    "b": "de acuerdo",
+    "c": "ni de acuerdo, ni desacuerdo",
+    "d": "en desacuerdo",
+    "e": "totalmente en desacuerdo"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-2024-II-1#58"
+  },
+  {
+   "n": 59,
+   "curso": "Vocación Profesional",
+   "enunciado": "¿Estás conforme con las horas que dedicas a tus estudios?",
+   "opciones": {
+    "a": "totalmente de acuerdo",
+    "b": "de acuerdo",
+    "c": "ni de acuerdo, ni desacuerdo",
+    "d": "en desacuerdo",
+    "e": "totalmente en desacuerdo"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-2024-II-1#59"
+  },
+  {
+   "n": 60,
+   "curso": "Vocación Profesional",
+   "enunciado": "¿Piensas que la carrera que elegiste te dará grandes satisfacciones a nivel personal y profesional?",
+   "opciones": {
+    "a": "totalmente de acuerdo",
+    "b": "de acuerdo",
+    "c": "ni de acuerdo, ni desacuerdo",
+    "d": "en desacuerdo",
+    "e": "totalmente en desacuerdo"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-2024-II-1#60"
+  },
+  {
+   "n": 61,
+   "curso": "Valores Ético Morales",
+   "enunciado": "¿Crees que Vanessa actuó de manera correcta al apoyar como voluntariado en el hospital de «El niño» y no en los eventos sociales de su familia?",
+   "opciones": {
+    "a": "totalmente de acuerdo",
+    "b": "de acuerdo",
+    "c": "ni de acuerdo, ni desacuerdo",
+    "d": "en desacuerdo",
+    "e": "totalmente en desacuerdo"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-2024-II-1#61"
+  },
+  {
+   "n": 62,
+   "curso": "Valores Ético Morales",
+   "enunciado": "¿Apropiarse de algo que no te pertenece es correcto?",
+   "opciones": {
+    "a": "totalmente de acuerdo",
+    "b": "de acuerdo",
+    "c": "ni de acuerdo, ni desacuerdo",
+    "d": "en desacuerdo",
+    "e": "totalmente en desacuerdo"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-2024-II-1#62"
+  },
+  {
+   "n": 63,
+   "curso": "Valores Ético Morales",
+   "enunciado": "¿Sueles no respetar las reglas y normas establecidas para salirte con la tuya e ir a las actividades que quieres?",
+   "opciones": {
+    "a": "siempre",
+    "b": "casi siempre",
+    "c": "a veces",
+    "d": "casi nunca",
+    "e": "nunca"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-2024-II-1#63"
+  },
+  {
+   "n": 64,
+   "curso": "Valores Ético Morales",
+   "enunciado": "¿Eres capaz de realizar espontáneamente manifestaciones de cariño, respeto y amor?",
+   "opciones": {
+    "a": "siempre",
+    "b": "casi siempre",
+    "c": "a veces",
+    "d": "casi nunca",
+    "e": "nunca"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-2024-II-1#64"
+  },
+  {
+   "n": 65,
+   "curso": "Valores Ético Morales",
+   "enunciado": "¿Soy capaz de pedir ayuda a cualquier persona, sin sentir que estoy mostrándome débil o vulnerable?",
+   "opciones": {
+    "a": "totalmente de acuerdo",
+    "b": "de acuerdo",
+    "c": "ni de acuerdo, ni desacuerdo",
+    "d": "en desacuerdo",
+    "e": "totalmente en desacuerdo"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-2024-II-1#65"
+  }
+ ],
+ "total": 65,
+ "puntuables": 55
+}

@@ -1,0 +1,195 @@
+{
+ "curso": "Lenguaje",
+ "tarjetas": [
+  {
+   "id": "lenguaje-c1",
+   "tipo": "concepto",
+   "frente": "Fonología vs fonética",
+   "reverso": "Fonología: fonemas (sonidos ideales). Fonética: fonos (sonidos físicos)."
+  },
+  {
+   "id": "lenguaje-c2",
+   "tipo": "concepto",
+   "frente": "Hiato simple / acentual",
+   "reverso": "Simple: dos vocales abiertas (co-he-te). Acentual: cerrada tónica + abierta (ba-hí-a)."
+  },
+  {
+   "id": "lenguaje-c3",
+   "tipo": "concepto",
+   "frente": "Tilde diacrítica",
+   "reverso": "té (infusión), sí (pronombre/afirmación), dé (verbo), él (pronombre), más (cantidad)."
+  },
+  {
+   "id": "lenguaje-c4",
+   "tipo": "concepto",
+   "frente": "Coma elíptica",
+   "reverso": "Reemplaza un verbo omitido: «su hermano, a Tacna»."
+  },
+  {
+   "id": "lenguaje-c5",
+   "tipo": "concepto",
+   "frente": "Palabra compuesta",
+   "reverso": "Dos lexemas: girasol, sacacorchos, pelirroja."
+  },
+  {
+   "id": "cepre-2024-II-1#31",
+   "tipo": "pregunta",
+   "frente": "El tipo de comunicación bidireccional se da en el siguiente ejemplo:",
+   "reverso": "**e)** Yolanda chatea con un amigo coreano.",
+   "rapida": "Es bidireccional cuando emisor y receptor intercambian roles: en un **chat** ambos envían y responden mensajes.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P31"
+  },
+  {
+   "id": "cepre-2024-II-1#32",
+   "tipo": "pregunta",
+   "frente": "¿En qué aspecto, la lengua española varía cuando oímos decir «De la María su hija caprichosa había sido»?",
+   "reverso": "**a)** sintáctico",
+   "rapida": "Las palabras son las mismas, pero cambia el **orden y la construcción** de la oración (posesivo duplicado, verbo al final): variación **sintáctica** (español andino).",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P32"
+  },
+  {
+   "id": "cepre-2024-II-1#33",
+   "tipo": "pregunta",
+   "frente": "Identifique la palabra que contiene un hiato simple.",
+   "reverso": "**d)** cohetería",
+   "rapida": "Hiato simple: dos vocales abiertas juntas. En **co-he-te-rí-a**, «o-e» forma hiato simple. (picardía y bahía tienen hiato acentual; indigencia y pensamiento, diptongo.)",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P33"
+  },
+  {
+   "id": "cepre-2024-II-2#31",
+   "tipo": "pregunta",
+   "frente": "Las palabras se derivan con la adición de morfemas gramaticales derivativos al lexema a fin de mantener o cambiar de clase a la palabra base. Marque la alternativa que presenta solo derivaciones. I. ciempiés, mesero, ojinegro, sacacorchos · II. casita, papelera, carcelero, niñez · III. ropavejero, frialdad, bellísimo, babero · IV. rompeolas, cortaúñas, lavaplatos, pelirroja",
+   "reverso": "**e)** II y III",
+   "rapida": "I y IV tienen compuestos (ciempiés, ojinegro, rompeolas, pelirroja…). II son todas derivadas; en III, frialdad, bellísimo y babero son derivadas y ropavejero es parasintética (también lleva sufijo derivativo). Respuesta: **II y III**.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P31"
+  },
+  {
+   "id": "cepre-2024-II-2#32",
+   "tipo": "pregunta",
+   "frente": "Identifique el sustantivo.",
+   "reverso": "**c)** hazmerreír",
+   "rapida": "**Hazmerreír** es un sustantivo compuesto («el hazmerreír»). Insondable y universal son adjetivos. *Nota: amabilidad y claroscuro también son sustantivos; la clave original apunta a hazmerreír como sustantivo compuesto por oración.*",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P32"
+  },
+  {
+   "id": "cepre-2024-II-2#33",
+   "tipo": "pregunta",
+   "frente": "Señale la estructura correcta de la siguiente oración: «La tarde otorga un bello crepúsculo a los ciudadanos».",
+   "reverso": "**a)** MD - NS - NP - OD - OI",
+   "rapida": "*La* (MD) *tarde* (NS) *otorga* (NP) *un bello crepúsculo* (OD) *a los ciudadanos* (OI). (En la prueba original, a y b están escritas igual.)",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P33"
+  },
+  {
+   "id": "ordinario-2024-I#28",
+   "tipo": "pregunta",
+   "frente": "Señale la alternativa en donde el monosílabo *si* debe llevar tilde.",
+   "reverso": "**b)** Solo pensaba en si y en nadie más.",
+   "rapida": "«En **sí**» es pronombre personal reflexivo y lleva tilde diacrítica. En las otras es conjunción o nota musical.",
+   "fuente": "Examen Ordinario 2024-I · P28"
+  },
+  {
+   "id": "ordinario-2024-I#29",
+   "tipo": "pregunta",
+   "frente": "Marque la opción que presenta verbo impersonal.",
+   "reverso": "**a)** Se alquila cabinas toda la noche.",
+   "rapida": "Oración impersonal con «**se**»: no tiene sujeto y el verbo va en singular.",
+   "fuente": "Examen Ordinario 2024-I · P29"
+  },
+  {
+   "id": "ordinario-2024-I#30",
+   "tipo": "pregunta",
+   "frente": "Identifique la oración que presenta objeto directo.",
+   "reverso": "**b)** Ruth golpeó la puerta de tu habitación.",
+   "rapida": "«Golpeó» es transitivo: ¿qué golpeó? → **la puerta de tu habitación** (OD; se puede cambiar por «la golpeó»).",
+   "fuente": "Examen Ordinario 2024-I · P30"
+  },
+  {
+   "id": "ordinario-2023-II#28",
+   "tipo": "pregunta",
+   "frente": "¿Cuántos sustantivos contiene la oración «La flor de retama florece amarillita en la plazuela de Huanta»?",
+   "reverso": "**c)** 4",
+   "rapida": "Sustantivos: **flor, retama, plazuela, Huanta** = 4. (Amarillita es adjetivo.)",
+   "fuente": "Examen Ordinario 2023-II · P28"
+  },
+  {
+   "id": "ordinario-2023-II#29",
+   "tipo": "pregunta",
+   "frente": "¿Cuál de las oraciones presenta un verbo transitivo?",
+   "reverso": "**b)** Elías escribe una carta a su madre.",
+   "rapida": "«Escribe» lleva objeto directo (**una carta**): es transitivo.",
+   "fuente": "Examen Ordinario 2023-II · P29"
+  },
+  {
+   "id": "ordinario-2023-II#30",
+   "tipo": "pregunta",
+   "frente": "Señale la palabra donde una sílaba merece acento gráfico.",
+   "reverso": "**c)** crepusculo",
+   "rapida": "**Cre-pús-cu-lo** es esdrújula: siempre lleva tilde.",
+   "fuente": "Examen Ordinario 2023-II · P30"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#31",
+   "tipo": "pregunta",
+   "frente": "Cuando en un acto comunicativo se emplea el medio oral o escrito, estamos ante una comunicación ________.",
+   "reverso": "**c)** lingüística",
+   "rapida": "Si usa palabras (orales o escritas) es comunicación **lingüística** (verbal).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P31"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#32",
+   "tipo": "pregunta",
+   "frente": "Los términos groseros pertenecen a la lengua ________.",
+   "reverso": "**d)** vulgar",
+   "rapida": "Las palabras groseras e incorrectas son propias del nivel **vulgar** (subestándar).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P32"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#33",
+   "tipo": "pregunta",
+   "frente": "La fonología es la disciplina lingüística que se ocupa de ________.",
+   "reverso": "**b)** sonidos ideales",
+   "rapida": "La **fonología** estudia los **fonemas**, que son sonidos ideales o abstractos. La fonética estudia los sonidos físicos (fonos).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P33"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#31",
+   "tipo": "pregunta",
+   "frente": "Un sustantivo común puede ser escrito con mayúscula inicial cuando ________.",
+   "reverso": "**a)** forme parte de un nombre propio",
+   "rapida": "Ejemplos: Golfo de México, Mar Muerto, Universidad Nacional: el común **forma parte de un nombre propio**.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P31"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#32",
+   "tipo": "pregunta",
+   "frente": "¿Qué oración presenta uso correcto de la coma?",
+   "reverso": "**b)** Luis viajó a Lima; su hermano, a Tacna.",
+   "rapida": "En **b** la coma marca la elisión del verbo (*su hermano [viajó] a Tacna*): **coma elíptica**. Las demás separan elementos que van unidos.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P32"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#33",
+   "tipo": "pregunta",
+   "frente": "Señale la palabra formada por composición.",
+   "reverso": "**a)** girasol",
+   "rapida": "**Girasol** = gira + sol (dos lexemas). Las demás son derivadas.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P33"
+  },
+  {
+   "id": "especial-2022-I#13",
+   "tipo": "pregunta",
+   "frente": "¿En qué oración se ha utilizado correctamente la tilde especial?",
+   "reverso": "**c)** María solicita un té con naranja.",
+   "rapida": "**Té** (infusión) lleva tilde diacrítica. a: «mas» (pero) va sin tilde; b: «o» entre cifras ya no se tilda; d: «este» no se tilda; e: «el de traje azul» es artículo, sin tilde.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P13"
+  },
+  {
+   "id": "especial-2021-II#13",
+   "tipo": "pregunta",
+   "frente": "Señale la palabra que tiene prefijo.",
+   "reverso": "**c)** destetar",
+   "rapida": "**Des-tetar**: «des-» es un prefijo. Lapicero y librero llevan sufijos.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P13"
+  }
+ ]
+}

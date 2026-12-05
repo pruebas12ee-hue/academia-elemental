@@ -1,0 +1,71 @@
+{
+ "curso": "Arte y Cultura",
+ "tarjetas": [
+  {
+   "id": "arte-y-cultura-c1",
+   "tipo": "concepto",
+   "frente": "Danza de las tijeras",
+   "reverso": "Patrimonio Inmaterial UNESCO: 16 nov 2010. Origen chanka."
+  },
+  {
+   "id": "arte-y-cultura-c2",
+   "tipo": "concepto",
+   "frente": "Inti Raymi",
+   "reverso": "Revalora el pasado incaico (escenificación desde 1944)."
+  },
+  {
+   "id": "arte-y-cultura-c3",
+   "tipo": "concepto",
+   "frente": "La Gioconda",
+   "reverso": "Leonardo da Vinci."
+  },
+  {
+   "id": "cepre-2024-II-1#51",
+   "tipo": "pregunta",
+   "frente": "La danza de las tijeras fue declarada patrimonio cultural inmaterial de la humanidad por la UNESCO el ________.",
+   "reverso": "**d)** 16 de noviembre de 2010",
+   "rapida": "La UNESCO inscribió la danza de tijeras el **16 de noviembre de 2010** (Nairobi).",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P51"
+  },
+  {
+   "id": "cepre-2024-II-2#51",
+   "tipo": "pregunta",
+   "frente": "¿Cuál es el propósito principal de la fiesta del Inti Raymi en Cusco?",
+   "reverso": "**a)** Rescatar y revalorar el valor sociocultural del pasado incaico.",
+   "rapida": "La escenificación del Inti Raymi (desde 1944) busca **revalorar el legado sociocultural incaico**.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P51"
+  },
+  {
+   "id": "ordinario-2024-I#51",
+   "tipo": "pregunta",
+   "frente": "¿Es considerada por la UNESCO, patrimonio cultural inmaterial de la humanidad?",
+   "reverso": "**c)** la danza de las tijeras",
+   "rapida": "La **danza de las tijeras** fue inscrita por la UNESCO en 2010.",
+   "fuente": "Examen Ordinario 2024-I · P51"
+  },
+  {
+   "id": "ordinario-2023-II#51",
+   "tipo": "pregunta",
+   "frente": "Es una danza ritual que proviene del pueblo Chanka, los bailarines llevan en sus manos dos hojas de acero sueltas en sí, hacen sonar mientras realizan los pasos y acrobacias que requiere de fuerza y precisión, se denomina ________.",
+   "reverso": "**b)** danza de las tijeras",
+   "rapida": "Las dos hojas de acero son las «tijeras»: **danza de las tijeras** (*dansaq*).",
+   "fuente": "Examen Ordinario 2023-II · P51"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#51",
+   "tipo": "pregunta",
+   "frente": "Los elementos de las artes escénicas son:",
+   "reverso": "**b)** intérpretes, público, escenario y objetos.",
+   "rapida": "Toda arte escénica necesita **intérpretes, público, espacio escénico y objetos** (utilería). *(Clave por verificar.)*",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P51"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#51",
+   "tipo": "pregunta",
+   "frente": "¿Quién pintó la obra Gioconda?",
+   "reverso": "**d)** Leonardo Da Vinci",
+   "rapida": "*La Gioconda* (Mona Lisa) es de **Leonardo da Vinci**.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P51"
+  }
+ ]
+}

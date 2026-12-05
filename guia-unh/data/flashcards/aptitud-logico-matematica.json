@@ -1,0 +1,347 @@
+{
+ "curso": "Aptitud Lógico Matemática",
+ "tarjetas": [
+  {
+   "id": "aptitud-logico-matematica-c1",
+   "tipo": "concepto",
+   "frente": "Números de cifras para enumerar páginas de 1 a N (N de k cifras)",
+   "reverso": "$(N+1)\\,k-\\underbrace{11\\dots1}_{k}$. Ej.: 2024 págs → $2025\\cdot4-1111=6989$."
+  },
+  {
+   "id": "aptitud-logico-matematica-c2",
+   "tipo": "concepto",
+   "frente": "$(\\overline{n5})^2$ = ?",
+   "reverso": "$\\overline{n(n+1)25}$. Ej.: $35^2=1225$ (3·4=12 y luego 25)."
+  },
+  {
+   "id": "aptitud-logico-matematica-c3",
+   "tipo": "concepto",
+   "frente": "Mezcla: kg de cada precio para obtener un precio medio",
+   "reverso": "Ganancia = pérdida: $C_1(P_m-P_1)=C_2(P_2-P_m)$."
+  },
+  {
+   "id": "aptitud-logico-matematica-c4",
+   "tipo": "concepto",
+   "frente": "Edades: ¿qué no cambia con el tiempo?",
+   "reverso": "La **diferencia de edades** es constante."
+  },
+  {
+   "id": "aptitud-logico-matematica-c5",
+   "tipo": "concepto",
+   "frente": "Cortes en un tronco (n partes)",
+   "reverso": "Se necesitan **n − 1** cortes."
+  },
+  {
+   "id": "aptitud-logico-matematica-c6",
+   "tipo": "concepto",
+   "frente": "Estacas en un perímetro cerrado",
+   "reverso": "$\\#\\text{estacas}=\\frac{\\text{perímetro}}{\\text{distancia}}$ (no se suma 1)."
+  },
+  {
+   "id": "cepre-2024-II-1#1",
+   "tipo": "pregunta",
+   "frente": "El dado común de la figura se voltea sobre sus caras a lo largo de la franja. Si lo volteamos 2025 veces, ¿qué cara del dado queda en la parte superior?",
+   "reverso": "**c)** 3",
+   "rapida": "En la figura: cara superior $=2$, frontal $=1$, derecha $=4$ (su opuesta, la izquierda, es $7-4=3$).",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P1",
+   "imagen": "img/cepre-2024-II-1_q01.jpg"
+  },
+  {
+   "id": "cepre-2024-II-1#2",
+   "tipo": "pregunta",
+   "frente": "Se sabe que: $M(1)=1+100\\times 50$; $M(2)=2+99\\times 49$; $M(3)=3+98\\times 48$; $M(4)=4+97\\times 47$; … Calcule $M(47)$.",
+   "reverso": "**b)** 263",
+   "rapida": "Ley de formación: $M(n)=n+(101-n)(51-n)$.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P2"
+  },
+  {
+   "id": "cepre-2024-II-1#3",
+   "tipo": "pregunta",
+   "frente": "Juan le dice a Pedro: yo peso 35 kg más la mitad de mi peso; Pedro responde: yo peso 90 kg menos la mitad de mi peso. Halle la suma de los pesos de Juan y Pedro.",
+   "reverso": "**e)** 130 kg",
+   "rapida": "Juan: $J=35+\\frac{J}{2}\\Rightarrow J=70$. Pedro: $P=90-\\frac{P}{2}\\Rightarrow \\frac{3P}{2}=90\\Rightarrow P=60$.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P3"
+  },
+  {
+   "id": "cepre-2024-II-1#4",
+   "tipo": "pregunta",
+   "frente": "Si hace 8 años tenía la mitad de la edad que tendré dentro de 4 años, ¿hace cuántos años tuve la mitad de la edad que tengo ahora?",
+   "reverso": "**a)** 10",
+   "rapida": "Edad actual $x$: $x-8=\\frac{x+4}{2}\\Rightarrow 2x-16=x+4\\Rightarrow x=20$.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P4"
+  },
+  {
+   "id": "cepre-2024-II-1#17",
+   "tipo": "pregunta",
+   "frente": "Se define en $\\mathbb{R}$ la siguiente operación: ⓧ $=\\sqrt{6+\\sqrt{6+\\sqrt{6+\\dots}}}$. Calcule: ⑦ + ⑨ + ⑮.",
+   "reverso": "**d)** 9",
+   "rapida": "El radical infinito no depende de $x$: si $y=\\sqrt{6+y}$, entonces $y^2-y-6=0\\Rightarrow y=3$.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P17"
+  },
+  {
+   "id": "cepre-2024-II-1#18",
+   "tipo": "pregunta",
+   "frente": "Se define en $\\mathbb{R}$ una operación mediante la tabla: filas $a=2,4,6,8$; columnas $b=2,4,6,8$. Fila 2: 30, 38, 46, 54 · Fila 4: 26, 34, 42, 50 · Fila 6: 22, 30, 38, 46 · Fila 8: 18, 26, 34, 42. Calcule: $10*10+14*14$.",
+   "reverso": "**e)** 100",
+   "rapida": "Por columna aumenta 8 cada 2 unidades (+4 por unidad); por fila disminuye 4 cada 2 (−2 por unidad):",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P18"
+  },
+  {
+   "id": "cepre-2024-II-1#19",
+   "tipo": "pregunta",
+   "frente": "Luana acostumbra descansar bajo la sombra de un inmenso manzano. Cierto día cayeron 28 manzanas, de las que recogió 1, al día siguiente cayeron 36 de las que recogió 4, al día siguiente cayeron 44 manzanas de las que recogió 9 y así sucesivamente, ¿qué fecha será cuando recoja todas las que cayeron ese día, si todo empezó el día de su cumpleaños que fue el 23 de octubre?",
+   "reverso": "**c)** 01 nov.",
+   "rapida": "Día $n$: caen $28+8(n-1)=8n+20$ y recoge $n^2$.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P19"
+  },
+  {
+   "id": "cepre-2024-II-2#1",
+   "tipo": "pregunta",
+   "frente": "Liz y Ely van a comprar libros, Ely lleva S/ 210 más que Liz y gasta los $\\frac23$ de su dinero, lo que es igual a los $\\frac54$ del dinero que Liz llevó, ¿con cuánto dinero fue Ely?",
+   "reverso": "**e)** S/ 450",
+   "rapida": "Liz $=L$, Ely $=L+210$:",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P1"
+  },
+  {
+   "id": "cepre-2024-II-2#2",
+   "tipo": "pregunta",
+   "frente": "Si el largo de un rectángulo aumenta en 20% y el ancho disminuye en 20%, ¿cómo varía su área?",
+   "reverso": "**d)** disminuye en 4%",
+   "rapida": "$A_f=(1{,}2)(0{,}8)A=0{,}96A$ → el área **disminuye en 4%**.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P2"
+  },
+  {
+   "id": "cepre-2024-II-2#3",
+   "tipo": "pregunta",
+   "frente": "Se mezclan 56 kg de café de S/ 90 el kilogramo con café de S/ 72 y se obtiene café de S/ 80 el kilogramo, ¿cuántos kilogramos de café de S/ 72 se ha mezclado?",
+   "reverso": "**a)** 70 kg",
+   "rapida": "Ganancia = pérdida respecto al precio medio:",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P3"
+  },
+  {
+   "id": "cepre-2024-II-2#4",
+   "tipo": "pregunta",
+   "frente": "Determine, cuántas cifras se han utilizado en la enumeración de un libro de 2024 páginas.",
+   "reverso": "**d)** 6989",
+   "rapida": "$1$–$9$: $9$ cifras; $10$–$99$: $90\\cdot2=180$; $100$–$999$: $900\\cdot3=2700$; $1000$–$2024$: $1025\\cdot4=4100$.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P4"
+  },
+  {
+   "id": "ordinario-2024-I#1",
+   "tipo": "pregunta",
+   "frente": "Si: ◇1 $=1+2\\times3$; ◇2 $=2\\times3+4$; ◇3 $=3+4\\times5$; ◇4 $=4\\times5+6$; … Halle: ◇15 + ◇20.",
+   "reverso": "**c)** 729",
+   "rapida": "Si $n$ es impar: $n+(n+1)(n+2)$. Si $n$ es par: $n(n+1)+(n+2)$.",
+   "fuente": "Examen Ordinario 2024-I · P1"
+  },
+  {
+   "id": "ordinario-2024-I#2",
+   "tipo": "pregunta",
+   "frente": "A partir del siguiente esquema de raíz cuadrada, halle el valor del radicando.",
+   "reverso": "**d)** 240",
+   "rapida": "La raíz es $\\overline{a5}$ y el residuo final es 15. En el segundo paso se resta $(2a\\cdot10+5)\\cdot5=100a+25$:",
+   "fuente": "Examen Ordinario 2024-I · P2",
+   "imagen": "img/ordinario-2024-I_q02.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#3",
+   "tipo": "pregunta",
+   "frente": "Cuando Juan nació, yo tenía la edad que Mario tiene, que a su vez es la edad que Juan tenía cuando Mario nació. Dentro de 8 años, yo tendré el doble de la edad que tenía cuando Mario nació, ¿cuántos años tiene Mario?",
+   "reverso": "**b)** 8",
+   "rapida": "Edades actuales: yo $Y$, Juan $J$, Mario $M$.",
+   "fuente": "Examen Ordinario 2024-I · P3"
+  },
+  {
+   "id": "ordinario-2024-I#4",
+   "tipo": "pregunta",
+   "frente": "Usando las fichas de ajedrez como pesas: una de 1 kg, otra de 3 kg y una más de 9 kg, ¿cuántos objetos de pesos diferentes se pueden pesar como máximo, utilizando una balanza de dos platillos, si los objetos y pesas se pueden colocar en cualquier platillo?",
+   "reverso": "**d)** 13",
+   "rapida": "Cada pesa puede ir en el platillo opuesto (+), en el mismo del objeto (−) o no usarse (0): sistema ternario balanceado.",
+   "fuente": "Examen Ordinario 2024-I · P4",
+   "imagen": "img/ordinario-2024-I_q04.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#5",
+   "tipo": "pregunta",
+   "frente": "En el rectángulo ABCD, $\\overline{BC}=3u$ y $\\overline{BF}=1u$, halle el área sombreada.",
+   "reverso": "**e)** 13,5 u²",
+   "rapida": "En la figura $\\angle DFC=90^\\circ$. Sea $AF=x$; los triángulos rectángulos DAF y FBC son semejantes:",
+   "fuente": "Examen Ordinario 2024-I · P5",
+   "imagen": "img/ordinario-2024-I_q05.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#6",
+   "tipo": "pregunta",
+   "frente": "Si: $15^2=225$; $35^2=1225$; $55^2=3025$, calcule: $9875^2$.",
+   "reverso": "**c)** $\\overline{(987\\times988)25}$",
+   "rapida": "$(\\overline{n5})^2=\\overline{n(n+1)\\,25}$. Con $n=987$:",
+   "fuente": "Examen Ordinario 2024-I · P6"
+  },
+  {
+   "id": "ordinario-2023-II#1",
+   "tipo": "pregunta",
+   "frente": "Se juega un triangular de fútbol entre los equipos «Unión San Cristóbal, Unión Deportivo Ascensión y Club Social Diablos Rojos». La tabla de goles a favor (GF) y en contra (GC) queda así: Unión San Cristóbal GF 3, GC 6; Unión Deportivo Ascensión GF 5, GC 1; Club Social Diablos Rojos GF 3, GC 4. ¿Cuántos goles se anotaron en el partido Unión San Cristóbal versus Club Social Diablos Rojos?",
+   "reverso": "**c)** 5",
+   "rapida": "Partido USC–CSDR: USC anota $c$ y recibe $d$. Partido UDA–CSDR: CSDR anota $f$.",
+   "fuente": "Examen Ordinario 2023-II · P1"
+  },
+  {
+   "id": "ordinario-2023-II#2",
+   "tipo": "pregunta",
+   "frente": "Calcule «M» en: $M=\\sqrt[2^{2023}]{\\underbrace{(3\\times5\\times17\\times257\\times\\dots)}_{2023\\text{ factores}}+1}$",
+   "reverso": "**b)** 2",
+   "rapida": "Los factores son $2^{2^k}+1$ para $k=0,1,\\dots,2022$. Usando $(2-1)(2+1)(2^2+1)\\cdots(2^{2^{n-1}}+1)=2^{2^n}-1$:",
+   "fuente": "Examen Ordinario 2023-II · P2"
+  },
+  {
+   "id": "ordinario-2023-II#3",
+   "tipo": "pregunta",
+   "frente": "Celso y Elizabeth tienen la misma cantidad de dinero. Para que Celso tenga S/ 2024 más, ¿cuánto tiene que darle Elizabeth a Celso?",
+   "reverso": "**d)** 1012",
+   "rapida": "Si le da $x$: $(c+x)-(c-x)=2x=2024\\Rightarrow x=1012$.",
+   "fuente": "Examen Ordinario 2023-II · P3"
+  },
+  {
+   "id": "ordinario-2023-II#4",
+   "tipo": "pregunta",
+   "frente": "Tengo el doble de tu edad; pero él tiene el triple de la mía, si dentro de 6 años tu edad sumada a la mía será 30 años menos que la edad de él, ¿qué edad tengo?",
+   "reverso": "**b)** 24",
+   "rapida": "Tú $=t$, yo $=2t$, él $=6t$.",
+   "fuente": "Examen Ordinario 2023-II · P4"
+  },
+  {
+   "id": "ordinario-2023-II#5",
+   "tipo": "pregunta",
+   "frente": "En el gráfico, los segmentos internos del triángulo ABC son medianas. Si el área del triángulo ABC es 168 m², halle el área de la región sombreada.",
+   "reverso": "**d)** 21 m²",
+   "rapida": "Cada mediana divide un triángulo en dos de igual área:",
+   "fuente": "Examen Ordinario 2023-II · P5",
+   "imagen": "img/ordinario-2023-II_q05.jpg"
+  },
+  {
+   "id": "ordinario-2023-II#6",
+   "tipo": "pregunta",
+   "frente": "La familia Maldini, compuesta por la madre Liz y el padre Tito y sus 7 hijos van al cine, ¿de cuántas maneras diferentes se puede colocar en una fila los 9 miembros de la familia, si Liz y Tito en particular siempre van a estar juntos?",
+   "reverso": "**a)** 80640",
+   "rapida": "Liz y Tito forman un bloque, así que se ordenan 8 elementos y el bloque puede ir en 2 órdenes:",
+   "fuente": "Examen Ordinario 2023-II · P6"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#1",
+   "tipo": "pregunta",
+   "frente": "Siendo un cuadrado mágico aditivo de 3×3 (esquina superior derecha 2023, centro x, esquina inferior izquierda 2025), determine el valor de «x».",
+   "reverso": "**d)** 2024",
+   "rapida": "En un cuadrado mágico $3\\times3$, la constante es $3\\times$(centro). En la diagonal:",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P1",
+   "imagen": "img/cepre-intensivo-2023-1_q01.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#2",
+   "tipo": "pregunta",
+   "frente": "En el siguiente arreglo, ¿de cuántas formas distintas se puede leer «CELSO» considerando igual distancia de una letra a otra en cada lectura?",
+   "reverso": "**b)** 16",
+   "rapida": "Arreglo triangular: desde cada letra se baja a la izquierda o a la derecha. Hay 4 pasos con 2 opciones cada uno:",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P2",
+   "imagen": "img/cepre-intensivo-2023-1_q02.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#3",
+   "tipo": "pregunta",
+   "frente": "Celsito tiene palomas, canarios y loros. Sin contar las palomas tiene 32 aves, sin contar los canarios tiene 35 aves y sin contar los loros tiene 27 aves, ¿cuántos loros tiene?",
+   "reverso": "**a)** 20",
+   "rapida": "$C+L=32$, $P+L=35$, $P+C=27$. Sumando: $2(P+C+L)=94\\Rightarrow P+C+L=47$.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P3"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#4",
+   "tipo": "pregunta",
+   "frente": "En el gráfico se muestra las edades de 2 personas: Teresa (actual 15, futuro 4x); Celso (actual 20, futuro 5x). Halle el valor de «x».",
+   "reverso": "**c)** 5",
+   "rapida": "La diferencia de edades no cambia: $5x-4x=20-15\\Rightarrow x=5$.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P4"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#1",
+   "tipo": "pregunta",
+   "frente": "Convierte $0{,}43_{(9)}$ a base 10.",
+   "reverso": "**c)** $0{,}\\overline{481}$",
+   "rapida": "$$0{,}43_{(9)}=\\frac{4}{9}+\\frac{3}{81}=\\frac{39}{81}=\\frac{13}{27}=0{,}\\overline{481}$$",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P1"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#2",
+   "tipo": "pregunta",
+   "frente": "Siendo A = 4000 ‰ y B = 7000 ‰, calcule A + B.",
+   "reverso": "**d)** 11",
+   "rapida": "$4000‰=\\frac{4000}{1000}=4$ y $7000‰=7$ → $A+B=11$.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P2"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#3",
+   "tipo": "pregunta",
+   "frente": "Tito y Liz realizan una mezcla de 40 litros de alcohol de 50° con 60 litros de alcohol de 20°. Determine el grado de la mezcla resultante.",
+   "reverso": "**e)** 32°",
+   "rapida": "$$G=\\frac{40(50)+60(20)}{40+60}=\\frac{3200}{100}=32^\\circ$$",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P3"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#4",
+   "tipo": "pregunta",
+   "frente": "Calcule la siguiente suma: $M=2+4+8+16+32+\\dots$",
+   "reverso": "**d)** $+\\infty$",
+   "rapida": "Es una serie geométrica de razón $r=2>1$: no converge, así que la suma crece sin límite: $M=+\\infty$.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P4"
+  },
+  {
+   "id": "especial-2022-I#1",
+   "tipo": "pregunta",
+   "frente": "¿Cuántos triángulos se contarán en la figura 50?",
+   "reverso": "**e)** 151",
+   "rapida": "Se cuentan los triángulos de las primeras figuras: 4, 7, 10, … (aumentan de 3 en 3):",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P1",
+   "imagen": "img/especial-2022-I_q01.jpg"
+  },
+  {
+   "id": "especial-2022-I#2",
+   "tipo": "pregunta",
+   "frente": "En un examen de 50 preguntas, un estudiante gana 2 puntos por respuesta correcta pero pierde un punto por cada equivocación. ¿Cuántas preguntas respondió correctamente, si obtuvo 64 puntos y contestó todas las preguntas?",
+   "reverso": "**d)** 38",
+   "rapida": "Con $c$ correctas: $2c-(50-c)=64\\Rightarrow3c=114\\Rightarrow c=38$.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P2"
+  },
+  {
+   "id": "especial-2022-I#3",
+   "tipo": "pregunta",
+   "frente": "Si el lado del cuadrado es 12 m, halle el área de la región sombreada.",
+   "reverso": "**b)** 72 m²",
+   "rapida": "Los trazos parten de vértices y puntos medios; cada región sombreada tiene una compañera sin sombrear de igual área (misma base y altura). Entonces la región sombreada es la **mitad** del cuadrado:",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P3",
+   "imagen": "img/especial-2022-I_q03.jpg"
+  },
+  {
+   "id": "especial-2021-II#1",
+   "tipo": "pregunta",
+   "frente": "Briana al ser interrogada por su edad responde: La suma de mi edad actual y de la edad que tendré dentro de cuatro años es igual al triple de mi edad hace cuatro años. ¿Qué edad tiene Briana?",
+   "reverso": "**e)** 16 años",
+   "rapida": "$x+(x+4)=3(x-4)\\Rightarrow2x+4=3x-12\\Rightarrow x=16$ años.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P1"
+  },
+  {
+   "id": "especial-2021-II#2",
+   "tipo": "pregunta",
+   "frente": "¿Qué porcentaje del área total representa el área de la región sombreada? (todos los cuadraditos son iguales)",
+   "reverso": "**c)** 40%",
+   "rapida": "La figura es una escalera de $5+4+3+2+1=15$ cuadraditos, de los cuales 6 están sombreados:",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P2",
+   "imagen": "img/especial-2021-II_q02.jpg"
+  },
+  {
+   "id": "especial-2021-II#3",
+   "tipo": "pregunta",
+   "frente": "Si: $\\overline{papap}\\times6=212118$. Halle: $p+a+p+a$.",
+   "reverso": "**d)** 16",
+   "rapida": "$\\overline{papap}=\\frac{212118}{6}=35353\\Rightarrow p=3,\\;a=5$.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P3"
+  }
+ ]
+}

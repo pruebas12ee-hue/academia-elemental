@@ -1,0 +1,115 @@
+{
+ "curso": "Tecnologías Computacionales",
+ "tarjetas": [
+  {
+   "id": "tecnologias-computacionales-c1",
+   "tipo": "concepto",
+   "frente": "Mbps",
+   "reverso": "Megabits por segundo (velocidad de transmisión)."
+  },
+  {
+   "id": "tecnologias-computacionales-c2",
+   "tipo": "concepto",
+   "frente": "MOOC",
+   "reverso": "Massive Open Online Course: curso en línea masivo y abierto."
+  },
+  {
+   "id": "tecnologias-computacionales-c3",
+   "tipo": "concepto",
+   "frente": "Plataformas virtuales libres",
+   "reverso": "Moodle, Chamilo, Claroline, Dokeos. (GNU/Linux es un sistema operativo.)"
+  },
+  {
+   "id": "tecnologias-computacionales-c4",
+   "tipo": "concepto",
+   "frente": "Suite Microsoft Office",
+   "reverso": "Word, Excel, PowerPoint, Access, Outlook. (Paint es de Windows.)"
+  },
+  {
+   "id": "tecnologias-computacionales-c5",
+   "tipo": "concepto",
+   "frente": "Virus informático",
+   "reverso": "Programa que se replica y «contagia» otros archivos."
+  },
+  {
+   "id": "cepre-2024-II-1#10",
+   "tipo": "pregunta",
+   "frente": "¿Cuál no representa un navegador?",
+   "reverso": "**d)** Microsoft Word",
+   "rapida": "**Microsoft Word** es un procesador de textos; los demás son navegadores web.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P10"
+  },
+  {
+   "id": "cepre-2024-II-2#10",
+   "tipo": "pregunta",
+   "frente": "¿Qué significa el término Mbps?",
+   "reverso": "**d)** megabits por segundo",
+   "rapida": "Mbps = **megabits por segundo**: es la unidad de velocidad de transmisión de datos.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P10"
+  },
+  {
+   "id": "ordinario-2024-I#13",
+   "tipo": "pregunta",
+   "frente": "Es una sigla que se refiere a un curso masivo abierto en línea.",
+   "reverso": "**a)** MOOC",
+   "rapida": "**MOOC** = *Massive Open Online Course* (curso en línea masivo y abierto).",
+   "fuente": "Examen Ordinario 2024-I · P13"
+  },
+  {
+   "id": "ordinario-2024-I#14",
+   "tipo": "pregunta",
+   "frente": "El origen de las redes sociales en internet se remonta al año 1995, cuando Randy Conrads crea el sitio web classmates.com (social networking service) para mantener y asistir a sus antiguos compañeros de clases. Luego, dos años más tarde en 1997, cuando aparece sixdegrees.com (seis grados.com) se genera en realidad el primer sitio de redes sociales, tal y como lo conocemos hoy. No es una de las principales redes sociales que tiene mayor presencia en la web actual.",
+   "reverso": "**e)** Google",
+   "rapida": "**Google** es un buscador (motor de búsqueda), no una red social.",
+   "fuente": "Examen Ordinario 2024-I · P14"
+  },
+  {
+   "id": "ordinario-2023-II#13",
+   "tipo": "pregunta",
+   "frente": "El software libre, se utiliza para elaborar con rapidez y facilidad entornos modulares personalizados y abiertos, a diferencia de las plataformas comerciales. Indique lo que no corresponde a la plataforma virtual de software libre.",
+   "reverso": "**d)** GNU/Linux",
+   "rapida": "Claroline, Moodle, Dokeos y Chamilo son **plataformas virtuales de aprendizaje** libres. **GNU/Linux** es un sistema operativo, no una plataforma virtual.",
+   "fuente": "Examen Ordinario 2023-II · P13"
+  },
+  {
+   "id": "ordinario-2023-II#14",
+   "tipo": "pregunta",
+   "frente": "Las redes sociales ofrecen un amplio abanico de posibilidades para la interacción entre docentes, estudiantes, padres de familia y autoridades de una institución educativa. Indique lo que no corresponde a una red social en el uso de la educación.",
+   "reverso": "**b)** Classroom",
+   "rapida": "Google **Classroom** es una plataforma de gestión del aprendizaje (LMS), no una red social. *(Clave por verificar.)*",
+   "fuente": "Examen Ordinario 2023-II · P14"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#10",
+   "tipo": "pregunta",
+   "frente": "Como consecuencia del confinamiento por la pandemia COVID – 19, las clases presenciales en CEPRE – UNH ha sido reemplazado por clases virtuales, ¿cuál de las siguientes herramientas tecnológicas fue la más adecuada para la enseñanza virtual?",
+   "reverso": "**a)** Google Meet",
+   "rapida": "**Google Meet** permite videoconferencias en tiempo real para dictar clases.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P10"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#10",
+   "tipo": "pregunta",
+   "frente": "No pertenece al Suite de Microsoft Office.",
+   "reverso": "**a)** Paint",
+   "rapida": "**Paint** es un accesorio de Windows; no forma parte de Microsoft Office.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P10"
+  },
+  {
+   "id": "especial-2022-I#7",
+   "tipo": "pregunta",
+   "frente": "Es una aplicación que nos permite interactuar utilizando videoconferencia",
+   "reverso": "**d)** Zoom",
+   "rapida": "**Zoom** es una plataforma de videoconferencias.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P7"
+  },
+  {
+   "id": "especial-2021-II#7",
+   "tipo": "pregunta",
+   "frente": "Es un programa pensado para poder reproducirse por sí mismo, su funcionamiento es similar a cualquier enfermedad contagiosa, nos referimos a los(as) ________.",
+   "reverso": "**b)** virus informáticos",
+   "rapida": "Los **virus informáticos** se replican e «infectan» otros archivos, como una enfermedad.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P7"
+  }
+ ]
+}

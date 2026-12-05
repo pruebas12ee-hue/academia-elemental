@@ -1,0 +1,345 @@
+{
+ "curso": "Aptitud Comunicativa",
+ "tarjetas": [
+  {
+   "id": "aptitud-comunicativa-c1",
+   "tipo": "concepto",
+   "frente": "Antónimo gramatical",
+   "reverso": "Se forma con prefijo negativo: normal → **a**normal, temporal → **a**temporal."
+  },
+  {
+   "id": "aptitud-comunicativa-c2",
+   "tipo": "concepto",
+   "frente": "Homónimas / homófonas",
+   "reverso": "Suenan igual y significan distinto: sumo – zumo, vaca – baca."
+  },
+  {
+   "id": "aptitud-comunicativa-c3",
+   "tipo": "concepto",
+   "frente": "Polisemia",
+   "reverso": "Una palabra con varios significados relacionados (columna vertebral / de edificio)."
+  },
+  {
+   "id": "aptitud-comunicativa-c4",
+   "tipo": "concepto",
+   "frente": "Catáfora vs anáfora",
+   "reverso": "Catáfora: anticipa lo que viene («**Le** diré a Luisa»). Anáfora: retoma lo ya dicho."
+  },
+  {
+   "id": "aptitud-comunicativa-c5",
+   "tipo": "concepto",
+   "frente": "Elipsis verbal",
+   "reverso": "Se omite el verbo y se marca con coma: «Luis tiene diez libros; Mario, cinco revistas»."
+  },
+  {
+   "id": "aptitud-comunicativa-c6",
+   "tipo": "concepto",
+   "frente": "«por que» / «porque» / «sino» / «si no»",
+   "reverso": "por que = por el cual; porque = causa; sino = destino o adversativo; si no = condición negativa."
+  },
+  {
+   "id": "cepre-2024-II-1#5",
+   "tipo": "pregunta",
+   "frente": "¿Cuál es el antónimo gramatical de TEMPORAL?",
+   "reverso": "**c)** atemporal",
+   "rapida": "El antónimo **gramatical** se forma con un prefijo negativo: a- + temporal = **atemporal**.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P5"
+  },
+  {
+   "id": "cepre-2024-II-1#6",
+   "tipo": "pregunta",
+   "frente": "Son merónimos de LIBRO ________.",
+   "reverso": "**a)** introducción - referencias bibliográficas",
+   "rapida": "Merónimo = parte de un todo. Partes de un libro: **introducción** y **referencias bibliográficas**. (En «página - libro» el segundo término es el todo, no una parte.)",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P6"
+  },
+  {
+   "id": "cepre-2024-II-1#7",
+   "tipo": "pregunta",
+   "frente": "En la oración «Las personas que viven en asentamientos *adolecen* de servicios básicos», sustituya la palabra subrayada para precisar el sentido léxico de la oración.",
+   "reverso": "**c)** carecen",
+   "rapida": "La oración quiere decir que a esas personas les **faltan** servicios básicos: el término preciso es **carecen**.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P7"
+  },
+  {
+   "id": "cepre-2024-II-1#8",
+   "tipo": "pregunta",
+   "frente": "Identifique el término excluido del vocablo HOSPEDAR.",
+   "reverso": "**b)** auxiliar",
+   "rapida": "Cobijar, albergar, alojar y aposentar son sinónimos de hospedar (dar alojamiento). **Auxiliar** (ayudar) no lo es.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P8"
+  },
+  {
+   "id": "cepre-2024-II-1#9",
+   "tipo": "pregunta",
+   "frente": "Señale la oración que presente conjunción condicional.",
+   "reverso": "**d)** Estudiaré todo el fin de semana con tal de aprobar ese examen.",
+   "rapida": "«**Con tal de**» expresa condición. (a: comparativa, b: explicativa, c: causal, e: adversativa.)",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P9"
+  },
+  {
+   "id": "cepre-2024-II-2#5",
+   "tipo": "pregunta",
+   "frente": "Elija la alternativa cuya información no forma parte del tema desarrollado.",
+   "reverso": "**a)** Pero el estrés no es nada peligroso.",
+   "rapida": "El texto trata del estrés como problema: quién lo sufre, sus consecuencias, causas y cómo combatirlo. La oración **a** contradice esa idea (dice que no es peligroso), así que se elimina.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P5"
+  },
+  {
+   "id": "cepre-2024-II-2#6",
+   "tipo": "pregunta",
+   "frente": "Las imágenes que se caracterizan de hacer uso de modelos, repeticiones y aclaraciones innecesarias se denominan ________.",
+   "reverso": "**e)** redundancia",
+   "rapida": "Repetir o aclarar lo que ya se entiende es **redundancia**.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P6"
+  },
+  {
+   "id": "cepre-2024-II-2#7",
+   "tipo": "pregunta",
+   "frente": "Identifique la alternativa que presenta elipsis verbal.",
+   "reverso": "**c)** Luis tiene diez libros; Mario, cinco revistas.",
+   "rapida": "En «Mario, cinco revistas» se omite el verbo **tiene**, y la coma elíptica marca esa omisión.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P7"
+  },
+  {
+   "id": "cepre-2024-II-2#8",
+   "tipo": "pregunta",
+   "frente": "Texto: «La diferencia esencial entre la obra literaria y la obra informativa reside, no en su belleza formal, sino en su finalidad. La primera tiene un valor por sí misma; la segunda vale por su mayor o menor aproximación a la verdad objetiva. Leemos la obra literaria sabiendo que es un ente de fantasía, aunque su tema sea rigurosamente histórico, o corresponda a cosas de la realidad. Una novela como Átomo es, esencialmente, novela y no un tratado de física». Sobre el fragmento leído, señale el propósito del autor.",
+   "reverso": "**d)** Establecer una distinción entre la obra literaria y la obra informativa.",
+   "rapida": "Desde la primera oración el autor busca **diferenciar** la obra literaria de la informativa por su finalidad.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P8"
+  },
+  {
+   "id": "cepre-2024-II-2#9",
+   "tipo": "pregunta",
+   "frente": "En el texto leído (pregunta anterior) se afirma que ________.",
+   "reverso": "**a)** un texto literario puede referirse a hechos de la realidad concreta",
+   "rapida": "El texto dice que la obra literaria puede tener un tema «rigurosamente histórico» o «corresponder a cosas de la realidad».",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P9"
+  },
+  {
+   "id": "ordinario-2024-I#7",
+   "tipo": "pregunta",
+   "frente": "¿Qué relación semántica existe entre las palabras subrayadas? – El dolor de mi *columna* es insoportable. – La *columna* de ese edificio debe reforzarse.",
+   "reverso": "**d)** polisemia",
+   "rapida": "Es la misma palabra con significados relacionados (soporte del cuerpo / soporte del edificio): **polisemia**.",
+   "fuente": "Examen Ordinario 2024-I · P7"
+  },
+  {
+   "id": "ordinario-2024-I#8",
+   "tipo": "pregunta",
+   "frente": "Señale el par de antónimos gramaticales.",
+   "reverso": "**e)** normal - anormal",
+   "rapida": "El antónimo **gramatical** se forma con prefijo: a- + normal = **anormal**. (frío-caliente es antónimo léxico.)",
+   "fuente": "Examen Ordinario 2024-I · P8"
+  },
+  {
+   "id": "ordinario-2024-I#9",
+   "tipo": "pregunta",
+   "frente": "CORROSIÓN : METAL ::",
+   "reverso": "**a)** erosión : roca",
+   "rapida": "Relación **proceso de deterioro : material que se desgasta**. La corrosión desgasta el metal y la **erosión desgasta la roca**.",
+   "fuente": "Examen Ordinario 2024-I · P9"
+  },
+  {
+   "id": "ordinario-2024-I#10",
+   "tipo": "pregunta",
+   "frente": "El motivo ________ faltó es incierto. ________ presenta su descargo, su ________ será trágico.",
+   "reverso": "**d)** por que – Si no - sino",
+   "rapida": "«El motivo **por que** (por el cual) faltó…»; «**Si no** (condicional) presenta su descargo, su **sino** (destino) será trágico».",
+   "fuente": "Examen Ordinario 2024-I · P10"
+  },
+  {
+   "id": "ordinario-2024-I#11",
+   "tipo": "pregunta",
+   "frente": "Señala a qué tipo de referencia textual corresponde la palabra subrayada: «*Le* diré hoy mismo a Luisa todas estas cosas».",
+   "reverso": "**a)** catáfora",
+   "rapida": "«Le» **anticipa** a un referente que aparece después (Luisa): es **catáfora**.",
+   "fuente": "Examen Ordinario 2024-I · P11"
+  },
+  {
+   "id": "ordinario-2024-I#12",
+   "tipo": "pregunta",
+   "frente": "Eliminación de oraciones: (I) Martín Chambi representa a uno de los más altos exponentes de la fotografía peruana. (II) Sus fotos son de una rara belleza y nos demuestran una vez más el arte mágico del lente. (III) Supo captar con mucha sensibilidad la riqueza de los paisajes y monumentos. (IV) Asimismo las vivencias del pueblo en sus diversas manifestaciones. (V) Chambi es natural de Coata, Puno.",
+   "reverso": "**d)** V",
+   "rapida": "El tema es la **obra fotográfica** de Chambi. La oración V es un dato biográfico que no habla de su fotografía: se elimina.",
+   "fuente": "Examen Ordinario 2024-I · P12"
+  },
+  {
+   "id": "ordinario-2023-II#7",
+   "tipo": "pregunta",
+   "frente": "Añade los conectores que precisen el contenido de la siguiente oración: Cuando me lo contaron, no lo creí ________ me parecía algo del todo inverosímil. Hoy estoy seguro de que es verdad, ________ no quisiera saberlo.",
+   "reverso": "**c)** porque - pero",
+   "rapida": "No lo creí **porque** (causa) me parecía inverosímil… es verdad, **pero** (contraste) no quisiera saberlo.",
+   "fuente": "Examen Ordinario 2023-II · P7"
+  },
+  {
+   "id": "ordinario-2023-II#8",
+   "tipo": "pregunta",
+   "frente": "Complete la oración siguiente: Ayer me sucedió algo que no ________; lo que confirma que la vida puede darte muchas ________.",
+   "reverso": "**d)** esperaba - sorpresas",
+   "rapida": "Algo que no se **esperaba** es, justamente, una **sorpresa**.",
+   "fuente": "Examen Ordinario 2023-II · P8"
+  },
+  {
+   "id": "ordinario-2023-II#9",
+   "tipo": "pregunta",
+   "frente": "Identifique la oración que debes eliminar. (I) La respiración aporta a las células el oxígeno que necesitan. (II) Las libera también del dióxido de carbono producido en el curso de las «combustiones viales». (III) La respiración es vital para que el organismo pueda cumplir con sus funciones. (IV) En la respiración intervienen diversos órganos del cuerpo. (V) Existe relación entre las células y la respiración.",
+   "reverso": "**e)** V",
+   "rapida": "La oración V es **redundante**: la relación entre células y respiración ya está dicha en I y II.",
+   "fuente": "Examen Ordinario 2023-II · P9"
+  },
+  {
+   "id": "ordinario-2023-II#10",
+   "tipo": "pregunta",
+   "frente": "Lea el texto: El distrito de Yuraq Paqcha tiene una larga historia de conflicto sobre tierras con las haciendas que lo rodean por todos lados. La postura defensiva con que resiste la presencia de forasteros es conscientemente económica. Los paqchanos suponen que todo el mundo está buscando constantemente más tierras, animales y bienes (en ese orden de importancia). Los hombres hablan con romántica imaginación de «enamorarse» de una chacra o de una huerta. Muchos paqchanos han luchado con parientes o vecinos para obtener o defender sus propiedades. Los forasteros representan una amenaza desconocida pero evidente y poderosa para el bienestar de los paqchanos. Los abuelos de algunas familias ricas y poderosas compraron tierras en Yuraq Paqcha a comienzos del siglo XX, pero ahora las presiones demográficas han elevado los precios y han aumentado la presión social contra cualquier paqchano que quisiera vender tierras a un forastero. También existe la creencia de que los forasteros o sus descendientes están más dispuestos a robar, y en la gente con apellidos «foráneos» recae la mayor sospecha, aun cuando hayan nacido en la comunidad. — Los paqchanos rechazan a los foráneos fundamentalmente porque ________.",
+   "reverso": "**c)** suponen que todos están buscando tierras y otros bienes",
+   "rapida": "El texto dice que la postura defensiva es **económica**: los paqchanos suponen que todos buscan tierras, animales y bienes.",
+   "fuente": "Examen Ordinario 2023-II · P10"
+  },
+  {
+   "id": "ordinario-2023-II#11",
+   "tipo": "pregunta",
+   "frente": "(Texto de Yuraq Paqcha) Si hubiera robo en la comunidad, el paqchano lo atribuiría a ________.",
+   "reverso": "**b)** un hijo de forastero",
+   "rapida": "Según el texto, los forasteros **o sus descendientes** son vistos como más dispuestos a robar.",
+   "fuente": "Examen Ordinario 2023-II · P11"
+  },
+  {
+   "id": "ordinario-2023-II#12",
+   "tipo": "pregunta",
+   "frente": "(Texto de Yuraq Paqcha) Para los paqchanos, la amenaza de los forasteros es fundamentalmente de índole ________.",
+   "reverso": "**a)** económico",
+   "rapida": "«La postura defensiva… es conscientemente **económica**».",
+   "fuente": "Examen Ordinario 2023-II · P12"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#5",
+   "tipo": "pregunta",
+   "frente": "Identifique las palabras homónimas.",
+   "reverso": "**e)** sumo - zumo",
+   "rapida": "*Sumo* y *zumo* suenan igual y significan cosas distintas: son homónimas (homófonas).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P5"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#6",
+   "tipo": "pregunta",
+   "frente": "Excluya el término que no se relacione con ENGENDRAR.",
+   "reverso": "**b)** iniciar",
+   "rapida": "Engendrar (en sentido figurado) es **crear o dar origen** a algo: forjar, idear, inventar, concebir. **Iniciar** es solo comenzar. *(Clave por verificar.)*",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P6"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#7",
+   "tipo": "pregunta",
+   "frente": "Señale el vocablo que no corresponde a la serie verbal.",
+   "reverso": "**b)** inocuidad",
+   "rapida": "La serie es de vicios o maldad. **Inocuidad** significa «que no hace daño».",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P7"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#8",
+   "tipo": "pregunta",
+   "frente": "Oraciones incompletas: ________ elige la 3 ____ 4 para que ________ otra oportunidad.",
+   "reverso": "**e)** solo - o - te dé",
+   "rapida": "*Solo* ya no lleva tilde (RAE 2010); la conjunción *o* entre cifras tampoco; *dé* (verbo dar) lleva tilde diacrítica.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P8"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#9",
+   "tipo": "pregunta",
+   "frente": "La lucha por la vida es áspera, ________ debemos esforzarnos ________ sobrellevarla, incluso con alegría.",
+   "reverso": "**c)** sin embargo - para",
+   "rapida": "Contraste (es áspera, **sin embargo**, debemos esforzarnos) y finalidad (**para** sobrellevarla).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P9"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#5",
+   "tipo": "pregunta",
+   "frente": "Complete la siguiente oración: Al mal torero, ________ los cuernos ________.",
+   "reverso": "**b)** hasta - le molestan",
+   "rapida": "El refrán es «Al mal torero, **hasta** los cuernos **le molestan**»: quien no sabe hacer algo pone excusas por todo.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P5"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#6",
+   "tipo": "pregunta",
+   "frente": "Complete la siguiente oración: Quien parte y reparte, se lleva siempre ________.",
+   "reverso": "**e)** la mejor parte",
+   "rapida": "El refrán dice: «Quien parte y reparte se lleva **la mejor parte**».",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P6"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#7",
+   "tipo": "pregunta",
+   "frente": "La afirmación: «Irá acompañado de una imagen gráfica que será encargada de enfatizar y de convencer» corresponde ________.",
+   "reverso": "**a)** al afiche",
+   "rapida": "El **afiche** combina una imagen llamativa con un texto breve para persuadir.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P7"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#8",
+   "tipo": "pregunta",
+   "frente": "Según la referencia gramatical, «allá» es un deíctico (deixis) ________.",
+   "reverso": "**b)** espacial",
+   "rapida": "«Allá» señala un **lugar**: es un deíctico **espacial**.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P8"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#9",
+   "tipo": "pregunta",
+   "frente": "Texto: «El movimiento pictórico conocido bajo el nombre de impresionismo, se originó en París, Francia, a mediados del siglo XIX. Este movimiento surge cuando un grupo de 39 pintores se reunieron con el objetivo de desafiar a una importante exposición de pinturas que iba a celebrarse en el salón oficial de París». En el texto leído, «este» hace referencia al ________.",
+   "reverso": "**c)** impresionismo",
+   "rapida": "«**Este** movimiento» retoma (anáfora) al movimiento ya nombrado: el **impresionismo**.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P9"
+  },
+  {
+   "id": "especial-2022-I#4",
+   "tipo": "pregunta",
+   "frente": "Identifique el antónimo de IMPUNIDAD.",
+   "reverso": "**b)** sanción",
+   "rapida": "Impunidad = falta de castigo. Su antónimo es **sanción** (castigo).",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P4"
+  },
+  {
+   "id": "especial-2022-I#5",
+   "tipo": "pregunta",
+   "frente": "Analogía. SIDA : SANGRE ::",
+   "reverso": "**d)** rabia : saliva",
+   "rapida": "Relación **enfermedad : medio de contagio**. El SIDA se transmite por la sangre y la **rabia por la saliva**.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P5"
+  },
+  {
+   "id": "especial-2022-I#6",
+   "tipo": "pregunta",
+   "frente": "En el siguiente texto poético de Garcilaso de la Vega, ¿qué sentido tiene la palabra «nieve»? «Coged de vuestra alegre primavera / el dulce fruto antes que el tiempo / airado cubra de nieve la hermosa cumbre».",
+   "reverso": "**a)** senectud",
+   "rapida": "La «primavera» es la juventud y la «nieve» sobre la cumbre (la cabeza) son las canas: la **vejez (senectud)**.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P6"
+  },
+  {
+   "id": "especial-2021-II#4",
+   "tipo": "pregunta",
+   "frente": "Señale el sinónimo de VELOZ.",
+   "reverso": "**a)** rápido",
+   "rapida": "Veloz = **rápido**.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P4"
+  },
+  {
+   "id": "especial-2021-II#5",
+   "tipo": "pregunta",
+   "frente": "Identifique el término que incluye a los demás.",
+   "reverso": "**b)** deporte",
+   "rapida": "**Deporte** es el hiperónimo; los demás son tipos de deporte (hipónimos).",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P5"
+  },
+  {
+   "id": "especial-2021-II#6",
+   "tipo": "pregunta",
+   "frente": "Identifique el sustantivo colectivo.",
+   "reverso": "**e)** bosque",
+   "rapida": "**Bosque** = conjunto de árboles: es un sustantivo colectivo.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P6"
+  }
+ ]
+}

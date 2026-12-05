@@ -1,0 +1,909 @@
+{
+ "id": "cepre-2024-II-2",
+ "titulo": "II Examen CEPRE Ciclo Regular 2024-II",
+ "tipo": "CEPRE",
+ "fecha": "Domingo 26 de noviembre",
+ "canal": "B",
+ "fuente": "Canal_B.pdf, págs. 7-12",
+ "orden": 2,
+ "preguntas": [
+  {
+   "n": 1,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Liz y Ely van a comprar libros, Ely lleva S/ 210 más que Liz y gasta los $\\frac23$ de su dinero, lo que es igual a los $\\frac54$ del dinero que Liz llevó, ¿con cuánto dinero fue Ely?",
+   "opciones": {
+    "a": "S/ 700",
+    "b": "S/ 480",
+    "c": "S/ 600",
+    "d": "S/ 500",
+    "e": "S/ 450"
+   },
+   "clave": "e",
+   "solucion": "Liz $=L$, Ely $=L+210$:\n$$\\tfrac23(L+210)=\\tfrac54L\\Rightarrow 8(L+210)=15L\\Rightarrow L=240$$\nEly $=240+210=$ **S/ 450**.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#1"
+  },
+  {
+   "n": 2,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Si el largo de un rectángulo aumenta en 20% y el ancho disminuye en 20%, ¿cómo varía su área?",
+   "opciones": {
+    "a": "disminuye en 3%",
+    "b": "aumenta en 6%",
+    "c": "aumenta en 5%",
+    "d": "disminuye en 4%",
+    "e": "disminuye en 8%"
+   },
+   "clave": "d",
+   "solucion": "$A_f=(1{,}2)(0{,}8)A=0{,}96A$ → el área **disminuye en 4%**.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#2"
+  },
+  {
+   "n": 3,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Se mezclan 56 kg de café de S/ 90 el kilogramo con café de S/ 72 y se obtiene café de S/ 80 el kilogramo, ¿cuántos kilogramos de café de S/ 72 se ha mezclado?",
+   "opciones": {
+    "a": "70 kg",
+    "b": "60 kg",
+    "c": "50 kg",
+    "d": "77 kg",
+    "e": "74 kg"
+   },
+   "clave": "a",
+   "solucion": "Ganancia = pérdida respecto al precio medio:\n$$56(90-80)=x(80-72)\\Rightarrow 560=8x\\Rightarrow x=70\\text{ kg}$$",
+   "puntua": true,
+   "id": "cepre-2024-II-2#3"
+  },
+  {
+   "n": 4,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Determine, cuántas cifras se han utilizado en la enumeración de un libro de 2024 páginas.",
+   "opciones": {
+    "a": "8980",
+    "b": "7980",
+    "c": "7000",
+    "d": "6989",
+    "e": "6000"
+   },
+   "clave": "d",
+   "solucion": "$1$–$9$: $9$ cifras; $10$–$99$: $90\\cdot2=180$; $100$–$999$: $900\\cdot3=2700$; $1000$–$2024$: $1025\\cdot4=4100$.\n$$9+180+2700+4100=6989$$\n(Atajo: $(N+1)\\cdot k-\\underbrace{11\\dots1}_{k}=2025\\cdot4-1111=6989$.)",
+   "puntua": true,
+   "id": "cepre-2024-II-2#4"
+  },
+  {
+   "n": 5,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Elija la alternativa cuya información no forma parte del tema desarrollado.",
+   "opciones": {
+    "a": "Pero el estrés no es nada peligroso.",
+    "b": "Muchas personas actualmente sufren de estrés.",
+    "c": "La exposición de dicha reacción puede originar enfermedades, muchas veces crónicas y terminales.",
+    "d": "Las causas del estrés son factores principalmente emocionales.",
+    "e": "Se puede combatir el estrés realizando actividad física y síquica."
+   },
+   "clave": "a",
+   "solucion": "El texto trata del estrés como problema: quién lo sufre, sus consecuencias, causas y cómo combatirlo. La oración **a** contradice esa idea (dice que no es peligroso), así que se elimina.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#5"
+  },
+  {
+   "n": 6,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Las imágenes que se caracterizan de hacer uso de modelos, repeticiones y aclaraciones innecesarias se denominan ________.",
+   "opciones": {
+    "a": "sencillez",
+    "b": "iconicidad",
+    "c": "simbólica",
+    "d": "polisemia",
+    "e": "redundancia"
+   },
+   "clave": "e",
+   "solucion": "Repetir o aclarar lo que ya se entiende es **redundancia**.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#6"
+  },
+  {
+   "n": 7,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Identifique la alternativa que presenta elipsis verbal.",
+   "opciones": {
+    "a": "Carmen sabe cocinar, en cambio, María no.",
+    "b": "Es un médico sobresaliente.",
+    "c": "Luis tiene diez libros; Mario, cinco revistas.",
+    "d": "Liliana estuvo enferma, no pudo asistir.",
+    "e": "Ayer llegué tarde, tú también."
+   },
+   "clave": "c",
+   "solucion": "En «Mario, cinco revistas» se omite el verbo **tiene**, y la coma elíptica marca esa omisión.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#7"
+  },
+  {
+   "n": 8,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Texto: «La diferencia esencial entre la obra literaria y la obra informativa reside, no en su belleza formal, sino en su finalidad. La primera tiene un valor por sí misma; la segunda vale por su mayor o menor aproximación a la verdad objetiva. Leemos la obra literaria sabiendo que es un ente de fantasía, aunque su tema sea rigurosamente histórico, o corresponda a cosas de la realidad. Una novela como Átomo es, esencialmente, novela y no un tratado de física». Sobre el fragmento leído, señale el propósito del autor.",
+   "opciones": {
+    "a": "Conocer la literatura como obra de arte.",
+    "b": "Destacar la belleza de la obra literaria.",
+    "c": "Mencionar el carácter fantástico de la obra literaria.",
+    "d": "Establecer una distinción entre la obra literaria y la obra informativa.",
+    "e": "Determinar la característica principal de la obra informativa."
+   },
+   "clave": "d",
+   "solucion": "Desde la primera oración el autor busca **diferenciar** la obra literaria de la informativa por su finalidad.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#8"
+  },
+  {
+   "n": 9,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "En el texto leído (pregunta anterior) se afirma que ________.",
+   "opciones": {
+    "a": "un texto literario puede referirse a hechos de la realidad concreta",
+    "b": "la belleza formal de un texto informativo se puede convertir en una obra de arte",
+    "c": "la mejor forma de enseñar es a través de la obra literaria",
+    "d": "las obras literarias poseen todo el mismo valor estético",
+    "e": "una obra literaria será mejor mientras más se aproxima a la verdad histórica"
+   },
+   "clave": "a",
+   "solucion": "El texto dice que la obra literaria puede tener un tema «rigurosamente histórico» o «corresponder a cosas de la realidad».",
+   "puntua": true,
+   "id": "cepre-2024-II-2#9"
+  },
+  {
+   "n": 10,
+   "curso": "Tecnologías Computacionales",
+   "enunciado": "¿Qué significa el término Mbps?",
+   "opciones": {
+    "a": "mega bits por sensor",
+    "b": "milibits por segundo",
+    "c": "megabits por sector",
+    "d": "megabits por segundo",
+    "e": "megabits por almacenaje"
+   },
+   "clave": "d",
+   "solucion": "Mbps = **megabits por segundo**: es la unidad de velocidad de transmisión de datos.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#10"
+  },
+  {
+   "n": 11,
+   "curso": "Sicotécnico",
+   "enunciado": "¿A qué cubo corresponde la siguiente figura?",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "c",
+   "solucion": "En el desarrollo, las caras opuestas son: estrella–estrella (columna central), estrella–estrella (fila: 2.ª y 4.ª) y triángulo–triángulo.\nUn cubo armado muestra 3 caras, una de cada par opuesto: **un triángulo y dos estrellas**.\n- a) tres estrellas ✗ (dos tendrían que ser opuestas). - b) y d) muestran dos triángulos o una disposición imposible ✗.\n- e) muestra una cara vacía ✗. La única posible es **c**.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q11.jpg",
+   "id": "cepre-2024-II-2#11"
+  },
+  {
+   "n": 12,
+   "curso": "Sicotécnico",
+   "enunciado": "¿A qué cubo corresponde la siguiente figura?",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "a",
+   "solucion": "Pares opuestos del desarrollo: ○ fino–△, ○ grueso–●, □–◎.\nc) muestra ○grueso y ● (son opuestas) ✗; e) muestra △ y ○ fino (son opuestas) ✗.\nAl armar el cubo con ○ fino al frente: arriba □, abajo ◎, derecha ○ grueso, atrás △, izquierda ●.\n- b) con □ al frente, a su derecha queda △, no ○ ✗.\n- d) con ○ grueso al frente, a su derecha queda □, no ◎ ✗.\n- a) con ◎ arriba y ● al frente, a la derecha queda △ ✓.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q12.jpg",
+   "id": "cepre-2024-II-2#12"
+  },
+  {
+   "n": 13,
+   "curso": "Sicotécnico",
+   "enunciado": "En el siguiente gráfico, ¿cuántos cuadriláteros existen?",
+   "opciones": {
+    "a": "38",
+    "b": "42",
+    "c": "40",
+    "d": "41",
+    "e": "39"
+   },
+   "clave": "e",
+   "solucion": "- Rectángulos solo en la fila 1: $\\binom52=10$; solo en la fila 3: $10$.\n- Rectángulos que tocan la fila central (solo con las 3 verticales interiores): $3\\times 4=12$ (fila 2; filas 1-2; 2-3; 1-3).\n- Trapecios con una diagonal: $2+2$, más el trapecio grande con ambas diagonales: $1$.\n- Cuadriláteros formados por un cuadrado de la fila 1 con el triángulo de abajo: $2$.\n$$10+10+12+5+2=39$$",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q13.jpg",
+   "id": "cepre-2024-II-2#13"
+  },
+  {
+   "n": 14,
+   "curso": "Sicotécnico",
+   "enunciado": "La menor longitud que debe recorrer la punta de un lápiz, sin levantar el lápiz del papel para realizar el dibujo es:",
+   "opciones": {
+    "a": "74 cm",
+    "b": "72 cm",
+    "c": "75 cm",
+    "d": "61 cm",
+    "e": "78 cm"
+   },
+   "clave": "c",
+   "solucion": "Longitud del dibujo: horizontales $2\\cdot12=24$; verticales $4\\cdot3=12$; diagonales $6\\cdot5=30$ (porque $\\sqrt{3^2+4^2}=5$). Total $66$ cm.\nVértices impares: las 4 esquinas y los 4 puntos intermedios de arriba y abajo → 8 impares.\nHay que repetir $\\frac{8-2}{2}=3$ trazos mínimos de $3$ cm: $66+9=75$ cm.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q14.jpg",
+   "id": "cepre-2024-II-2#14"
+  },
+  {
+   "n": 15,
+   "curso": "Sicotécnico",
+   "enunciado": "En la figura, ¿cuántos cubitos como mínimo se deben agregar para completar un cubo compacto?",
+   "opciones": {
+    "a": "108",
+    "b": "100",
+    "c": "115",
+    "d": "112",
+    "e": "110"
+   },
+   "clave": "d",
+   "solucion": "Cubitos existentes: fila delantera $2+1+3+1+1=8$; columna del medio a la derecha $2$; columna del fondo a la derecha $3$. Total $13$.\nLa mayor dimensión es 5 (el largo), así que el cubo compacto es $5^3=125$.\n$$125-13=112$$",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q15.jpg",
+   "id": "cepre-2024-II-2#15"
+  },
+  {
+   "n": 16,
+   "curso": "Sicotécnico",
+   "enunciado": "En la figura, se tiene una sucesión de cubos iguales, ¿cuántas caras del cubo 4 están en contacto con las demás?",
+   "opciones": {
+    "a": "4",
+    "b": "3",
+    "c": "2",
+    "d": "1",
+    "e": "5"
+   },
+   "clave": "a",
+   "solucion": "La numeración va por pares (adelante y atrás): 1-2 arriba; 3-4 en el 2.º nivel izquierdo; 5-6 abajo a la izquierda; 7-8 en el 2.º nivel derecho; 9-10 abajo a la derecha; 11.\nEl cubo 4 está detrás del 3: toca al **3** (adelante), al **1** (arriba), al **6** (abajo) y al **8** (derecha). Son **4 caras**.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q16.jpg",
+   "id": "cepre-2024-II-2#16"
+  },
+  {
+   "n": 17,
+   "curso": "Sicotécnico",
+   "enunciado": "Halle el número total de segmentos en la figura.",
+   "opciones": {
+    "a": "90",
+    "b": "96",
+    "c": "100",
+    "d": "60",
+    "e": "120"
+   },
+   "clave": "b",
+   "solucion": "Son 12 rectas. Cada lado de la estrella grande tiene 5 puntos → $\\binom52=10$ segmentos; $6\\times10=60$.\nCada lado de la estrella interior tiene 4 puntos → $\\binom42=6$; $6\\times 6=36$.\n$$60+36=96$$",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q17.jpg",
+   "id": "cepre-2024-II-2#17"
+  },
+  {
+   "n": 18,
+   "curso": "Sicotécnico",
+   "enunciado": "Si a la rueda 1 se le mueve como indica la flecha, ¿cuántas ruedas se mueven en sentido horario?",
+   "opciones": {
+    "a": "15",
+    "b": "16",
+    "c": "17",
+    "d": "18",
+    "e": "14"
+   },
+   "clave": "b",
+   "solucion": "Fajas cruzadas y engranajes en contacto **invierten** el sentido de giro. Como cada conexión invierte el giro, las ruedas impares giran como la 1 (horario).\nImpares de 1 a 31: $\\frac{31+1}{2}=16$.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q18.jpg",
+   "id": "cepre-2024-II-2#18"
+  },
+  {
+   "n": 19,
+   "curso": "Sicotécnico",
+   "enunciado": "Según el diagrama, calcule el resultado de aplicar L y luego R a la figura dada.",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "e",
+   "solucion": "- **R** reduce el tamaño (○ grande → ○ pequeño).\n- **J** junta la forma de una figura con el relleno de la otra (△ grande sin relleno), y luego R la reduce (△ pequeño).\n- **L** convierte la figura en un cuadrado sombreado más pequeño.\nCírculo sombreado → L → cuadrado sombreado pequeño → R → cuadrado sombreado **más pequeño**: alternativa e.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q19.jpg",
+   "id": "cepre-2024-II-2#19"
+  },
+  {
+   "n": 20,
+   "curso": "Sicotécnico",
+   "enunciado": "Según el esquema lógico, calcule el resultado.",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "b",
+   "solucion": "- **#** agranda la figura de arriba (▲ pequeño → ▲ grande sombreado).\n- **S** (zigzag) quita el sombreado (■ → □ ; ▲ → △).\n■ pequeño → # → ■ grande → S → **□ grande sin sombrear** (alternativa b).",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q20.jpg",
+   "id": "cepre-2024-II-2#20"
+  },
+  {
+   "n": 21,
+   "curso": "Aritmética",
+   "enunciado": "En una fiesta se observa que el número de varones y el número de mujeres están en relación de 7 a 6. Además, los varones que bailan y las mujeres que no bailan son entre sí como 3 es a 5. Si 76 varones no bailan, ¿cuántas personas están bailando?",
+   "opciones": {
+    "a": "81",
+    "b": "48",
+    "c": "64",
+    "d": "52",
+    "e": "72"
+   },
+   "clave": "e",
+   "solucion": "$V=7k$, $M=6k$. Si $b$ parejas bailan, las mujeres que no bailan son $\\frac53b$:\n$$b+\\tfrac53b=6k\\Rightarrow b=\\tfrac94k$$\nVarones que no bailan: $7k-\\frac94k=\\frac{19}{4}k=76\\Rightarrow k=16$, $b=36$ parejas → **72 personas**.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#21"
+  },
+  {
+   "n": 22,
+   "curso": "Aritmética",
+   "enunciado": "Si: $\\mathrm{MCD}(\\overline{a(2a)};\\overline{(a-1)0})=6$ y $\\mathrm{MCM}(\\overline{a(2a)};\\overline{(a-1)0})=240$, determine $a^2$.",
+   "opciones": {
+    "a": "16",
+    "b": "25",
+    "c": "36",
+    "d": "49",
+    "e": "64"
+   },
+   "clave": "a",
+   "solucion": "$\\text{MCD}\\cdot\\text{MCM}=A\\cdot B$:\n$$6\\cdot240=(12a)\\cdot10(a-1)\\Rightarrow a(a-1)=12\\Rightarrow a=4$$\nComprobación: 48 y 30 → MCD 6, MCM 240 ✓. Entonces $a^2=16$.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#22"
+  },
+  {
+   "n": 23,
+   "curso": "Álgebra",
+   "enunciado": "Dada las matrices $U=\\begin{bmatrix}1&4\\\\0&3\\end{bmatrix}$; $N=\\begin{bmatrix}-1&0\\\\1&2\\end{bmatrix}$; $H=\\begin{bmatrix}2&1\\\\-1&0\\end{bmatrix}$, calcule: $3U-2N+H$.",
+   "opciones": {
+    "a": "$\\begin{bmatrix}7&14\\\\-2&5\\end{bmatrix}$",
+    "b": "$\\begin{bmatrix}6&13\\\\-3&5\\end{bmatrix}$",
+    "c": "$\\begin{bmatrix}8&12\\\\-4&6\\end{bmatrix}$",
+    "d": "$\\begin{bmatrix}7&13\\\\-3&5\\end{bmatrix}$",
+    "e": "$\\begin{bmatrix}5&12\\\\-3&5\\end{bmatrix}$"
+   },
+   "clave": "d",
+   "solucion": "$$3U=\\begin{bmatrix}3&12\\\\0&9\\end{bmatrix},\\;-2N=\\begin{bmatrix}2&0\\\\-2&-4\\end{bmatrix}$$\n$$3U-2N+H=\\begin{bmatrix}3+2+2&12+0+1\\\\0-2-1&9-4+0\\end{bmatrix}=\\begin{bmatrix}7&13\\\\-3&5\\end{bmatrix}$$",
+   "puntua": true,
+   "id": "cepre-2024-II-2#23"
+  },
+  {
+   "n": 24,
+   "curso": "Álgebra",
+   "enunciado": "Si: $\\log_{12}3=b$, halle $\\log_{12}8$ en términos de $b$.",
+   "opciones": {
+    "a": "$\\frac23(b-1)$",
+    "b": "$\\frac{1+b}{2}$",
+    "c": "$\\frac32(1-b)$",
+    "d": "$5b+1$",
+    "e": "$\\frac23b+1$"
+   },
+   "clave": "c",
+   "solucion": "$\\log_{12}4=1-\\log_{12}3=1-b\\Rightarrow \\log_{12}2=\\frac{1-b}{2}$\n$$\\log_{12}8=3\\log_{12}2=\\tfrac32(1-b)$$",
+   "puntua": true,
+   "id": "cepre-2024-II-2#24"
+  },
+  {
+   "n": 25,
+   "curso": "Geometría",
+   "enunciado": "En la figura, $\\overline{AE}\\parallel\\overline{BF}\\parallel\\overline{CG}\\parallel\\overline{DH}$ y $\\overline{CD}=\\overline{EF}$, además $AB=3$, $BC=5$, $FG=10$ y $GH=x$, halle el valor de «x».",
+   "opciones": {
+    "a": "12",
+    "b": "14",
+    "c": "16",
+    "d": "18",
+    "e": "20"
+   },
+   "clave": "a",
+   "solucion": "Teorema de Thales: $\\frac{AB}{BC}=\\frac{EF}{FG}\\Rightarrow\\frac35=\\frac{EF}{10}\\Rightarrow EF=6=CD$.\n$$\\frac{BC}{CD}=\\frac{FG}{GH}\\Rightarrow \\frac56=\\frac{10}{x}\\Rightarrow x=12$$",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q25.jpg",
+   "id": "cepre-2024-II-2#25"
+  },
+  {
+   "n": 26,
+   "curso": "Geometría",
+   "enunciado": "En el gráfico mostrado, calcule el valor de $\\overline{PB}=x$ si se sabe que: $AB=5$, $BC=7$ y $AC=8$.",
+   "opciones": {
+    "a": "$\\frac54\\sqrt2$",
+    "b": "$\\frac52\\sqrt2$",
+    "c": "$\\frac52\\sqrt3$",
+    "d": "$\\frac53\\sqrt3$",
+    "e": "$\\frac56\\sqrt3$"
+   },
+   "clave": "c",
+   "solucion": "Ley de cosenos en A: $\\cos A=\\dfrac{5^2+8^2-7^2}{2\\cdot5\\cdot8}=\\dfrac{40}{80}=\\dfrac12\\Rightarrow A=60^\\circ$.\n$$x=PB=5\\sin60^\\circ=\\tfrac52\\sqrt3$$",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q26.jpg",
+   "id": "cepre-2024-II-2#26"
+  },
+  {
+   "n": 27,
+   "curso": "Estadística y Probabilidades",
+   "enunciado": "¿Cuál es la probabilidad de que gane un atleta los 200 m planos, si en el primer grupo corren 15 y en el segundo grupo corren 20?",
+   "opciones": {
+    "a": "0,22%",
+    "b": "0,33%",
+    "c": "0,44%",
+    "d": "0,55%",
+    "e": "0,66%"
+   },
+   "clave": "b",
+   "solucion": "Para ganar debe vencer en ambos grupos (sucesos independientes):\n$$P=\\frac1{15}\\cdot\\frac1{20}=\\frac1{300}\\approx0{,}33\\%$$",
+   "puntua": true,
+   "id": "cepre-2024-II-2#27"
+  },
+  {
+   "n": 28,
+   "curso": "Literatura",
+   "enunciado": "¿En qué corriente literaria se ubica José María Eguren?",
+   "opciones": {
+    "a": "Expresionismo",
+    "b": "Impresionismo",
+    "c": "Realismo",
+    "d": "Idealismo",
+    "e": "Simbolismo"
+   },
+   "clave": "e",
+   "solucion": "Eguren (*Simbólicas*, 1911) es el gran poeta del **simbolismo** peruano.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#28"
+  },
+  {
+   "n": 29,
+   "curso": "Literatura",
+   "enunciado": "Identifique el tema central de Fuenteovejuna de Lope de Vega.",
+   "opciones": {
+    "a": "el poder monárquico",
+    "b": "la guerra santa",
+    "c": "el honor villano",
+    "d": "el nacionalismo español",
+    "e": "el amor pastoril"
+   },
+   "clave": "c",
+   "solucion": "El pueblo de Fuenteovejuna se rebela contra el Comendador que ultraja su dignidad: el tema es el **honor villano** (la honra de los campesinos).",
+   "puntua": true,
+   "id": "cepre-2024-II-2#29"
+  },
+  {
+   "n": 30,
+   "curso": "Literatura",
+   "enunciado": "El poema del Mio Cid constituye ________ cuyo estilo presenta un carácter ________.",
+   "opciones": {
+    "a": "una hagiografía - histórico",
+    "b": "un poema épico - nacionalista",
+    "c": "un cantar de gesta - fantástico",
+    "d": "una crónica - fantasioso",
+    "e": "una epopeya - mitológico"
+   },
+   "clave": "b",
+   "solucion": "El *Cantar de Mio Cid* es un poema **épico** (cantar de gesta) realista que exalta al héroe castellano: carácter **nacionalista**. No es fantástico.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#30"
+  },
+  {
+   "n": 31,
+   "curso": "Lenguaje",
+   "enunciado": "Las palabras se derivan con la adición de morfemas gramaticales derivativos al lexema a fin de mantener o cambiar de clase a la palabra base. Marque la alternativa que presenta solo derivaciones. I. ciempiés, mesero, ojinegro, sacacorchos · II. casita, papelera, carcelero, niñez · III. ropavejero, frialdad, bellísimo, babero · IV. rompeolas, cortaúñas, lavaplatos, pelirroja",
+   "opciones": {
+    "a": "I y IV",
+    "b": "I y III",
+    "c": "II y IV",
+    "d": "III y IV",
+    "e": "II y III"
+   },
+   "clave": "e",
+   "solucion": "I y IV tienen compuestos (ciempiés, ojinegro, rompeolas, pelirroja…). II son todas derivadas; en III, frialdad, bellísimo y babero son derivadas y ropavejero es parasintética (también lleva sufijo derivativo). Respuesta: **II y III**.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#31"
+  },
+  {
+   "n": 32,
+   "curso": "Lenguaje",
+   "enunciado": "Identifique el sustantivo.",
+   "opciones": {
+    "a": "amabilidad",
+    "b": "insondable",
+    "c": "hazmerreír",
+    "d": "universal",
+    "e": "claroscuro"
+   },
+   "clave": "c",
+   "solucion": "**Hazmerreír** es un sustantivo compuesto («el hazmerreír»). Insondable y universal son adjetivos. *Nota: amabilidad y claroscuro también son sustantivos; la clave original apunta a hazmerreír como sustantivo compuesto por oración.*",
+   "puntua": true,
+   "id": "cepre-2024-II-2#32"
+  },
+  {
+   "n": 33,
+   "curso": "Lenguaje",
+   "enunciado": "Señale la estructura correcta de la siguiente oración: «La tarde otorga un bello crepúsculo a los ciudadanos».",
+   "opciones": {
+    "a": "MD - NS - NP - OD - OI",
+    "b": "MD - NS - NP - OD - OI",
+    "c": "NS - NP - OD - CC",
+    "d": "MI - NS - NP - CC",
+    "e": "NS - NP - CM - OD"
+   },
+   "clave": "a",
+   "solucion": "*La* (MD) *tarde* (NS) *otorga* (NP) *un bello crepúsculo* (OD) *a los ciudadanos* (OI). (En la prueba original, a y b están escritas igual.)",
+   "puntua": true,
+   "id": "cepre-2024-II-2#33"
+  },
+  {
+   "n": 34,
+   "curso": "Cívica",
+   "enunciado": "Según la Constitución Política del Perú, el artículo 43° establece la forma de Estado y de gobierno, cuáles son verdaderas (V) y falsas (F). a. Es democrática, social, independiente y soberana. b. El Estado es uno e indivisible. c. Su gobierno es federado, descentralizado y se organiza según el principio de autoridad.",
+   "opciones": {
+    "a": "V - V - F",
+    "b": "V - V - V",
+    "c": "V - F - F",
+    "d": "F - F - F",
+    "e": "F - V - V"
+   },
+   "clave": "a",
+   "solucion": "Art. 43: el gobierno es **unitario**, representativo y descentralizado, y se organiza según la **separación de poderes**. Entonces c es falsa: **VVF**.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#34"
+  },
+  {
+   "n": 35,
+   "curso": "Cívica",
+   "enunciado": "________ aprueba el ingreso de tropas extranjeras en el territorio peruano, siempre que no afecte la soberanía nacional.",
+   "opciones": {
+    "a": "Los decretos Ley",
+    "b": "El poder Legislativo",
+    "c": "Los decretos legislativos",
+    "d": "El poder Judicial",
+    "e": "El poder Ejecutivo"
+   },
+   "clave": "b",
+   "solucion": "Art. 102, inc. 8: es atribución del **Congreso** (Poder Legislativo).",
+   "puntua": true,
+   "id": "cepre-2024-II-2#35"
+  },
+  {
+   "n": 36,
+   "curso": "Cívica",
+   "enunciado": "Conceder indultos y conmutar penas, son gracias presidenciales que son otorgadas por el ________.",
+   "opciones": {
+    "a": "presidente del Consejo de Ministros",
+    "b": "ministro del Interior",
+    "c": "jefe del poder Judicial",
+    "d": "jefe de Estado",
+    "e": "presidente del Sistema de Defensa Nacional"
+   },
+   "clave": "d",
+   "solucion": "Art. 118, inc. 21: el **Presidente de la República** (jefe de Estado) concede indultos y conmuta penas.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#36"
+  },
+  {
+   "n": 37,
+   "curso": "Sicología",
+   "enunciado": "Es un proceso reflexivo, mediante el cual, la persona toma conciencia de sus cualidades y defectos, en percibirse integralmente de forma realista.",
+   "opciones": {
+    "a": "la personalidad",
+    "b": "la motivación",
+    "c": "la constancia",
+    "d": "la seguridad anímica",
+    "e": "el autoconocimiento"
+   },
+   "clave": "e",
+   "solucion": "Conocer las propias cualidades y defectos es el **autoconocimiento**.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#37"
+  },
+  {
+   "n": 38,
+   "curso": "Sicología",
+   "enunciado": "Son periodos de tristeza profunda, falta de interés en actividades que antes gozaba. La afirmación hace referencia a un desajuste de la personalidad.",
+   "opciones": {
+    "a": "conflicto.",
+    "b": "depresión.",
+    "c": "estrés.",
+    "d": "frustración.",
+    "e": "rechazo."
+   },
+   "clave": "b",
+   "solucion": "Tristeza profunda y pérdida de interés (anhedonia) son síntomas de la **depresión**.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#38"
+  },
+  {
+   "n": 39,
+   "curso": "Sicología",
+   "enunciado": "________ es la capacidad de superar las adversidades y salir adelante de forma social y aceptable.",
+   "opciones": {
+    "a": "La personalidad",
+    "b": "Las motivaciones",
+    "c": "Las aptitudes",
+    "d": "La resiliencia",
+    "e": "El ego"
+   },
+   "clave": "d",
+   "solucion": "La **resiliencia** es la capacidad de sobreponerse a la adversidad.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#39"
+  },
+  {
+   "n": 40,
+   "curso": "Filosofía",
+   "enunciado": "El/la ________ considera que el valor de las ideas no reside en «alcanzar la verdad» o «representar fielmente a las cosas», si no en solucionar problemas.",
+   "opciones": {
+    "a": "fenomenología",
+    "b": "existencialismo",
+    "c": "pragmatismo",
+    "d": "naturalismo",
+    "e": "simbolismo"
+   },
+   "clave": "c",
+   "solucion": "Para el **pragmatismo** (Peirce, James, Dewey) una idea vale por su utilidad práctica.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#40"
+  },
+  {
+   "n": 41,
+   "curso": "Filosofía",
+   "enunciado": "Correlacione los diferentes niveles del conocimiento. I. Espontáneo · II. Científico · III. Filosófico · IV. Teológico — A. Solo sé que no sé nada. B. Existe una guerra entre Ucrania y Rusia. C. El personal militar y la tecnología de Ucrania son inferiores a la de Rusia. D. Jesucristo es el hijo de Dios Padre.",
+   "opciones": {
+    "a": "I B, II C, III A, IV D",
+    "b": "I B, II C, III D, IV A",
+    "c": "I B, II A, III C, IV D",
+    "d": "I A, II B, III C, IV D",
+    "e": "I C, II A, III B, IV D"
+   },
+   "clave": "a",
+   "solucion": "Espontáneo: dato cotidiano (B). Científico: comparación verificable (C). Filosófico: Sócrates (A). Teológico: fe (D).",
+   "puntua": true,
+   "id": "cepre-2024-II-2#41"
+  },
+  {
+   "n": 42,
+   "curso": "Filosofía",
+   "enunciado": "El saber científico se distingue del saber común porque ________.",
+   "opciones": {
+    "a": "no se ciñe a una metodología",
+    "b": "sigue una metodología para llegar a la verdad",
+    "c": "las verdades son encontradas como relativas, no demostradas",
+    "d": "las verdades son experiencias ganadas",
+    "e": "no es objetivo a la realidad"
+   },
+   "clave": "b",
+   "solucion": "El conocimiento científico es **metódico**, sistemático y verificable.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#42"
+  },
+  {
+   "n": 43,
+   "curso": "Geografía",
+   "enunciado": "Las familias de la costa norte del Perú, fueron afectadas materialmente por el fenómeno del Niño. Entonces Tumbes y Piura estuvieron en ________ y la gestión del INDECI fue ________.",
+   "opciones": {
+    "a": "peligro - prospectiva",
+    "b": "riesgo - correctiva",
+    "c": "emergencia - asociativa",
+    "d": "desastre - reactiva",
+    "e": "vulnerabilidad - comunal"
+   },
+   "clave": "d",
+   "solucion": "Si el daño ya ocurrió es un **desastre**; la respuesta ante el daño producido es la gestión **reactiva**.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#43"
+  },
+  {
+   "n": 44,
+   "curso": "Geografía",
+   "enunciado": "Si queremos saber la cantidad de habitantes por km² en Huancavelica, debemos apelar al concepto de población ________.",
+   "opciones": {
+    "a": "estructural",
+    "b": "regresiva",
+    "c": "absoluta",
+    "d": "de hecho",
+    "e": "relativa"
+   },
+   "clave": "e",
+   "solucion": "Habitantes/km² es la densidad poblacional: población **relativa**. (La absoluta es el total de habitantes.)",
+   "puntua": true,
+   "id": "cepre-2024-II-2#44"
+  },
+  {
+   "n": 45,
+   "curso": "Economía",
+   "enunciado": "El gráfico representa a la ________.",
+   "opciones": {
+    "a": "ley de la oferta",
+    "b": "ley del equilibrio",
+    "c": "ley de la oferta y demanda",
+    "d": "ley de la demanda",
+    "e": "ley del crecimiento"
+   },
+   "clave": "d",
+   "solucion": "La curva tiene pendiente negativa: si el precio baja, la cantidad demandada sube. Es la **ley de la demanda**.",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q45.jpg",
+   "id": "cepre-2024-II-2#45"
+  },
+  {
+   "n": 46,
+   "curso": "Economía",
+   "enunciado": "Las criptomonedas no cumplen con las siguientes características que presenta tradicionalmente el dinero.",
+   "opciones": {
+    "a": "durabilidad, homogeneidad y elasticidad",
+    "b": "fácil transporte, divisibilidad, estabilidad",
+    "c": "poder adquisitivo, estabilidad, transportabilidad",
+    "d": "divisibilidad, elasticidad, estabilidad",
+    "e": "homogeneidad, divisibilidad, estabilidad"
+   },
+   "clave": "e",
+   "solucion": "Las criptomonedas son muy **volátiles** (no son estables) y no tienen respaldo físico homogéneo. La clave del examen es **e**. *(Clave por verificar: la pregunta es discutible.)*",
+   "puntua": true,
+   "id": "cepre-2024-II-2#46",
+   "verificar": true
+  },
+  {
+   "n": 47,
+   "curso": "Economía",
+   "enunciado": "En el comercio internacional, si el tipo de cambio sube; ________.",
+   "opciones": {
+    "a": "la moneda nacional no sufre cambios",
+    "b": "la moneda extranjera se devalúa",
+    "c": "la moneda nacional se deprecia",
+    "d": "la moneda extranjera se devalúa",
+    "e": "la moneda nacional se deprecia"
+   },
+   "clave": "c",
+   "solucion": "Si sube el tipo de cambio (más soles por dólar), la **moneda nacional se deprecia**. (En la prueba, c y e dicen lo mismo.)",
+   "puntua": true,
+   "id": "cepre-2024-II-2#47"
+  },
+  {
+   "n": 48,
+   "curso": "Historia",
+   "enunciado": "Sean los siguientes hechos históricos: A. La Revolución Francesa · B. La Independencia de Estados Unidos · C. La Emancipación de América. Marque lo correcto.",
+   "opciones": {
+    "a": "Una de las causas de A fue la bancarrota fiscal por el despilfarro de la nobleza.",
+    "b": "La consecuencia de C fue el afianzamiento en el poder de la burguesía.",
+    "c": "A fue un movimiento separatista promovido por la burguesía.",
+    "d": "B fue un fenómeno económico producto del comercio capitalista.",
+    "e": "A, B y C tienen en común la toma del poder por la nobleza."
+   },
+   "clave": "a",
+   "solucion": "La crisis fiscal de Francia (gastos de la corte y la nobleza, deudas de guerra) fue una de las causas de la **Revolución Francesa**. El movimiento separatista fue B, no A.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#48"
+  },
+  {
+   "n": 49,
+   "curso": "Historia",
+   "enunciado": "Respecto a la Primera Guerra Mundial, marque lo incorrecto.",
+   "opciones": {
+    "a": "En la «guerra de movimientos», Alemania invade Bélgica.",
+    "b": "En el frente oriental, Alemania enfrenta al imperio Austro - Húngaro.",
+    "c": "En la «guerra de posiciones», los franceses desgastan a los alemanes.",
+    "d": "El ingreso de Estados Unidos fue determinante para la rendición alemana.",
+    "e": "En la primera y segunda batalla de Marne, fue derrotado Alemania."
+   },
+   "clave": "b",
+   "solucion": "Alemania y Austria-Hungría eran **aliados** (Potencias Centrales). En el frente oriental Alemania enfrentó a **Rusia**.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#49"
+  },
+  {
+   "n": 50,
+   "curso": "Historia",
+   "enunciado": "En el primer gobierno de Alan García Pérez, se desarrolló una política económica ________, un indicador de ello fue el ________.",
+   "opciones": {
+    "a": "liberal - control de precios y los subsidios",
+    "b": "mercantilista - enfrentamiento con el capital internacional",
+    "c": "liberal - reemplazo del sol de oro por el inti",
+    "d": "estatista - proteccionismo a la industria nacional",
+    "e": "neoliberal - estatismo de la banca"
+   },
+   "clave": "d",
+   "solucion": "El gobierno de 1985-1990 aplicó una política **heterodoxa y estatista**, con protección a la industria nacional (y el intento de estatizar la banca en 1987). No fue liberal ni neoliberal.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#50"
+  },
+  {
+   "n": 51,
+   "curso": "Arte y Cultura",
+   "enunciado": "¿Cuál es el propósito principal de la fiesta del Inti Raymi en Cusco?",
+   "opciones": {
+    "a": "Rescatar y revalorar el valor sociocultural del pasado incaico.",
+    "b": "Rescatar la lengua aborigen de los incas que está en extinción.",
+    "c": "Impulsar la cosmovisión andina.",
+    "d": "Promover la literatura incaica.",
+    "e": "Socializar la costumbre del agro."
+   },
+   "clave": "a",
+   "solucion": "La escenificación del Inti Raymi (desde 1944) busca **revalorar el legado sociocultural incaico**.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#51"
+  },
+  {
+   "n": 52,
+   "curso": "Inglés",
+   "enunciado": "En tiempo pasado la traducción de la oración «Yo escribí una carta» es:",
+   "opciones": {
+    "a": "I write did a letter.",
+    "b": "I write a letter.",
+    "c": "I wrote a letter.",
+    "d": "I writen a letter.",
+    "e": "I writes a letter."
+   },
+   "clave": "c",
+   "solucion": "*Write* es irregular: su pasado simple es **wrote** → *I wrote a letter.*",
+   "puntua": true,
+   "id": "cepre-2024-II-2#52"
+  },
+  {
+   "n": 53,
+   "curso": "Quechua",
+   "enunciado": "*Chairaqmi, chairaqmi chayaikamuchkani wairallawan, mayullawan parischakuikuspa*. En castellano quiere decir:",
+   "opciones": {
+    "a": "Me emparejé con el río y con el viento.",
+    "b": "Recién, recién estoy llegando con el viento y el río emparejándome.",
+    "c": "Recién estoy llegando, gritando como el viento y el río.",
+    "d": "Estoy, estoy llegando con el río y el viento gritando.",
+    "e": "Recién, recién voy llegando con el río y el viento abrazados"
+   },
+   "clave": "b",
+   "solucion": "*Chayraqmi* = recién; *chayaykamuchkani* = estoy llegando; *wayrallawan* = con el viento; *mayullawan* = con el río; *parischakuykuspa* = emparejándome.",
+   "puntua": true,
+   "id": "cepre-2024-II-2#53"
+  },
+  {
+   "n": 54,
+   "curso": "Educación Física",
+   "enunciado": "En el baloncesto, la siguiente figura representa una falta ________.",
+   "opciones": {
+    "a": "técnica",
+    "b": "personal",
+    "c": "de bloqueo",
+    "d": "triple",
+    "e": "doble"
+   },
+   "clave": "a",
+   "solucion": "El árbitro forma una **«T»** con las manos: es la señal de **falta técnica**. (El bloqueo se indica con las manos en la cadera.)",
+   "puntua": true,
+   "imagen": "img/cepre-2024-II-2_q54.jpg",
+   "id": "cepre-2024-II-2#54"
+  },
+  {
+   "n": 55,
+   "curso": "Educación para el Trabajo",
+   "enunciado": "¿Cuál de las siguientes alternativas corresponde a la definición de marketing estratégico?",
+   "opciones": {
+    "a": "Son estrategias para equilibrar la demanda de la oferta.",
+    "b": "Es el conjunto de métodos que se aplican para que el producto sea de buena calidad.",
+    "c": "Son técnicas que se aplican para obtener un producto innovador.",
+    "d": "Es el conjunto de procedimientos que permiten que el diseño preliminar del producto sea atractivo para los clientes.",
+    "e": "Es el conjunto de estrategias que se orienta a retener a los clientes y construir fidelidad."
+   },
+   "clave": "e",
+   "solucion": "El marketing estratégico define a largo plazo cómo **captar, retener y fidelizar** a los clientes. *(Clave por verificar.)*",
+   "puntua": true,
+   "id": "cepre-2024-II-2#55",
+   "verificar": true
+  }
+ ],
+ "total": 55,
+ "puntuables": 55
+}

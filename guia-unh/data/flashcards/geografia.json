@@ -1,0 +1,176 @@
+{
+ "curso": "Geografía",
+ "tarjetas": [
+  {
+   "id": "geografia-c1",
+   "tipo": "concepto",
+   "frente": "Longitud / latitud",
+   "reverso": "Longitud: E-O respecto a Greenwich (0°-180°). Latitud: N-S respecto al Ecuador (0°-90°)."
+  },
+  {
+   "id": "geografia-c2",
+   "tipo": "concepto",
+   "frente": "Diferencia horaria",
+   "reverso": "$15^\\circ$ = 1 hora; hacia el oeste la hora es menor."
+  },
+  {
+   "id": "geografia-c3",
+   "tipo": "concepto",
+   "frente": "Población relativa",
+   "reverso": "Habitantes por km² (densidad)."
+  },
+  {
+   "id": "geografia-c4",
+   "tipo": "concepto",
+   "frente": "Santuario nacional / reserva nacional",
+   "reverso": "Santuario: protección intangible de una especie o formación. Reserva: aprovechamiento sostenible (Tambopata)."
+  },
+  {
+   "id": "geografia-c5",
+   "tipo": "concepto",
+   "frente": "Meteorización",
+   "reverso": "Desgaste de la roca en su sitio (dilatación, contracción, exfoliación)."
+  },
+  {
+   "id": "geografia-c6",
+   "tipo": "concepto",
+   "frente": "Base antártica peruana",
+   "reverso": "Machu Picchu (isla Rey Jorge)."
+  },
+  {
+   "id": "cepre-2024-II-1#43",
+   "tipo": "pregunta",
+   "frente": "El profesor señala a los estudiantes que Huancavelica está ubicada a 74° oeste. De lo que se deduce que está haciendo referencia a la ________.",
+   "reverso": "**a)** longitud",
+   "rapida": "Este/oeste respecto al meridiano de Greenwich indica la **longitud**. (La latitud se expresa en norte/sur.)",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P43"
+  },
+  {
+   "id": "cepre-2024-II-1#44",
+   "tipo": "pregunta",
+   "frente": "Fomentar la libre competencia, libertad de precios; son principios del modelo de desarrollo ________.",
+   "reverso": "**d)** neoliberal",
+   "rapida": "Libre mercado, libre competencia y libertad de precios son principios del modelo **neoliberal**.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P44"
+  },
+  {
+   "id": "cepre-2024-II-2#43",
+   "tipo": "pregunta",
+   "frente": "Las familias de la costa norte del Perú, fueron afectadas materialmente por el fenómeno del Niño. Entonces Tumbes y Piura estuvieron en ________ y la gestión del INDECI fue ________.",
+   "reverso": "**d)** desastre - reactiva",
+   "rapida": "Si el daño ya ocurrió es un **desastre**; la respuesta ante el daño producido es la gestión **reactiva**.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P43"
+  },
+  {
+   "id": "cepre-2024-II-2#44",
+   "tipo": "pregunta",
+   "frente": "Si queremos saber la cantidad de habitantes por km² en Huancavelica, debemos apelar al concepto de población ________.",
+   "reverso": "**e)** relativa",
+   "rapida": "Habitantes/km² es la densidad poblacional: población **relativa**. (La absoluta es el total de habitantes.)",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P44"
+  },
+  {
+   "id": "ordinario-2024-I#44",
+   "tipo": "pregunta",
+   "frente": "El gráfico representa el campo magnético de la Tierra que protege del plasma solar (viento solar); se activa por ________ y es más intenso en los planetas de mayor rotación.",
+   "reverso": "**a)** efecto rotacional",
+   "rapida": "El campo magnético se genera por el **efecto dínamo** del núcleo, ligado a la **rotación** del planeta (efecto rotacional).",
+   "fuente": "Examen Ordinario 2024-I · P44",
+   "imagen": "img/ordinario-2024-I_q44.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#45",
+   "tipo": "pregunta",
+   "frente": "Si en Oslo (30° E) son las 3 horas (3 a.m.) del día lunes, ¿qué hora y día se registrará en Huancavelica (75° W)?",
+   "reverso": "**d)** 20 h - domingo",
+   "rapida": "Diferencia de longitud: $30^\\circ+75^\\circ=105^\\circ\\Rightarrow \\frac{105}{15}=7$ h.",
+   "fuente": "Examen Ordinario 2024-I · P45",
+   "imagen": "img/ordinario-2024-I_q45.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#46",
+   "tipo": "pregunta",
+   "frente": "Dentro de las principales geoformas de la costa, tenemos a ________ que son depresiones donde afloran aguas subterráneas y se desarrolla flora y fauna típica de humedales.",
+   "reverso": "**b)** las albúferas",
+   "rapida": "Las **albúferas** (p. ej., Medio Mundo, Villa) son lagunas costeras alimentadas por filtraciones, con fauna de humedal. Los tablazos son terrazas marinas elevadas.",
+   "fuente": "Examen Ordinario 2024-I · P46"
+  },
+  {
+   "id": "ordinario-2023-II#44",
+   "tipo": "pregunta",
+   "frente": "Relacione, según corresponda: I. Luna nueva · II. Luna llena · III. Cuarto creciente · IV. Cuarto decreciente (ver figuras A, B, C, D).",
+   "reverso": "**c)** ID, IIB, IIIA, IVC",
+   "rapida": "Luna entre el Sol y la Tierra → **nueva (D)**; Luna al lado opuesto del Sol → **llena (B)**. La Luna gira en sentido antihorario: desde la nueva pasa primero a A (**creciente**) y después de la llena a C (**menguante**).",
+   "fuente": "Examen Ordinario 2023-II · P44",
+   "imagen": "img/ordinario-2023-II_q44.jpg"
+  },
+  {
+   "id": "ordinario-2023-II#45",
+   "tipo": "pregunta",
+   "frente": "Son áreas creadas con el objeto de proteger una especie o comunidad específica de flora y fauna, así como las formaciones naturales de interés científico o paisajístico. A ellos se les conoce como:",
+   "reverso": "**e)** santuarios nacionales",
+   "rapida": "Esa es la definición del SERNANP de **santuario nacional** (p. ej., Ampay, Huayllay). Las reservas nacionales permiten el aprovechamiento sostenible.",
+   "fuente": "Examen Ordinario 2023-II · P45"
+  },
+  {
+   "id": "ordinario-2023-II#46",
+   "tipo": "pregunta",
+   "frente": "El Perú forma parte del tratado Antártico desde 1981 tal como se muestra en el gráfico. Producto de ello, ha instalado una base permanente de investigación llamada:",
+   "reverso": "**c)** Machu Picchu",
+   "rapida": "La Estación Científica Antártica **Machu Picchu** está en la isla Rey Jorge (1989).",
+   "fuente": "Examen Ordinario 2023-II · P46",
+   "imagen": "img/ordinario-2023-II_q46.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#43",
+   "tipo": "pregunta",
+   "frente": "El segmento b corresponde a la distancia desde un punto cualquiera de la Tierra al meridiano 0°. La medida de 0° a 180° (de este a oeste) es:",
+   "reverso": "**c)** longitud",
+   "rapida": "La distancia angular al meridiano de Greenwich es la **longitud** (0° a 180° E u O).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P43",
+   "imagen": "img/cepre-intensivo-2023-1_q43.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#44",
+   "tipo": "pregunta",
+   "frente": "Es la zona continental en contacto con el mar de entradas y salidas; y corresponde al litoral costero; en el Perú, tenemos a Illescas en Piura, Ferrol en Ancash, Paracas en Ica, a estos se les conoce como ________.",
+   "reverso": "**b)** penínsulas",
+   "rapida": "Illescas, Ferrol y Paracas son **penínsulas** (tierra rodeada de mar por casi todos sus lados).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P44",
+   "imagen": "img/cepre-intensivo-2023-1_q44.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#43",
+   "tipo": "pregunta",
+   "frente": "Son áreas destinadas a la protección y propagación de la fauna, cuya conservación es de interés nacional; y a la protección de los ambientes naturales de las especies que allí viven. Entre sus exponentes tenemos a Tambopata en Madre de Dios.",
+   "reverso": "**c)** Reserva nacional",
+   "rapida": "**Tambopata** es Reserva Nacional: conserva fauna y flora y permite el aprovechamiento sostenible.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P43"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#44",
+   "tipo": "pregunta",
+   "frente": "Está referido, al regreso de la población a su lugar de origen. Este concepto corresponde a:",
+   "reverso": "**a)** reemigración",
+   "rapida": "El **retorno** de los migrantes a su lugar de origen es la **reemigración** (migración de retorno).",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P44"
+  },
+  {
+   "id": "especial-2022-I#21",
+   "tipo": "pregunta",
+   "frente": "La premisa «produce y consume los recursos sin afectar a las futuras generaciones», hace alusión al concepto de ________.",
+   "reverso": "**b)** desarrollo sostenible",
+   "rapida": "Es la definición del **desarrollo sostenible** (Informe Brundtland, 1987).",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P21"
+  },
+  {
+   "id": "especial-2021-II#21",
+   "tipo": "pregunta",
+   "frente": "Las siguientes viñetas (dilatación, contracción, exfoliación) nos muestran la ________.",
+   "reverso": "**b)** meteorización",
+   "rapida": "La dilatación y contracción por cambios de temperatura fracturan la roca en su sitio (exfoliación): **meteorización física**. La erosión implica transporte.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P21",
+   "imagen": "img/especial-2021-II_q21.jpg"
+  }
+ ]
+}

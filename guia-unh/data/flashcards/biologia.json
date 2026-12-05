@@ -1,0 +1,83 @@
+{
+ "curso": "Biología",
+ "tarjetas": [
+  {
+   "id": "biologia-c1",
+   "tipo": "concepto",
+   "frente": "Pirimidinas / purinas",
+   "reverso": "Pirimidinas: C, T, U. Purinas: A, G. El uracilo es exclusivo del ARN."
+  },
+  {
+   "id": "biologia-c2",
+   "tipo": "concepto",
+   "frente": "Nucléolo",
+   "reverso": "Forma ribosomas (ARNr)."
+  },
+  {
+   "id": "biologia-c3",
+   "tipo": "concepto",
+   "frente": "No disyunción del X",
+   "reverso": "XXX (superhembra), XXY (Klinefelter), X0 (Turner)."
+  },
+  {
+   "id": "biologia-c4",
+   "tipo": "concepto",
+   "frente": "Céstodos",
+   "reverso": "Platelmintos sin sistema digestivo (tenias)."
+  },
+  {
+   "id": "biologia-c5",
+   "tipo": "concepto",
+   "frente": "Colesterol en la membrana",
+   "reverso": "Disminuye la fluidez."
+  },
+  {
+   "id": "ordinario-2024-I#35",
+   "tipo": "pregunta",
+   "frente": "Es una clase de gusano que pertenece a Filum platelmintos, así mismo es carente del sistema digestivo. ¿A cuál de las alternativas corresponde el enunciado anterior?",
+   "reverso": "**a)** céstodes",
+   "rapida": "Los **céstodos** (tenias) no tienen sistema digestivo: absorben los nutrientes a través del tegumento.",
+   "fuente": "Examen Ordinario 2024-I · P35"
+  },
+  {
+   "id": "ordinario-2024-I#36",
+   "tipo": "pregunta",
+   "frente": "Sus hifas presentan tabiques perforados que permiten la circulación del citoplasma, ¿a cuál de los hongos corresponde?",
+   "reverso": "**c)** ascomicetos",
+   "rapida": "Los **ascomicetos** tienen hifas tabicadas con poros simples por donde fluye el citoplasma. *(Los basidiomicetos tienen doliporo.)*",
+   "fuente": "Examen Ordinario 2024-I · P36"
+  },
+  {
+   "id": "ordinario-2023-II#35",
+   "tipo": "pregunta",
+   "frente": "Con respeto al núcleo, determine la verdad (V) o falsedad (F): I. El nucléolo forma las proteínas histonas. II. El carioplasma es la matriz del núcleo. III. La cromatina está formada por ADN e histonas. IV. La heterocromatina de una célula generalmente está inactiva.",
+   "reverso": "**e)** FVVV",
+   "rapida": "I es falsa: el nucléolo forma **ribosomas** (ARNr); las histonas se sintetizan en el citoplasma. II, III y IV son verdaderas → **FVVV**.",
+   "fuente": "Examen Ordinario 2023-II · P35"
+  },
+  {
+   "id": "ordinario-2023-II#36",
+   "tipo": "pregunta",
+   "frente": "La no disyunción del cromosoma sexual «X» en los humanos puede ocasionar el nacimiento de ________.",
+   "reverso": "**a)** una superhembra",
+   "rapida": "La no disyunción del X puede producir **XXX (superhembra)**, XXY (Klinefelter) o X0 (Turner). Down (21) y Patau (13) son autosómicos; XYY viene del Y; Cri du Chat es una deleción.",
+   "fuente": "Examen Ordinario 2023-II · P36"
+  },
+  {
+   "id": "especial-2022-I#16",
+   "tipo": "pregunta",
+   "frente": "Base nitrogenada pirimidina presente en el ácido ribonucleico (ARN).",
+   "reverso": "**b)** uracilo",
+   "rapida": "Pirimidinas: C, T, U. El **uracilo** es exclusivo del ARN. (A y G son purinas; prolina y serina son aminoácidos.)",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P16"
+  },
+  {
+   "id": "especial-2021-II#16",
+   "tipo": "pregunta",
+   "frente": "Las proteínas son responsables de la mayoría de propiedades y funciones de la membrana celular. Relacione: I. Fosfolípidos, II. Glucolípidos, III. Esteroides — A. Disminuye la fluidez en la membrana. B. Determina la hidrofilia superficial e hidrofobia central de la membrana. C. Son moléculas anfipáticas que conforman la bicapa lipídica.",
+   "reverso": "**d)** III A",
+   "rapida": "Los **esteroides** (colesterol) estabilizan la membrana y **disminuyen su fluidez**: III-A. (Los fosfolípidos son las moléculas anfipáticas de la bicapa: I-C.)",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P16"
+  }
+ ]
+}

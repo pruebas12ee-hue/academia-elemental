@@ -1,0 +1,71 @@
+{
+ "curso": "Quechua",
+ "tarjetas": [
+  {
+   "id": "quechua-c1",
+   "tipo": "concepto",
+   "frente": "Futuro 3.ª persona",
+   "reverso": "-nqa: llamkanqa = trabajará."
+  },
+  {
+   "id": "quechua-c2",
+   "tipo": "concepto",
+   "frente": "Plural de qam",
+   "reverso": "qamkuna; verbo -ykichik."
+  },
+  {
+   "id": "quechua-c3",
+   "tipo": "concepto",
+   "frente": "Palabras frecuentes",
+   "reverso": "llaqta = pueblo; aya = cadáver; tuta = noche; wayra = viento; mayu = río; wawqi = hermano (de varón)."
+  },
+  {
+   "id": "cepre-2024-II-1#53",
+   "tipo": "pregunta",
+   "frente": "Traduce al castellano la siguiente frase: *Illay, llaqtaykita kallpaspa wistu qina*.",
+   "reverso": "**c)** Viaja, a tu pueblo corriendo como el caballo.",
+   "rapida": "*Illay* = viaja; *llaqtaykita* = a tu pueblo; *kallpaspa* = corriendo; *qina* = como. → «Viaja a tu pueblo corriendo como el caballo».",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P53"
+  },
+  {
+   "id": "cepre-2024-II-2#53",
+   "tipo": "pregunta",
+   "frente": "*Chairaqmi, chairaqmi chayaikamuchkani wairallawan, mayullawan parischakuikuspa*. En castellano quiere decir:",
+   "reverso": "**b)** Recién, recién estoy llegando con el viento y el río emparejándome.",
+   "rapida": "*Chayraqmi* = recién; *chayaykamuchkani* = estoy llegando; *wayrallawan* = con el viento; *mayullawan* = con el río; *parischakuykuspa* = emparejándome.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P53"
+  },
+  {
+   "id": "ordinario-2024-I#53",
+   "tipo": "pregunta",
+   "frente": "La traducción correcta de la oración «*Kay ayas ukupachapi sapa tuta qaparin*».",
+   "reverso": "**c)** Este cadáver grita bajo tierra todas las noches.",
+   "rapida": "*Kay* = este; *aya* = cadáver; *ukupachapi* = bajo tierra; *sapa tuta* = cada noche; *qaparin* = grita.",
+   "fuente": "Examen Ordinario 2024-I · P53"
+  },
+  {
+   "id": "ordinario-2023-II#53",
+   "tipo": "pregunta",
+   "frente": "Kay rimayta «Mamay chakrapi llamkan». Hamuq pachaman (tiempo futuro nisqanman) tikray.",
+   "reverso": "**d)** Mamay chakrapi llamkanqa.",
+   "rapida": "El futuro de 3.ª persona lleva el sufijo **-nqa**: *llamkanqa* = trabajará. (-rqa es pasado; -chka, progresivo.)",
+   "fuente": "Examen Ordinario 2023-II · P53"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#53",
+   "tipo": "pregunta",
+   "frente": "¿Qué significa la siguiente frase en español? «Allinllachu kachkanki wawqichallay»",
+   "reverso": "**b)** ¿Estás bien hermano?",
+   "rapida": "*Allinllachu* = ¿bien?; *kachkanki* = estás; *wawqichallay* = hermanito. → ¿Estás bien, hermano?",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P53"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#53",
+   "tipo": "pregunta",
+   "frente": "¿Imaynataq achkapi kay rimay kanman? (¿Cómo sería en plural la expresión «Qamta yuyariyki»?)",
+   "reverso": "**e)** Qamkunata yuyariykichik.",
+   "rapida": "En plural se pluralizan el pronombre (*qam* → **qamkuna**) y el verbo (-yki → **-ykichik**): *Qamkunata yuyariykichik* (los recuerdo a ustedes).",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P53"
+  }
+ ]
+}

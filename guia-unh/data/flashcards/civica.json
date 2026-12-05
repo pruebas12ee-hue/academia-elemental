@@ -1,0 +1,185 @@
+{
+ "curso": "Cívica",
+ "tarjetas": [
+  {
+   "id": "civica-c1",
+   "tipo": "concepto",
+   "frente": "Ley orgánica",
+   "reverso": "Regula estructura y funcionamiento de entidades del Estado; requiere más de la mitad del número legal de congresistas."
+  },
+  {
+   "id": "civica-c2",
+   "tipo": "concepto",
+   "frente": "Art. 43 de la Constitución",
+   "reverso": "Perú: república democrática, social, independiente y soberana; gobierno unitario, representativo y descentralizado; separación de poderes."
+  },
+  {
+   "id": "civica-c3",
+   "tipo": "concepto",
+   "frente": "Estado de emergencia (art. 137)",
+   "reverso": "Por perturbación del orden interno; puede suspender libertad y seguridad personales, inviolabilidad de domicilio, reunión y tránsito."
+  },
+  {
+   "id": "civica-c4",
+   "tipo": "concepto",
+   "frente": "Sanciona al Fiscal de la Nación",
+   "reverso": "Junta Nacional de Justicia."
+  },
+  {
+   "id": "civica-c5",
+   "tipo": "concepto",
+   "frente": "Peculado",
+   "reverso": "Funcionario se apropia de bienes públicos a su cargo."
+  },
+  {
+   "id": "civica-c6",
+   "tipo": "concepto",
+   "frente": "Interpelación",
+   "reverso": "Control político del Congreso."
+  },
+  {
+   "id": "cepre-2024-II-1#34",
+   "tipo": "pregunta",
+   "frente": "Es el vínculo jurídico que se establece entre las personas y el Estado a través del cual se respetan deberes y derechos de mutua reciprocidad, esta definición corresponde a la ________.",
+   "reverso": "**d)** ciudadanía",
+   "rapida": "La **ciudadanía** es el vínculo jurídico-político entre la persona y el Estado, con derechos y deberes recíprocos.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P34"
+  },
+  {
+   "id": "cepre-2024-II-1#35",
+   "tipo": "pregunta",
+   "frente": "Es una clase de Ley que regula la estructura y funcionamiento de las entidades previstas en la Constitución Política del Estado; su aprobación requiere mayoría absoluta.",
+   "reverso": "**c)** Ley orgánica",
+   "rapida": "Art. 106 de la Constitución: las **leyes orgánicas** regulan la estructura y funcionamiento de las entidades del Estado y requieren más de la mitad del número legal de congresistas.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P35"
+  },
+  {
+   "id": "cepre-2024-II-1#36",
+   "tipo": "pregunta",
+   "frente": "Es la norma jurídica suprema que rige la organización de un Estado, estableciendo: la autoridad, la forma de ejercicio de esa autoridad, límites de los órganos públicos, defendiendo los derechos y deberes de los ciudadanos.",
+   "reverso": "**d)** Constitución Política del Perú",
+   "rapida": "La norma suprema del Estado es la **Constitución Política del Perú**.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P36"
+  },
+  {
+   "id": "cepre-2024-II-2#34",
+   "tipo": "pregunta",
+   "frente": "Según la Constitución Política del Perú, el artículo 43° establece la forma de Estado y de gobierno, cuáles son verdaderas (V) y falsas (F). a. Es democrática, social, independiente y soberana. b. El Estado es uno e indivisible. c. Su gobierno es federado, descentralizado y se organiza según el principio de autoridad.",
+   "reverso": "**a)** V - V - F",
+   "rapida": "Art. 43: el gobierno es **unitario**, representativo y descentralizado, y se organiza según la **separación de poderes**. Entonces c es falsa: **VVF**.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P34"
+  },
+  {
+   "id": "cepre-2024-II-2#35",
+   "tipo": "pregunta",
+   "frente": "________ aprueba el ingreso de tropas extranjeras en el territorio peruano, siempre que no afecte la soberanía nacional.",
+   "reverso": "**b)** El poder Legislativo",
+   "rapida": "Art. 102, inc. 8: es atribución del **Congreso** (Poder Legislativo).",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P35"
+  },
+  {
+   "id": "cepre-2024-II-2#36",
+   "tipo": "pregunta",
+   "frente": "Conceder indultos y conmutar penas, son gracias presidenciales que son otorgadas por el ________.",
+   "reverso": "**d)** jefe de Estado",
+   "rapida": "Art. 118, inc. 21: el **Presidente de la República** (jefe de Estado) concede indultos y conmuta penas.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P36"
+  },
+  {
+   "id": "ordinario-2024-I#38",
+   "tipo": "pregunta",
+   "frente": "La violación de los derechos humanos se produce cuando el Estado, a través de sus funcionarios o representantes realizan acción o cometen omisión que vulnera los derechos fundamentales de los ciudadanos. Entonces, ________.",
+   "reverso": "**a)** si es agente estatal, comete delito y violación de los derechos",
+   "rapida": "Solo un **agente del Estado** viola derechos humanos (además de cometer delito). Si lo hace un particular, es un delito común.",
+   "fuente": "Examen Ordinario 2024-I · P38"
+  },
+  {
+   "id": "ordinario-2024-I#39",
+   "tipo": "pregunta",
+   "frente": "Para preservar, garantizar el ejercicio pleno y la vigilancia de los derechos humanos se establecieron los (las) ________.",
+   "reverso": "**c)** garantías constitucionales",
+   "rapida": "Las **garantías constitucionales** (hábeas corpus, amparo, etc., art. 200) protegen los derechos.",
+   "fuente": "Examen Ordinario 2024-I · P39"
+  },
+  {
+   "id": "ordinario-2023-II#38",
+   "tipo": "pregunta",
+   "frente": "Ante la inminente situación ocasionada por el ciclón «Yaku» en el norte del Perú, la institución que coordina la respuesta para enfrentar el desastre es el ________ desarrollando así la gestión ________.",
+   "reverso": "**e)** Instituto Nacional de Defensa Civil - reactiva",
+   "rapida": "La respuesta ante la emergencia la coordina el **INDECI**: es gestión **reactiva**.",
+   "fuente": "Examen Ordinario 2023-II · P38"
+  },
+  {
+   "id": "ordinario-2023-II#39",
+   "tipo": "pregunta",
+   "frente": "Cuando el congreso de la república del Perú, interpela la actuación de un ministro, está cumpliendo su función ________.",
+   "reverso": "**b)** política",
+   "rapida": "La interpelación es un mecanismo de **control político** (fiscalización) del Congreso, no de su función legislativa.",
+   "fuente": "Examen Ordinario 2023-II · P39"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#34",
+   "tipo": "pregunta",
+   "frente": "No es un deber ciudadano.",
+   "reverso": "**a)** Ser elegido y elegir libremente.",
+   "rapida": "**Elegir y ser elegido** es un **derecho** político (art. 31). Los demás son deberes.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P34"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#35",
+   "tipo": "pregunta",
+   "frente": "Es el mecanismo de participación ciudadana que consiste en la consulta al electorado sobre una posible instalación de un congreso constituyente.",
+   "reverso": "**b)** el referéndum",
+   "rapida": "La consulta directa al electorado es el **referéndum**.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P35"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#36",
+   "tipo": "pregunta",
+   "frente": "Sea: A: estado de derecho, B: garantías constitucionales; marque lo incorrecto.",
+   "reverso": "**c)** A y B son iniciativas legislativas.",
+   "rapida": "El estado de derecho y las garantías constitucionales **no son iniciativas legislativas**.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P36"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#34",
+   "tipo": "pregunta",
+   "frente": "El gobierno peruano estableció el «estado de emergencia» en ciertas regiones del Perú. Una de las causas es la perturbación ________ y se suspende la ________.",
+   "reverso": "**b)** del orden interno - libertad y seguridad personal",
+   "rapida": "Art. 137: el estado de emergencia procede por perturbación de la paz o del **orden interno** y puede suspender la **libertad y seguridad personales**, la inviolabilidad de domicilio, y las libertades de reunión y tránsito.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P34"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#35",
+   "tipo": "pregunta",
+   "frente": "La fiscal de la Nación está siendo investigada por presuntos delitos cometidos en su gestión. El organismo constitucional que puede aplicarle sanción previa investigación, es el (la) ________.",
+   "reverso": "**e)** Junta Nacional de Justicia",
+   "rapida": "La **Junta Nacional de Justicia** (art. 154) investiga y sanciona a jueces y fiscales supremos, incluido el Fiscal de la Nación.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P35"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#36",
+   "tipo": "pregunta",
+   "frente": "Cuando un funcionario público se apropia y utiliza dinero o bienes que le hayan confiado por razón de su cargo; es ________.",
+   "reverso": "**c)** peculado",
+   "rapida": "Apropiarse de caudales públicos a su cargo es **peculado**.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P36"
+  },
+  {
+   "id": "especial-2022-I#18",
+   "tipo": "pregunta",
+   "frente": "Una de las funciones del Congreso de la República es ________.",
+   "reverso": "**a)** fiscalizar y elaborar leyes",
+   "rapida": "El Congreso **legisla y fiscaliza**. El presupuesto lo elabora el Ejecutivo (el Congreso lo aprueba).",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P18"
+  },
+  {
+   "id": "especial-2021-II#18",
+   "tipo": "pregunta",
+   "frente": "El nacimiento del hijo de mi amigo César, quien no se casó con mi prima Hilda, deberá ser inscrita en ________.",
+   "reverso": "**b)** la RENIEC",
+   "rapida": "Los nacimientos se inscriben en el **RENIEC** (registro civil), sin importar el estado civil de los padres.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P18"
+  }
+ ]
+}

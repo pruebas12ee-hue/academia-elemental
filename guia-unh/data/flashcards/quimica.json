@@ -1,0 +1,61 @@
+{
+ "curso": "Química",
+ "tarjetas": [
+  {
+   "id": "quimica-c1",
+   "tipo": "concepto",
+   "frente": "Volumen molar en C.N.",
+   "reverso": "22,4 L/mol."
+  },
+  {
+   "id": "quimica-c2",
+   "tipo": "concepto",
+   "frente": "Balanceo redox",
+   "reverso": "Igualar electrones ganados y perdidos, luego H y O."
+  },
+  {
+   "id": "quimica-c3",
+   "tipo": "concepto",
+   "frente": "Sustancia vs mezcla",
+   "reverso": "Sustancia: composición fija (agua, sacarosa). Mezcla: harina, aire, petróleo."
+  },
+  {
+   "id": "quimica-c4",
+   "tipo": "concepto",
+   "frente": "Destilación simple",
+   "reverso": "Separa líquidos miscibles con distinto punto de ebullición (alcohol y agua)."
+  },
+  {
+   "id": "ordinario-2024-I#34",
+   "tipo": "pregunta",
+   "frente": "Balancee la siguiente reacción química y sume los coeficientes: $HNO_3+Cl_2\\rightarrow HClO_3+NO_2+H_2O$",
+   "reverso": "**b)** 27",
+   "rapida": "Redox: $N^{+5}\\to N^{+4}$ (gana 1 e⁻); $Cl_2^{0}\\to 2Cl^{+5}$ (pierde 10 e⁻).",
+   "fuente": "Examen Ordinario 2024-I · P34"
+  },
+  {
+   "id": "ordinario-2023-II#34",
+   "tipo": "pregunta",
+   "frente": "En un recipiente se almacena 2 mol de hidrógeno gaseoso en condiciones normales, ¿cuál es el volumen o capacidad del recipiente?",
+   "reverso": "**b)** 44,8 L",
+   "rapida": "En condiciones normales, 1 mol de gas ocupa 22,4 L: $V=2\\times22{,}4=44{,}8$ L.",
+   "fuente": "Examen Ordinario 2023-II · P34"
+  },
+  {
+   "id": "especial-2022-I#15",
+   "tipo": "pregunta",
+   "frente": "¿Cuál de las siguientes soluciones puede ser separada sus componentes mediante destilación simple?",
+   "reverso": "**e)** alcohol y agua",
+   "rapida": "Alcohol y agua son líquidos miscibles con puntos de ebullición distintos (78 °C y 100 °C): se separan por **destilación**. El petróleo requiere destilación fraccionada; el aire, licuación.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P15"
+  },
+  {
+   "id": "especial-2021-II#15",
+   "tipo": "pregunta",
+   "frente": "Luis desea preparar panqueques, para lo cual necesita como insumos: harina, agua, azúcar (sacarosa), aceite, bicarbonato de sodio, canela, clavo de olor. Determine la cantidad de sustancias que Luis necesita.",
+   "reverso": "**c)** 3",
+   "rapida": "Sustancias puras (composición fija): **agua, sacarosa y bicarbonato de sodio** = 3. La harina, el aceite, la canela y el clavo son mezclas.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P15"
+  }
+ ]
+}

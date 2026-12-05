@@ -1,0 +1,71 @@
+{
+ "curso": "Inglés",
+ "tarjetas": [
+  {
+   "id": "ingles-c1",
+   "tipo": "concepto",
+   "frente": "Pasado de write",
+   "reverso": "wrote (I wrote a letter)."
+  },
+  {
+   "id": "ingles-c2",
+   "tipo": "concepto",
+   "frente": "Have you ever…?",
+   "reverso": "Yes, I have / No, I haven't."
+  },
+  {
+   "id": "ingles-c3",
+   "tipo": "concepto",
+   "frente": "some / usually",
+   "reverso": "some = algunos; usually = usualmente."
+  },
+  {
+   "id": "cepre-2024-II-1#52",
+   "tipo": "pregunta",
+   "frente": "Marca la oración que está mal escrita gramaticalmente en inglés.",
+   "reverso": "**b)** Carlos is work in Lima.",
+   "rapida": "«Carlos is work» mezcla *to be* con un verbo en forma base. Lo correcto: *Carlos **works** in Lima* o *Carlos **is working** in Lima*.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P52"
+  },
+  {
+   "id": "cepre-2024-II-2#52",
+   "tipo": "pregunta",
+   "frente": "En tiempo pasado la traducción de la oración «Yo escribí una carta» es:",
+   "reverso": "**c)** I wrote a letter.",
+   "rapida": "*Write* es irregular: su pasado simple es **wrote** → *I wrote a letter.*",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P52"
+  },
+  {
+   "id": "ordinario-2024-I#52",
+   "tipo": "pregunta",
+   "frente": "La traducción correcta de la frase «I usually play with my sister and some friends».",
+   "reverso": "**b)** Yo usualmente juego con mi hermana y algunos amigos.",
+   "rapida": "*usually* = usualmente; *sister* = hermana; *some friends* = **algunos** amigos.",
+   "fuente": "Examen Ordinario 2024-I · P52"
+  },
+  {
+   "id": "ordinario-2023-II#52",
+   "tipo": "pregunta",
+   "frente": "Match the question parts: 1. Where are · 2. Whinch · 3. Are you · 4. Where — a. exactly? · b. you from? · c. form Perú? · d. city?",
+   "reverso": "**c)** 1b, 2d, 3c, 4a",
+   "rapida": "*Where are you from?* · *Which city?* · *Are you from Perú?* · *Where exactly?* → **1b, 2d, 3c, 4a**.",
+   "fuente": "Examen Ordinario 2023-II · P52"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#52",
+   "tipo": "pregunta",
+   "frente": "Choose the correct answer: Have you ever studied english?",
+   "reverso": "**a)** Yes, I have",
+   "rapida": "Si se pregunta con *have* (presente perfecto), la respuesta corta es **Yes, I have**.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P52"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#52",
+   "tipo": "pregunta",
+   "frente": "Correlaciona las siguientes preguntas con las respuestas: 1. What's your name? 2. Where are you from? 3. Are you a student? 4. See you next time? — a. I'm from Huancavelica, Perú. b. Ok, bye. c. Yes, I'm a student. d. I'm Pedro.",
+   "reverso": "**a)** 1d - 2a - 3c - 4b",
+   "rapida": "Name → I'm Pedro (d); from → Huancavelica (a); student → yes (c); see you → bye (b).",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P52"
+  }
+ ]
+}

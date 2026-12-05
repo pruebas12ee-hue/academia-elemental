@@ -1,0 +1,179 @@
+{
+ "curso": "Filosofía",
+ "tarjetas": [
+  {
+   "id": "filosofia-c1",
+   "tipo": "concepto",
+   "frente": "Disciplinas",
+   "reverso": "Axiología: valores. Gnoseología: conocimiento en general. Epistemología: conocimiento científico. Ontología: el ser. Ética: moral."
+  },
+  {
+   "id": "filosofia-c2",
+   "tipo": "concepto",
+   "frente": "Pragmatismo",
+   "reverso": "Una idea vale por su utilidad práctica (Peirce, James, Dewey)."
+  },
+  {
+   "id": "filosofia-c3",
+   "tipo": "concepto",
+   "frente": "Fenomenología",
+   "reverso": "Husserl: ciencia de las esencias."
+  },
+  {
+   "id": "filosofia-c4",
+   "tipo": "concepto",
+   "frente": "Kant: 4 preguntas",
+   "reverso": "¿Qué puedo conocer? ¿Qué debo hacer? ¿Qué me cabe esperar? → ¿Qué es el hombre?"
+  },
+  {
+   "id": "filosofia-c5",
+   "tipo": "concepto",
+   "frente": "Empirismo vs racionalismo",
+   "reverso": "Empirismo: experiencia, inducción, niega ideas innatas. Racionalismo: razón, deducción, ideas innatas."
+  },
+  {
+   "id": "cepre-2024-II-1#40",
+   "tipo": "pregunta",
+   "frente": "Relacione las disciplinas filosóficas con su respectivo campo de estudio. A. Axiología, B. Epistemología, C. Noseología — I. Relación de realidad y la persona cognoscente. II. La jerarquía de valores de una determinada sociedad. III. El método científico, sus alcances y limitaciones.",
+   "reverso": "**e)** AII - BIII - CI",
+   "rapida": "Axiología → valores (II); Epistemología → conocimiento científico (III); Gnoseología → relación sujeto-objeto (I). **AII - BIII - CI**.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P40"
+  },
+  {
+   "id": "cepre-2024-II-1#41",
+   "tipo": "pregunta",
+   "frente": "Los grandes problemas de la filosofía lo constituyeron «Dios», «la relación entre la fe y razón» y «los universales», la siguiente afirmación corresponde a la ________.",
+   "reverso": "**d)** Edad Media",
+   "rapida": "Dios, fe-razón y la querella de los universales son temas de la filosofía medieval (escolástica): **Edad Media**.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P41"
+  },
+  {
+   "id": "cepre-2024-II-1#42",
+   "tipo": "pregunta",
+   "frente": "Es llamada como *ciencias de las esencias*, fundada por Husserl.",
+   "reverso": "**a)** la fenomenología",
+   "rapida": "Edmund Husserl fundó la **fenomenología**, «ciencia de las esencias» (reducción eidética).",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P42"
+  },
+  {
+   "id": "cepre-2024-II-2#40",
+   "tipo": "pregunta",
+   "frente": "El/la ________ considera que el valor de las ideas no reside en «alcanzar la verdad» o «representar fielmente a las cosas», si no en solucionar problemas.",
+   "reverso": "**c)** pragmatismo",
+   "rapida": "Para el **pragmatismo** (Peirce, James, Dewey) una idea vale por su utilidad práctica.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P40"
+  },
+  {
+   "id": "cepre-2024-II-2#41",
+   "tipo": "pregunta",
+   "frente": "Correlacione los diferentes niveles del conocimiento. I. Espontáneo · II. Científico · III. Filosófico · IV. Teológico — A. Solo sé que no sé nada. B. Existe una guerra entre Ucrania y Rusia. C. El personal militar y la tecnología de Ucrania son inferiores a la de Rusia. D. Jesucristo es el hijo de Dios Padre.",
+   "reverso": "**a)** I B, II C, III A, IV D",
+   "rapida": "Espontáneo: dato cotidiano (B). Científico: comparación verificable (C). Filosófico: Sócrates (A). Teológico: fe (D).",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P41"
+  },
+  {
+   "id": "cepre-2024-II-2#42",
+   "tipo": "pregunta",
+   "frente": "El saber científico se distingue del saber común porque ________.",
+   "reverso": "**b)** sigue una metodología para llegar a la verdad",
+   "rapida": "El conocimiento científico es **metódico**, sistemático y verificable.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P42"
+  },
+  {
+   "id": "ordinario-2024-I#42",
+   "tipo": "pregunta",
+   "frente": "Para Inmanuel Kant «la racionalidad es exclusiva del hombre». Una pregunta que responde a esta concepción racionalista es, ________.",
+   "reverso": "**b)** ¿qué es el hombre?",
+   "rapida": "Las tres preguntas de Kant (¿qué puedo conocer?, ¿qué debo hacer?, ¿qué me cabe esperar?) se resumen en la pregunta antropológica **¿qué es el hombre?**, que define al hombre como ser racional.",
+   "fuente": "Examen Ordinario 2024-I · P42"
+  },
+  {
+   "id": "ordinario-2024-I#43",
+   "tipo": "pregunta",
+   "frente": "Sobre la cuestión del origen el hombre, se plantea «que es producto de los cambios permanentes que ocurren en su entorno y en él mismo»; esto significa que el hombre es un(a) ________.",
+   "reverso": "**a)** producto de la evolución de la materia",
+   "rapida": "Explicar el **origen** del hombre por cambios permanentes en él y en su entorno es la tesis evolucionista y materialista: el hombre es **producto de la evolución de la materia**.",
+   "fuente": "Examen Ordinario 2024-I · P43"
+  },
+  {
+   "id": "ordinario-2023-II#42",
+   "tipo": "pregunta",
+   "frente": "Si pensáramos que el mundo produce angustia, miedo, sufrimiento y el hombre es un ser para la muerte, estamos asumiendo una postura ________.",
+   "reverso": "**d)** existencialista",
+   "rapida": "Angustia y «ser para la muerte» (Heidegger) son ideas del **existencialismo**.",
+   "fuente": "Examen Ordinario 2023-II · P42"
+  },
+  {
+   "id": "ordinario-2023-II#43",
+   "tipo": "pregunta",
+   "frente": "Ante la pregunta, ¿existe Dios?",
+   "reverso": "**c)** El agnóstico no da respuesta alguna porque es un ente metafísico.",
+   "rapida": "El **agnóstico** suspende el juicio: Dios, como realidad metafísica, está más allá de lo que se puede conocer.",
+   "fuente": "Examen Ordinario 2023-II · P43"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#40",
+   "tipo": "pregunta",
+   "frente": "Sean los periodos de la filosofía clásica. A: la filosofía de la naturaleza, B: el periodo antropológico; marque lo correcto.",
+   "reverso": "**b)** En A, los filósofos teorizaron sobre el arjé.",
+   "rapida": "El periodo cosmológico (A) buscaba el **arjé** (principio de todo). Anaxímenes dijo «aire» (el ápeiron es de Anaximandro); Parménides es presocrático; el mito de la caverna es de Platón.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P40"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#41",
+   "tipo": "pregunta",
+   "frente": "Estudia la naturaleza, esencia y el puesto del hombre en el cosmos.",
+   "reverso": "**a)** la antropología filosófica",
+   "rapida": "*El puesto del hombre en el cosmos* (Max Scheler) es la obra fundacional de la **antropología filosófica**.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P41"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#42",
+   "tipo": "pregunta",
+   "frente": "Escolástico que manifiesta «la materia no puede existir separado de la forma, pero la forma sí existe separado de la materia».",
+   "reverso": "**e)** Tomás de Aquino",
+   "rapida": "Es la tesis hilemórfica de **Tomás de Aquino**: hay formas puras sin materia (ángeles, Dios).",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P42"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#40",
+   "tipo": "pregunta",
+   "frente": "Marque (V) o (F) según corresponda. I. El empirismo no niega las ideas innatas. II. El racionalismo señala que los sentidos son engañosos. III. El empirismo usa el método inductivo para conocer la realidad. IV. El conocimiento debe ser producto de la razón; plantea el empirismo. V. El criterio de verdad para el empirismo es lo sensible.",
+   "reverso": "**e)** FVVFV",
+   "rapida": "I F (el empirismo niega las ideas innatas: «tabula rasa»); II V; III V; IV F (eso es racionalismo); V V → **FVVFV**.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P40"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#41",
+   "tipo": "pregunta",
+   "frente": "La interrogante que hace la antropología filosófica es:",
+   "reverso": "**c)** ¿de dónde proviene el ser humano?",
+   "rapida": "La antropología filosófica pregunta por el **hombre** (su origen, naturaleza y destino). a: gnoseología; b: ontología; e: axiología.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P41"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#42",
+   "tipo": "pregunta",
+   "frente": "La pregunta ¿Cómo se produce un eclipse? Es un(a) ________.",
+   "reverso": "**d)** problema científico",
+   "rapida": "Una pregunta sobre un hecho que se quiere explicar es un **problema científico** (el inicio de la investigación).",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P42"
+  },
+  {
+   "id": "especial-2022-I#20",
+   "tipo": "pregunta",
+   "frente": "La doctrina filosófica que problematiza el origen y evolución del hombre, es la ________.",
+   "reverso": "**b)** antropología filosófica",
+   "rapida": "El problema del **hombre** es propio de la **antropología filosófica**.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P20"
+  },
+  {
+   "id": "especial-2021-II#20",
+   "tipo": "pregunta",
+   "frente": "Cuando las personas emiten un juicio negativo o positivo sobre la conducta moral de un candidato político, están utilizando principios de la ________.",
+   "reverso": "**c)** ética filosófica",
+   "rapida": "Juzgar la **conducta moral** corresponde a la **ética**.",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P20"
+  }
+ ]
+}

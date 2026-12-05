@@ -1,0 +1,147 @@
+{
+ "curso": "Geometría",
+ "tarjetas": [
+  {
+   "id": "geometria-c1",
+   "tipo": "concepto",
+   "frente": "Teorema de las cuerdas",
+   "reverso": "$a\\cdot b=c\\cdot d$ (productos de los segmentos de cada cuerda)."
+  },
+  {
+   "id": "geometria-c2",
+   "tipo": "concepto",
+   "frente": "Cuadrilátero inscrito",
+   "reverso": "Ángulos opuestos suman 180°."
+  },
+  {
+   "id": "geometria-c3",
+   "tipo": "concepto",
+   "frente": "Trapecio",
+   "reverso": "Los ángulos adyacentes a un lado no paralelo suman 180°."
+  },
+  {
+   "id": "geometria-c4",
+   "tipo": "concepto",
+   "frente": "Inradio de un triángulo rectángulo",
+   "reverso": "$r=\\frac{a+b-c}{2}$."
+  },
+  {
+   "id": "geometria-c5",
+   "tipo": "concepto",
+   "frente": "Mediana",
+   "reverso": "Divide al triángulo en dos de **igual área**."
+  },
+  {
+   "id": "geometria-c6",
+   "tipo": "concepto",
+   "frente": "Puntos medios en una recta: AB con A, B medios de MN y PQ",
+   "reverso": "$AB=\\frac{MP+NQ}{2}$."
+  },
+  {
+   "id": "cepre-2024-II-1#25",
+   "tipo": "pregunta",
+   "frente": "Sobre una línea recta se ubican los puntos consecutivos M, N, P y Q; tal que $\\overline{MP}=18{,}5$ m y $\\overline{NQ}=14{,}3$ m. A y B son puntos medios de $\\overline{MN}$ y $\\overline{PQ}$ respectivamente, calcule $\\overline{AB}$.",
+   "reverso": "**e)** 16,4 m",
+   "rapida": "$AB=\\frac{MN}{2}+NP+\\frac{PQ}{2}=\\frac{(MN+NP)+(NP+PQ)}{2}=\\frac{MP+NQ}{2}$",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P25"
+  },
+  {
+   "id": "cepre-2024-II-1#26",
+   "tipo": "pregunta",
+   "frente": "Del gráfico, si $m+n=140^\\circ$, calcule $x+y$.",
+   "reverso": "**b)** 150°",
+   "rapida": "El tercer ángulo del triángulo: $180^\\circ-140^\\circ=40^\\circ$.",
+   "fuente": "Primer Examen CEPRE Ciclo Regular 2024-II · P26",
+   "imagen": "img/cepre-2024-II-1_q26.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#25",
+   "tipo": "pregunta",
+   "frente": "En la figura, $\\overline{AE}\\parallel\\overline{BF}\\parallel\\overline{CG}\\parallel\\overline{DH}$ y $\\overline{CD}=\\overline{EF}$, además $AB=3$, $BC=5$, $FG=10$ y $GH=x$, halle el valor de «x».",
+   "reverso": "**a)** 12",
+   "rapida": "Teorema de Thales: $\\frac{AB}{BC}=\\frac{EF}{FG}\\Rightarrow\\frac35=\\frac{EF}{10}\\Rightarrow EF=6=CD$.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P25",
+   "imagen": "img/cepre-2024-II-2_q25.jpg"
+  },
+  {
+   "id": "cepre-2024-II-2#26",
+   "tipo": "pregunta",
+   "frente": "En el gráfico mostrado, calcule el valor de $\\overline{PB}=x$ si se sabe que: $AB=5$, $BC=7$ y $AC=8$.",
+   "reverso": "**c)** $\\frac52\\sqrt3$",
+   "rapida": "Ley de cosenos en A: $\\cos A=\\dfrac{5^2+8^2-7^2}{2\\cdot5\\cdot8}=\\dfrac{40}{80}=\\dfrac12\\Rightarrow A=60^\\circ$.",
+   "fuente": "II Examen CEPRE Ciclo Regular 2024-II · P26",
+   "imagen": "img/cepre-2024-II-2_q26.jpg"
+  },
+  {
+   "id": "ordinario-2024-I#25",
+   "tipo": "pregunta",
+   "frente": "En la figura dada: $\\overline{BC}\\parallel\\overline{AD}$; calcule «α» y «β» respectivamente. (Ángulos: A = 70°, B = β, C = 2α − 5°, D = α + 5°)",
+   "reverso": "**c)** 110° y 60°",
+   "rapida": "En un trapecio, los ángulos de un mismo lado no paralelo suman $180^\\circ$:",
+   "fuente": "Examen Ordinario 2024-I · P25",
+   "imagen": "img/ordinario-2024-I_q25.jpg"
+  },
+  {
+   "id": "ordinario-2023-II#25",
+   "tipo": "pregunta",
+   "frente": "Un postulante de la «UNH» está practicando problemas del tema de cuadriláteros inscritos en una circunferencia y se encuentra frente al gráfico mostrado, donde $\\alpha=2\\theta$ y la medida de su radio es de $\\frac{2\\sqrt3}{3}$ cm, «o» centro de la circunferencia, ¿cuál será la longitud de la cuerda BD?",
+   "reverso": "**e)** 2 cm",
+   "rapida": "En un cuadrilátero inscrito, los ángulos opuestos suman $180^\\circ$: $\\alpha+\\theta=3\\theta=180^\\circ\\Rightarrow\\theta=60^\\circ$.",
+   "fuente": "Examen Ordinario 2023-II · P25",
+   "imagen": "img/ordinario-2023-II_q25.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#25",
+   "tipo": "pregunta",
+   "frente": "Halle «x», si: BC = BD (en la figura AB = BE y AD = EC).",
+   "reverso": "**b)** 80°",
+   "rapida": "Sea E el punto de AC con $BE=AB$: en el triángulo isósceles ABE, $\\angle BEA=50^\\circ\\Rightarrow\\angle BEC=130^\\circ$.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P25",
+   "imagen": "img/cepre-intensivo-2023-1_q25.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-1#26",
+   "tipo": "pregunta",
+   "frente": "En la figura se pide el valor de «x», si DB = BC.",
+   "reverso": "**e)** 80°",
+   "rapida": "Ángulo exterior del triángulo ABD: $\\angle BDC=30^\\circ+20^\\circ=50^\\circ$.",
+   "fuente": "I Examen CEPRE Ciclo Intensivo 2023 · P26",
+   "imagen": "img/cepre-intensivo-2023-1_q26.jpg"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#25",
+   "tipo": "pregunta",
+   "frente": "En un triángulo rectángulo sus catetos miden 15 m y 20 m. Halle su inradio.",
+   "reverso": "**b)** 5",
+   "rapida": "Hipotenusa $=25$. En un triángulo rectángulo: $r=\\frac{a+b-c}{2}=\\frac{15+20-25}{2}=5$ m.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P25"
+  },
+  {
+   "id": "cepre-intensivo-2023-2#26",
+   "tipo": "pregunta",
+   "frente": "Según la figura, el triángulo ABC es equilátero y PQRC es un cuadrado. Calcule BP, si PM = 6 y dichos polígonos son isoperimétricos.",
+   "reverso": "**d)** 4",
+   "rapida": "Isoperimétricos: $3\\ell=4a$. Con lado del cuadrado $a=6$: $\\ell=8$.",
+   "fuente": "Segundo Examen CEPRE Ciclo Intensivo 2023 · P26",
+   "imagen": "img/cepre-intensivo-2023-2_q26.jpg"
+  },
+  {
+   "id": "especial-2022-I#10",
+   "tipo": "pregunta",
+   "frente": "Calcule el valor de «x».",
+   "reverso": "**a)** 14",
+   "rapida": "Teorema de las cuerdas: $(7a)(10)=(5a)(x)\\Rightarrow x=14$.",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P10",
+   "imagen": "img/especial-2022-I_q10.jpg"
+  },
+  {
+   "id": "especial-2021-II#10",
+   "tipo": "pregunta",
+   "frente": "En el trapecio ABCD, se sabe que las longitudes de las bases BC = 30 cm y AD = 54 cm, «P» es un punto en AD, si al unir «P» con «C» da como resultado dos áreas iguales, ¿halle la distancia de PA?",
+   "reverso": "**b)** 12 cm",
+   "rapida": "Área del trapecio $=\\frac{(30+54)h}{2}=42h$. El triángulo PCD debe tener la mitad:",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P10",
+   "imagen": "img/especial-2021-II_q10.jpg"
+  }
+ ]
+}

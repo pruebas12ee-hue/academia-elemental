@@ -1,0 +1,939 @@
+{
+ "id": "cepre-intensivo-2023-1",
+ "titulo": "I Examen CEPRE Ciclo Intensivo 2023",
+ "tipo": "CEPRE",
+ "fecha": "Domingo 05 de febrero",
+ "canal": "B",
+ "fuente": "Canal_B.pdf, págs. 25-30",
+ "orden": 5,
+ "preguntas": [
+  {
+   "n": 1,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Siendo un cuadrado mágico aditivo de 3×3 (esquina superior derecha 2023, centro x, esquina inferior izquierda 2025), determine el valor de «x».",
+   "opciones": {
+    "a": "2021",
+    "b": "2027",
+    "c": "2040",
+    "d": "2024",
+    "e": "2002"
+   },
+   "clave": "d",
+   "solucion": "En un cuadrado mágico $3\\times3$, la constante es $3\\times$(centro). En la diagonal:\n$$2023+x+2025=3x\\Rightarrow x=2024$$",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-1_q01.jpg",
+   "id": "cepre-intensivo-2023-1#1"
+  },
+  {
+   "n": 2,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "En el siguiente arreglo, ¿de cuántas formas distintas se puede leer «CELSO» considerando igual distancia de una letra a otra en cada lectura?",
+   "opciones": {
+    "a": "32",
+    "b": "16",
+    "c": "64",
+    "d": "8",
+    "e": "10"
+   },
+   "clave": "b",
+   "solucion": "Arreglo triangular: desde cada letra se baja a la izquierda o a la derecha. Hay 4 pasos con 2 opciones cada uno:\n$$2^4=16$$",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-1_q02.jpg",
+   "id": "cepre-intensivo-2023-1#2"
+  },
+  {
+   "n": 3,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "Celsito tiene palomas, canarios y loros. Sin contar las palomas tiene 32 aves, sin contar los canarios tiene 35 aves y sin contar los loros tiene 27 aves, ¿cuántos loros tiene?",
+   "opciones": {
+    "a": "20",
+    "b": "15",
+    "c": "18",
+    "d": "16",
+    "e": "10"
+   },
+   "clave": "a",
+   "solucion": "$C+L=32$, $P+L=35$, $P+C=27$. Sumando: $2(P+C+L)=94\\Rightarrow P+C+L=47$.\n$$L=47-27=20$$",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#3"
+  },
+  {
+   "n": 4,
+   "curso": "Aptitud Lógico Matemática",
+   "enunciado": "En el gráfico se muestra las edades de 2 personas: Teresa (actual 15, futuro 4x); Celso (actual 20, futuro 5x). Halle el valor de «x».",
+   "opciones": {
+    "a": "2",
+    "b": "9",
+    "c": "5",
+    "d": "10",
+    "e": "11"
+   },
+   "clave": "c",
+   "solucion": "La diferencia de edades no cambia: $5x-4x=20-15\\Rightarrow x=5$.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#4"
+  },
+  {
+   "n": 5,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Identifique las palabras homónimas.",
+   "opciones": {
+    "a": "sábado - semana",
+    "b": "día - noche",
+    "c": "lozano - verde",
+    "d": "hipócrita - auténtico",
+    "e": "sumo - zumo"
+   },
+   "clave": "e",
+   "solucion": "*Sumo* y *zumo* suenan igual y significan cosas distintas: son homónimas (homófonas).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#5"
+  },
+  {
+   "n": 6,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Excluya el término que no se relacione con ENGENDRAR.",
+   "opciones": {
+    "a": "forjar",
+    "b": "iniciar",
+    "c": "idear",
+    "d": "inventar",
+    "e": "concebir"
+   },
+   "clave": "b",
+   "solucion": "Engendrar (en sentido figurado) es **crear o dar origen** a algo: forjar, idear, inventar, concebir. **Iniciar** es solo comenzar. *(Clave por verificar.)*",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#6",
+   "verificar": true
+  },
+  {
+   "n": 7,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Señale el vocablo que no corresponde a la serie verbal.",
+   "opciones": {
+    "a": "corrupción",
+    "b": "inocuidad",
+    "c": "perversidad",
+    "d": "maldad",
+    "e": "perfidia"
+   },
+   "clave": "b",
+   "solucion": "La serie es de vicios o maldad. **Inocuidad** significa «que no hace daño».",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#7"
+  },
+  {
+   "n": 8,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "Oraciones incompletas: ________ elige la 3 ____ 4 para que ________ otra oportunidad.",
+   "opciones": {
+    "a": "solo - ó - te de",
+    "b": "solo - o - te de",
+    "c": "solo - o - té de",
+    "d": "solo - ó - te dé",
+    "e": "solo - o - te dé"
+   },
+   "clave": "e",
+   "solucion": "*Solo* ya no lleva tilde (RAE 2010); la conjunción *o* entre cifras tampoco; *dé* (verbo dar) lleva tilde diacrítica.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#8"
+  },
+  {
+   "n": 9,
+   "curso": "Aptitud Comunicativa",
+   "enunciado": "La lucha por la vida es áspera, ________ debemos esforzarnos ________ sobrellevarla, incluso con alegría.",
+   "opciones": {
+    "a": "pero - por",
+    "b": "hasta - en",
+    "c": "sin embargo - para",
+    "d": "por ello - a",
+    "e": "y - a"
+   },
+   "clave": "c",
+   "solucion": "Contraste (es áspera, **sin embargo**, debemos esforzarnos) y finalidad (**para** sobrellevarla).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#9"
+  },
+  {
+   "n": 10,
+   "curso": "Tecnologías Computacionales",
+   "enunciado": "Como consecuencia del confinamiento por la pandemia COVID – 19, las clases presenciales en CEPRE – UNH ha sido reemplazado por clases virtuales, ¿cuál de las siguientes herramientas tecnológicas fue la más adecuada para la enseñanza virtual?",
+   "opciones": {
+    "a": "Google Meet",
+    "b": "Power Point",
+    "c": "Google Académico",
+    "d": "WhatsApp",
+    "e": "Facebook"
+   },
+   "clave": "a",
+   "solucion": "**Google Meet** permite videoconferencias en tiempo real para dictar clases.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#10"
+  },
+  {
+   "n": 11,
+   "curso": "Sicotécnico",
+   "enunciado": "Un carpintero cobra 40 soles por dividir un tronco de árbol en 6 partes, dando cortes paralelos, ¿cuánto tendremos que pagarle si necesitamos que corte el árbol en 9 partes?",
+   "opciones": {
+    "a": "S/ 60",
+    "b": "S/ 64",
+    "c": "S/ 72",
+    "d": "S/ 80",
+    "e": "S/ 56"
+   },
+   "clave": "b",
+   "solucion": "6 partes → 5 cortes → $40/5=8$ soles por corte.\n9 partes → 8 cortes → $8\\times8=$ **S/ 64**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#11"
+  },
+  {
+   "n": 12,
+   "curso": "Sicotécnico",
+   "enunciado": "Victoria compró un terreno de forma pentagonal regular de lado 50 m y desea cercar con estacas de madera y alambre de púas. Si se van a poner dos hileras de alambre y las estacas a una distancia de 10 m entre una y otra, ¿cuántas estacas y qué cantidad de alambre se necesitarían?",
+   "opciones": {
+    "a": "25 – 500 m",
+    "b": "30 – 600 m",
+    "c": "20 – 600 m",
+    "d": "20 – 500 m",
+    "e": "30 – 450 m"
+   },
+   "clave": "a",
+   "solucion": "Perímetro: $5\\times50=250$ m. Como la figura es cerrada: estacas $=\\frac{250}{10}=25$.\nAlambre: $2\\times250=500$ m.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#12"
+  },
+  {
+   "n": 13,
+   "curso": "Sicotécnico",
+   "enunciado": "¿Cuántos palitos se deben quitar como mínimo en la siguiente figura para que queden cinco cuadrados iguales?",
+   "opciones": {
+    "a": "6",
+    "b": "2",
+    "c": "3",
+    "d": "5",
+    "e": "4"
+   },
+   "clave": "e",
+   "solucion": "La figura es una cuadrícula de $3\\times3$ (24 palitos). Se quitan los **4 palitos exteriores del medio** de cada lado.\nQuedan los 4 cuadrados de las esquinas y el central: **5 cuadrados iguales**, sin palitos sueltos ni cuadrados mayores.",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-1_q13.jpg",
+   "id": "cepre-intensivo-2023-1#13"
+  },
+  {
+   "n": 14,
+   "curso": "Sicotécnico",
+   "enunciado": "Calcule el valor que debe tomar «x» en: fila 1: 4, 12, 10, 6 · fila 2: 10, 3, 6, 7 · fila 3: 6, 8, x, 5",
+   "opciones": {
+    "a": "9",
+    "b": "8",
+    "c": "10",
+    "d": "7",
+    "e": "6"
+   },
+   "clave": "a",
+   "solucion": "En cada fila, la suma de las dos primeras columnas es igual a la de las dos últimas:\n$4+12=10+6$ ✓; $10+3=6+7$ ✓.\n$$6+8=x+5\\Rightarrow x=9$$",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#14"
+  },
+  {
+   "n": 15,
+   "curso": "Sicotécnico",
+   "enunciado": "Halle «x + y» en:",
+   "opciones": {
+    "a": "92",
+    "b": "90",
+    "c": "80",
+    "d": "91",
+    "e": "100"
+   },
+   "clave": "d",
+   "solucion": "Abajo va la suma de los extremos y en el centro, la suma de cifras de ese resultado:\n$38+42=80\\to8$ ✓; $73+14=87\\to15$ ✓.\n$y=45+32=77$, $x=7+7=14$. Entonces $x+y=91$.",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-1_q15.jpg",
+   "id": "cepre-intensivo-2023-1#15"
+  },
+  {
+   "n": 16,
+   "curso": "Sicotécnico",
+   "enunciado": "Calcule el valor que falta en:",
+   "opciones": {
+    "a": "15",
+    "b": "11",
+    "c": "25",
+    "d": "12",
+    "e": "13"
+   },
+   "clave": "e",
+   "solucion": "Se suman los números que están **dentro** del cuadrado y se resta el que está **fuera**:\n$3+9+7-4=15$ ✓; $4+1+3-5=3$ ✓.\n$$3+15+7-12=13$$",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-1_q16.jpg",
+   "id": "cepre-intensivo-2023-1#16"
+  },
+  {
+   "n": 17,
+   "curso": "Sicotécnico",
+   "enunciado": "Se define: [a] = 2a + 1 (operador cuadrado). Calcule «x» en [[x]] = 23.",
+   "opciones": {
+    "a": "4",
+    "b": "5",
+    "c": "6",
+    "d": "3",
+    "e": "2"
+   },
+   "clave": "b",
+   "solucion": "Primero se resuelve el cuadrado de afuera: $2[x]+1=23\\Rightarrow[x]=11$.\nLuego: $2x+1=11\\Rightarrow x=5$.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#17"
+  },
+  {
+   "n": 18,
+   "curso": "Sicotécnico",
+   "enunciado": "Qué figura continúa en:",
+   "opciones": {
+    "a": "Figura a",
+    "b": "Figura b",
+    "c": "Figura c",
+    "d": "Figura d",
+    "e": "Figura e"
+   },
+   "clave": "a",
+   "solucion": "- La figura alterna entre forma de **I** y de **H**, así que la siguiente es una **I**.\n- En cada paso se agrega un símbolo nuevo (0, 1, 2, 3 → 4 símbolos) y el último símbolo agregado aparece **relleno** en la figura siguiente (△→▲, ○→●, ☆→★).\nLa alternativa **a** cumple ambas reglas: forma de I, con △, ○, □ y ★ relleno.",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-1_q18.jpg",
+   "id": "cepre-intensivo-2023-1#18"
+  },
+  {
+   "n": 19,
+   "curso": "Sicotécnico",
+   "enunciado": "Halle el número que falta en: 2 ; 3 ; 5 ; … ; 17",
+   "opciones": {
+    "a": "7",
+    "b": "8",
+    "c": "9",
+    "d": "10",
+    "e": "11"
+   },
+   "clave": "c",
+   "solucion": "Las diferencias se duplican: $+1,+2,+4,+8$:\n$2,3,5,\\boxed{9},17$.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#19"
+  },
+  {
+   "n": 20,
+   "curso": "Sicotécnico",
+   "enunciado": "Dada una progresión aritmética cuyo segundo y quinto término son 5 y 11 respectivamente, ¿cuál es el valor del término 1011?",
+   "opciones": {
+    "a": "1011",
+    "b": "2022",
+    "c": "2000",
+    "d": "2024",
+    "e": "2023"
+   },
+   "clave": "e",
+   "solucion": "$a_5-a_2=3r=6\\Rightarrow r=2$, $a_1=3$.\n$$a_{1011}=3+1010\\cdot2=2023$$",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#20"
+  },
+  {
+   "n": 21,
+   "curso": "Aritmética",
+   "enunciado": "Si los conjuntos A y B son unitarios: $A=\\{2m;\\,12;\\,n+2\\}$; $B=\\{20;\\,5p;\\,q\\}$, calcule $m+n+p+q$.",
+   "opciones": {
+    "a": "30",
+    "b": "40",
+    "c": "50",
+    "d": "60",
+    "e": "70"
+   },
+   "clave": "b",
+   "solucion": "Unitario = todos sus elementos son iguales:\n$2m=12=n+2\\Rightarrow m=6,\\;n=10$; $\\;20=5p=q\\Rightarrow p=4,\\;q=20$.\n$$m+n+p+q=40$$",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#21"
+  },
+  {
+   "n": 22,
+   "curso": "Aritmética",
+   "enunciado": "Al escribir el número 3 a la derecha del número «N» que tiene dos cifras, se obtiene otro número que es igual a N aumentado en 246 unidades. El producto de las cifras de N es:",
+   "opciones": {
+    "a": "8",
+    "b": "10",
+    "c": "12",
+    "d": "14",
+    "e": "16"
+   },
+   "clave": "d",
+   "solucion": "$\\overline{N3}=10N+3=N+246\\Rightarrow9N=243\\Rightarrow N=27$.\nProducto de cifras: $2\\times7=14$.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#22"
+  },
+  {
+   "n": 23,
+   "curso": "Álgebra",
+   "enunciado": "Sean $P(x)=ax^3+bx^2+cx+d$ y $Q(x)=2x^3-x^2+3x+1$. Si $P(x)\\equiv Q(x-1)$, determine el valor de $a+b+c+d$.",
+   "opciones": {
+    "a": "−1",
+    "b": "−2",
+    "c": "0",
+    "d": "2",
+    "e": "1"
+   },
+   "clave": "e",
+   "solucion": "$a+b+c+d=P(1)=Q(1-1)=Q(0)=1$.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#23"
+  },
+  {
+   "n": 24,
+   "curso": "Álgebra",
+   "enunciado": "Si: $x-y=8$, reduce: $E=(x-3y)^2-4y(2y-x)+8$",
+   "opciones": {
+    "a": "68",
+    "b": "70",
+    "c": "72",
+    "d": "74",
+    "e": "76"
+   },
+   "clave": "c",
+   "solucion": "$$E=x^2-6xy+9y^2-8y^2+4xy+8=x^2-2xy+y^2+8=(x-y)^2+8$$\n$$E=64+8=72$$",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#24"
+  },
+  {
+   "n": 25,
+   "curso": "Geometría",
+   "enunciado": "Halle «x», si: BC = BD (en la figura AB = BE y AD = EC).",
+   "opciones": {
+    "a": "10°",
+    "b": "80°",
+    "c": "50°",
+    "d": "60°",
+    "e": "70°"
+   },
+   "clave": "b",
+   "solucion": "Sea E el punto de AC con $BE=AB$: en el triángulo isósceles ABE, $\\angle BEA=50^\\circ\\Rightarrow\\angle BEC=130^\\circ$.\nLos triángulos BEC y BAD son congruentes (LLL: $BE=BA$, $EC=AD$, $BC=BD$), así que $\\angle BAD=\\angle BEC$:\n$$50^\\circ+x=130^\\circ\\Rightarrow x=80^\\circ$$",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-1_q25.jpg",
+   "id": "cepre-intensivo-2023-1#25"
+  },
+  {
+   "n": 26,
+   "curso": "Geometría",
+   "enunciado": "En la figura se pide el valor de «x», si DB = BC.",
+   "opciones": {
+    "a": "50°",
+    "b": "60°",
+    "c": "20°",
+    "d": "70°",
+    "e": "80°"
+   },
+   "clave": "e",
+   "solucion": "Ángulo exterior del triángulo ABD: $\\angle BDC=30^\\circ+20^\\circ=50^\\circ$.\nComo $DB=BC$: $\\angle BCD=50^\\circ$. En el triángulo DBC:\n$$x=180^\\circ-50^\\circ-50^\\circ=80^\\circ$$",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-1_q26.jpg",
+   "id": "cepre-intensivo-2023-1#26"
+  },
+  {
+   "n": 27,
+   "curso": "Estadística y Probabilidades",
+   "enunciado": "¿Cuál es la mediana que representa al siguiente grupo de datos? 12, 15, 18, 20, 22, 25, 30, 32, 36, 40, 43 y 49",
+   "opciones": {
+    "a": "7.5",
+    "b": "10.5",
+    "c": "17.5",
+    "d": "27.5",
+    "e": "37.5"
+   },
+   "clave": "d",
+   "solucion": "Son 12 datos ordenados; la mediana es el promedio del 6.º y el 7.º:\n$$Me=\\frac{25+30}{2}=27{,}5$$",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#27"
+  },
+  {
+   "n": 28,
+   "curso": "Literatura",
+   "enunciado": "Señale el tipo de descripción que se basa en la apariencia o rasgos externos de la persona o de un animal.",
+   "opciones": {
+    "a": "etopeya",
+    "b": "prosopografía",
+    "c": "cinografía",
+    "d": "cronografía",
+    "e": "retrato"
+   },
+   "clave": "b",
+   "solucion": "**Prosopografía**: descripción física. (Etopeya: rasgos morales; retrato: ambas.)",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#28"
+  },
+  {
+   "n": 29,
+   "curso": "Literatura",
+   "enunciado": "Identifique el tipo de narrador que conoce todas las acciones pasadas, presentes y futuras de todos los personajes.",
+   "opciones": {
+    "a": "narrador omnisciente",
+    "b": "narrador testigo",
+    "c": "narrador observador",
+    "d": "narrador protagonista",
+    "e": "narrador personaje secundario"
+   },
+   "clave": "a",
+   "solucion": "El narrador **omnisciente** lo sabe todo: hechos, pensamientos, pasado y futuro.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#29"
+  },
+  {
+   "n": 30,
+   "curso": "Literatura",
+   "enunciado": "¿Qué figura literaria identificas en «Tu ardiente fuego es como frío hielo de tu alma»?",
+   "opciones": {
+    "a": "metáfora",
+    "b": "polisíndeton",
+    "c": "epíteto",
+    "d": "anáfora",
+    "e": "símil"
+   },
+   "clave": "e",
+   "solucion": "Compara dos elementos con el nexo «**como**»: es un **símil** (comparación).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#30"
+  },
+  {
+   "n": 31,
+   "curso": "Lenguaje",
+   "enunciado": "Cuando en un acto comunicativo se emplea el medio oral o escrito, estamos ante una comunicación ________.",
+   "opciones": {
+    "a": "directa",
+    "b": "indirecta",
+    "c": "lingüística",
+    "d": "no lingüística",
+    "e": "unidireccional"
+   },
+   "clave": "c",
+   "solucion": "Si usa palabras (orales o escritas) es comunicación **lingüística** (verbal).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#31"
+  },
+  {
+   "n": 32,
+   "curso": "Lenguaje",
+   "enunciado": "Los términos groseros pertenecen a la lengua ________.",
+   "opciones": {
+    "a": "estándar",
+    "b": "culta",
+    "c": "literaria",
+    "d": "vulgar",
+    "e": "coloquial"
+   },
+   "clave": "d",
+   "solucion": "Las palabras groseras e incorrectas son propias del nivel **vulgar** (subestándar).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#32"
+  },
+  {
+   "n": 33,
+   "curso": "Lenguaje",
+   "enunciado": "La fonología es la disciplina lingüística que se ocupa de ________.",
+   "opciones": {
+    "a": "sonidos armónicos",
+    "b": "sonidos ideales",
+    "c": "sonidos físicos",
+    "d": "sonidos de la voz",
+    "e": "fono"
+   },
+   "clave": "b",
+   "solucion": "La **fonología** estudia los **fonemas**, que son sonidos ideales o abstractos. La fonética estudia los sonidos físicos (fonos).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#33"
+  },
+  {
+   "n": 34,
+   "curso": "Cívica",
+   "enunciado": "No es un deber ciudadano.",
+   "opciones": {
+    "a": "Ser elegido y elegir libremente.",
+    "b": "Defender los intereses de la nación.",
+    "c": "Tributar.",
+    "d": "Sufragar.",
+    "e": "Respetar el mandato constitucional."
+   },
+   "clave": "a",
+   "solucion": "**Elegir y ser elegido** es un **derecho** político (art. 31). Los demás son deberes.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#34"
+  },
+  {
+   "n": 35,
+   "curso": "Cívica",
+   "enunciado": "Es el mecanismo de participación ciudadana que consiste en la consulta al electorado sobre una posible instalación de un congreso constituyente.",
+   "opciones": {
+    "a": "la iniciativa legislativa",
+    "b": "el referéndum",
+    "c": "la revocatoria",
+    "d": "la remoción",
+    "e": "la iniciativa de reforma constitucional"
+   },
+   "clave": "b",
+   "solucion": "La consulta directa al electorado es el **referéndum**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#35"
+  },
+  {
+   "n": 36,
+   "curso": "Cívica",
+   "enunciado": "Sea: A: estado de derecho, B: garantías constitucionales; marque lo incorrecto.",
+   "opciones": {
+    "a": "En A las personas están sujetas a la ley.",
+    "b": "En B procede la acción de habeas corpus.",
+    "c": "A y B son iniciativas legislativas.",
+    "d": "B garantiza los derechos humanos",
+    "e": "En A las decisiones jurídicas deben estar sujetas a procedimientos legales."
+   },
+   "clave": "c",
+   "solucion": "El estado de derecho y las garantías constitucionales **no son iniciativas legislativas**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#36"
+  },
+  {
+   "n": 37,
+   "curso": "Sicología",
+   "enunciado": "Respecto al objeto de estudio de las escuelas sicológicas, marque lo correcto.",
+   "opciones": {
+    "a": "el conductismo estudia el inconsciente.",
+    "b": "el sicoanálisis estudia la introspección.",
+    "c": "el funcionalismo estudia la conducta.",
+    "d": "la Gestalt estudia la percepción.",
+    "e": "la reflexología estudia la conciencia."
+   },
+   "clave": "d",
+   "solucion": "La **Gestalt** estudia la **percepción** («el todo es más que la suma de las partes»).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#37"
+  },
+  {
+   "n": 38,
+   "curso": "Sicología",
+   "enunciado": "Sean las etapas del desarrollo humano: A: la etapa prenatal, B: la etapa postnatal; marque lo correcto.",
+   "opciones": {
+    "a": "En A, el espermatozoide fecunda el óvulo en el periodo embrionario.",
+    "b": "En B, entre los 3 a 6 años es egocéntrico e intelectual.",
+    "c": "En B, entre los 0 - 3 años no aparecen los actos reflejos.",
+    "d": "En A, en el periodo cigotal el feto ya tiene una forma definida.",
+    "e": "En B, la adolescencia temprana se inicia con la andropausia."
+   },
+   "clave": "b",
+   "solucion": "En la niñez temprana (3-6 años) el niño es **egocéntrico** (etapa preoperacional). a: la fecundación ocurre en el periodo **germinal/cigótico**; c: los reflejos aparecen al nacer; d: en el periodo cigótico aún no hay forma definida; e: la andropausia es de la adultez. *(Clave por verificar.)*",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#38",
+   "verificar": true
+  },
+  {
+   "n": 39,
+   "curso": "Sicología",
+   "enunciado": "Las neuronas se comunican entre ellas a través de conexiones denominadas ________.",
+   "opciones": {
+    "a": "neurotransmisores",
+    "b": "axones",
+    "c": "sinapsis",
+    "d": "somas",
+    "e": "dendritas"
+   },
+   "clave": "c",
+   "solucion": "La conexión funcional entre neuronas es la **sinapsis**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#39"
+  },
+  {
+   "n": 40,
+   "curso": "Filosofía",
+   "enunciado": "Sean los periodos de la filosofía clásica. A: la filosofía de la naturaleza, B: el periodo antropológico; marque lo correcto.",
+   "opciones": {
+    "a": "En A, Anaxímenes afirmó que el arjé es el apeiron.",
+    "b": "En A, los filósofos teorizaron sobre el arjé.",
+    "c": "En B, filosofaron sobre la naturaleza.",
+    "d": "En B, Parménides planteó el principio: «el ser es, el no ser no es».",
+    "e": "En B, Aristóteles planteó el «mito de la caverna»."
+   },
+   "clave": "b",
+   "solucion": "El periodo cosmológico (A) buscaba el **arjé** (principio de todo). Anaxímenes dijo «aire» (el ápeiron es de Anaximandro); Parménides es presocrático; el mito de la caverna es de Platón.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#40"
+  },
+  {
+   "n": 41,
+   "curso": "Filosofía",
+   "enunciado": "Estudia la naturaleza, esencia y el puesto del hombre en el cosmos.",
+   "opciones": {
+    "a": "la antropología filosófica",
+    "b": "la ética",
+    "c": "la ontología",
+    "d": "la noseología",
+    "e": "la epistemología"
+   },
+   "clave": "a",
+   "solucion": "*El puesto del hombre en el cosmos* (Max Scheler) es la obra fundacional de la **antropología filosófica**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#41"
+  },
+  {
+   "n": 42,
+   "curso": "Filosofía",
+   "enunciado": "Escolástico que manifiesta «la materia no puede existir separado de la forma, pero la forma sí existe separado de la materia».",
+   "opciones": {
+    "a": "San Justino",
+    "b": "Guillermo de Ockam",
+    "c": "Agustín de Hipona",
+    "d": "Duns Scoto",
+    "e": "Tomás de Aquino"
+   },
+   "clave": "e",
+   "solucion": "Es la tesis hilemórfica de **Tomás de Aquino**: hay formas puras sin materia (ángeles, Dios).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#42"
+  },
+  {
+   "n": 43,
+   "curso": "Geografía",
+   "enunciado": "El segmento b corresponde a la distancia desde un punto cualquiera de la Tierra al meridiano 0°. La medida de 0° a 180° (de este a oeste) es:",
+   "opciones": {
+    "a": "altitud",
+    "b": "latitud",
+    "c": "longitud",
+    "d": "ecuador",
+    "e": "meridiano"
+   },
+   "clave": "c",
+   "solucion": "La distancia angular al meridiano de Greenwich es la **longitud** (0° a 180° E u O).",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-1_q43.jpg",
+   "id": "cepre-intensivo-2023-1#43"
+  },
+  {
+   "n": 44,
+   "curso": "Geografía",
+   "enunciado": "Es la zona continental en contacto con el mar de entradas y salidas; y corresponde al litoral costero; en el Perú, tenemos a Illescas en Piura, Ferrol en Ancash, Paracas en Ica, a estos se les conoce como ________.",
+   "opciones": {
+    "a": "bahías",
+    "b": "penínsulas",
+    "c": "puntas",
+    "d": "fosas",
+    "e": "zócalos"
+   },
+   "clave": "b",
+   "solucion": "Illescas, Ferrol y Paracas son **penínsulas** (tierra rodeada de mar por casi todos sus lados).",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-1_q44.jpg",
+   "id": "cepre-intensivo-2023-1#44"
+  },
+  {
+   "n": 45,
+   "curso": "Economía",
+   "enunciado": "Corresponde a la representación mental capaz de satisfacer necesidades. Es de carácter sicológico, resultado del instinto, la inversión o la casualidad.",
+   "opciones": {
+    "a": "deseo",
+    "b": "satisfacción",
+    "c": "esfuerzo físico",
+    "d": "sensación de carencia",
+    "e": "necesidad"
+   },
+   "clave": "a",
+   "solucion": "El **deseo** es la representación mental del medio que satisface una necesidad. La sensación de carencia es la necesidad misma.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#45"
+  },
+  {
+   "n": 46,
+   "curso": "Economía",
+   "enunciado": "Dentro de la clasificación de bienes económicos según su duración, las velas y los cigarros corresponden a bienes ________.",
+   "opciones": {
+    "a": "materiales",
+    "b": "intermedios",
+    "c": "de consumo",
+    "d": "inmuebles",
+    "e": "fungibles"
+   },
+   "clave": "e",
+   "solucion": "Según su **duración**, los bienes son fungibles (se acaban al primer uso) o no fungibles (duraderos). Velas y cigarros son **fungibles**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#46"
+  },
+  {
+   "n": 47,
+   "curso": "Economía",
+   "enunciado": "Dentro de los sectores productivos también llamados sectores económicos tenemos a las industrias (textilería, siderurgia, entre otros); estos corresponden al sector:",
+   "opciones": {
+    "a": "industrial",
+    "b": "transformacional",
+    "c": "secundario",
+    "d": "primario",
+    "e": "terciario"
+   },
+   "clave": "c",
+   "solucion": "Los sectores económicos son primario, **secundario** y terciario. La industria (que transforma) es el sector secundario.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#47"
+  },
+  {
+   "n": 48,
+   "curso": "Historia",
+   "enunciado": "En referencia al origen de la cultura peruana; Luis Guillermo Lumbreras sostiene que la cultura peruana recibió aportes culturales de diferentes culturas; corresponde a:",
+   "opciones": {
+    "a": "La teoría inmigracionista",
+    "b": "La teoría autoctonista",
+    "c": "La teoría hologenista",
+    "d": "La teoría ecléctica",
+    "e": "La teoría aloctonista"
+   },
+   "clave": "c",
+   "solucion": "Que la cultura andina se formó con elementos propios y aportes foráneos es la tesis **hologenista** (Kauffmann Doig; también Lumbreras).",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#48"
+  },
+  {
+   "n": 49,
+   "curso": "Historia",
+   "enunciado": "Según la periodificación de la historia; esta comienza desde:",
+   "opciones": {
+    "a": "aparición de la cacería",
+    "b": "aparición de la agricultura",
+    "c": "aparición de la ganadería",
+    "d": "invención de la escritura",
+    "e": "aleación de metales"
+   },
+   "clave": "d",
+   "solucion": "La **historia** comienza con la **invención de la escritura** (≈ 4000 a. C.).",
+   "puntua": true,
+   "imagen": "img/cepre-intensivo-2023-1_q49.jpg",
+   "id": "cepre-intensivo-2023-1#49"
+  },
+  {
+   "n": 50,
+   "curso": "Historia",
+   "enunciado": "Venció a los Chancas y estableció el Tahuantinsuyo en el Imperio incaico.",
+   "opciones": {
+    "a": "Pachacútec",
+    "b": "Túpac Inca Yupanqui",
+    "c": "Huayna Cápac",
+    "d": "Huáscar",
+    "e": "Atahualpa"
+   },
+   "clave": "a",
+   "solucion": "**Pachacútec** venció a los chancas (≈1438) e inició el Tahuantinsuyo.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#50"
+  },
+  {
+   "n": 51,
+   "curso": "Arte y Cultura",
+   "enunciado": "Los elementos de las artes escénicas son:",
+   "opciones": {
+    "a": "actores, escenarios y objetos.",
+    "b": "intérpretes, público, escenario y objetos.",
+    "c": "intérpretes, música, escenario y objetos",
+    "d": "intérpretes, bailarines y público.",
+    "e": "actores, público y objetos."
+   },
+   "clave": "b",
+   "solucion": "Toda arte escénica necesita **intérpretes, público, espacio escénico y objetos** (utilería). *(Clave por verificar.)*",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#51",
+   "verificar": true
+  },
+  {
+   "n": 52,
+   "curso": "Inglés",
+   "enunciado": "Choose the correct answer: Have you ever studied english?",
+   "opciones": {
+    "a": "Yes, I have",
+    "b": "Yes, I am",
+    "c": "Yes, I do",
+    "d": "Yes, you have",
+    "e": "Yes, I had"
+   },
+   "clave": "a",
+   "solucion": "Si se pregunta con *have* (presente perfecto), la respuesta corta es **Yes, I have**.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#52"
+  },
+  {
+   "n": 53,
+   "curso": "Quechua",
+   "enunciado": "¿Qué significa la siguiente frase en español? «Allinllachu kachkanki wawqichallay»",
+   "opciones": {
+    "a": "¡Hola!",
+    "b": "¿Estás bien hermano?",
+    "c": "¿Qué tal?",
+    "d": "Nos vemos otro día.",
+    "e": "¿Cómo te sientes mi querido hermano?"
+   },
+   "clave": "b",
+   "solucion": "*Allinllachu* = ¿bien?; *kachkanki* = estás; *wawqichallay* = hermanito. → ¿Estás bien, hermano?",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#53"
+  },
+  {
+   "n": 54,
+   "curso": "Educación Física",
+   "enunciado": "No es una característica de los deportes colectivos.",
+   "opciones": {
+    "a": "El deportista establece las normas o reglas de la disciplina a practicar.",
+    "b": "Existe una cooperación entre varias personas para lograr un objetivo en común.",
+    "c": "Permiten planificar jugadas o estrategias para el juego.",
+    "d": "Comparten tiempo y espacio durante la práctica deportiva.",
+    "e": "Fomentan el trabajo en equipo."
+   },
+   "clave": "a",
+   "solucion": "Las reglas las fijan las **federaciones o reglamentos**, no cada deportista.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#54"
+  },
+  {
+   "n": 55,
+   "curso": "Educación para el Trabajo",
+   "enunciado": "La empleabilidad se define como la ________.",
+   "opciones": {
+    "a": "capacidad mínima que tiene un candidato de conseguir un empleo de calidad y mantenerlo",
+    "b": "capacidad que tiene un candidato de conseguir un empleo de calidad, mantenerlo y mejorarlo en el tiempo",
+    "c": "capacidad que tiene un candidato de conseguir un empleo y si puede mejorarlo en el tiempo",
+    "d": "capacidad que tiene un candidato de conseguir un empleo, no es necesario mantenerlo, pero lo mejora con el tiempo",
+    "e": "capacidad que tiene un candidato de conseguir un empleo de calidad y no tiene la necesidad de mejorarlo con el tiempo"
+   },
+   "clave": "b",
+   "solucion": "**Empleabilidad**: conseguir un empleo de calidad, **mantenerlo y mejorarlo** en el tiempo.",
+   "puntua": true,
+   "id": "cepre-intensivo-2023-1#55"
+  },
+  {
+   "n": 56,
+   "curso": "Vocación Profesional",
+   "enunciado": "¿Te sientes motivado a realizar tus tareas en el momento indicado?",
+   "opciones": {
+    "a": "siempre",
+    "b": "casi siempre",
+    "c": "a veces",
+    "d": "casi nunca",
+    "e": "nunca"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-intensivo-2023-1#56"
+  },
+  {
+   "n": 57,
+   "curso": "Vocación Profesional",
+   "enunciado": "Cuando tiene que realizar un trabajo que implica pensar mucho, ¿evitas realizarlo?",
+   "opciones": {
+    "a": "siempre",
+    "b": "casi siempre",
+    "c": "a veces",
+    "d": "casi nunca",
+    "e": "nunca"
+   },
+   "clave": null,
+   "solucion": "Pregunta de opinión (vocacional / valores): no tiene respuesta correcta y no suma puntaje.",
+   "puntua": false,
+   "id": "cepre-intensivo-2023-1#57"
+  }
+ ],
+ "total": 57,
+ "puntuables": 55
+}

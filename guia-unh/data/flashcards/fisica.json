@@ -1,0 +1,59 @@
+{
+ "curso": "Física",
+ "tarjetas": [
+  {
+   "id": "fisica-c1",
+   "tipo": "concepto",
+   "frente": "MRU: cruzar un puente o túnel",
+   "reverso": "$v\\,t=L_{puente}+L_{móvil}$."
+  },
+  {
+   "id": "fisica-c2",
+   "tipo": "concepto",
+   "frente": "Máquina térmica ideal",
+   "reverso": "$\\eta=\\frac{W}{Q_1}=1-\\frac{T_2}{T_1}$."
+  },
+  {
+   "id": "fisica-c3",
+   "tipo": "concepto",
+   "frente": "Velocidad en gráfica x–t",
+   "reverso": "Pendiente de la recta."
+  },
+  {
+   "id": "ordinario-2024-I#33",
+   "tipo": "pregunta",
+   "frente": "Una máquina térmica, trabajando con un rendimiento de 50%, absorbe 300 cal de una fuente de calor en cada ciclo y desprende una cantidad Q de calor hacia un sumidero a la temperatura de 250 K. Halle Q y la temperatura de la fuente de calor.",
+   "reverso": "**c)** 150 cal; 500 K",
+   "rapida": "$W=\\eta Q_1=0{,}5(300)=150$ cal $\\Rightarrow Q_2=300-150=150$ cal.",
+   "fuente": "Examen Ordinario 2024-I · P33",
+   "imagen": "img/ordinario-2024-I_q33.jpg"
+  },
+  {
+   "id": "ordinario-2023-II#33",
+   "tipo": "pregunta",
+   "frente": "Un auto de 2,5 m de longitud que experimenta un MRU demora 6 s en pasar completamente por el puente (48,5 m). Determine su rapidez.",
+   "reverso": "**d)** 8,5 m/s",
+   "rapida": "Para pasar **completamente** recorre el puente más su propia longitud:",
+   "fuente": "Examen Ordinario 2023-II · P33",
+   "imagen": "img/ordinario-2023-II_q33.jpg"
+  },
+  {
+   "id": "especial-2022-I#14",
+   "tipo": "pregunta",
+   "frente": "La gráfica x–t mostrada indica el movimiento de un móvil, halle el valor de su velocidad.",
+   "reverso": "**e)** 2 km/h",
+   "rapida": "Pendiente de la gráfica posición-tiempo:",
+   "fuente": "Examen Especial 2022-I (Canal A-B) · P14",
+   "imagen": "img/especial-2022-I_q14.jpg"
+  },
+  {
+   "id": "especial-2021-II#14",
+   "tipo": "pregunta",
+   "frente": "Un vagón de 6 m de longitud se desplaza en MRU con una rapidez de 72 km/h, atraviesa un túnel en 2 s, ¿qué longitud mide el túnel?",
+   "reverso": "**e)** 34 m",
+   "rapida": "$72$ km/h $=20$ m/s. Para atravesarlo recorre túnel + vagón:",
+   "fuente": "Examen Especial 2021-II (Canal A y B) · P14",
+   "imagen": "img/especial-2021-II_q14.jpg"
+  }
+ ]
+}
