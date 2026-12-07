@@ -47,7 +47,7 @@
   function guiaHTML() {
     return `
     <section class="sec"><div class="card carta">
-      <p class="ded">Para ${esc(C.dedicatoria || "ti")}, de parte de un amigo de Katty 🧡</p>
+      <p class="ded">Para ${esc(C.dedicatoria || "ti")}, de parte de un amigo de Katty</p>
       <p>En algún momento, preparar a chicos y chicas para la universidad fue uno de mis pasatiempos favoritos. Preparé alumnos que postularon a diferentes universidades: algunos decidieron salir a estudiar fuera y muchos otros decidieron quedarse, estudiar aquí y seguir adelante.</p>
       <p>Al inicio, no todos los que ingresaron confiaban en sí mismos. Aun así, lo lograron. El motivo principal de esta guía es que <b>tú también ocupes una vacante en la universidad</b>. No es complicado si sigues una estrategia que combine tres cosas: <b>práctica, descanso y repetición</b>.</p>
       <p>Uno de los miedos más frecuentes al terminar el colegio es ingresar a la universidad. Atrás quedan las aventuras y anécdotas con el salón y esos amigos que sentimos como hermanos; algunas amistades se desvanecen y otras se forjan. Lo importante es cómo asumimos este reto: el conocimiento es poder.</p>
