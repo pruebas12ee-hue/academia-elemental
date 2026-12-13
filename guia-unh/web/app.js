@@ -41,7 +41,7 @@
 
   function header(back) {
     return `<header class="top">
-      ${back ? `<a class="back" href="${back}" aria-label="Volver">←</a>` : `<a class="logo" href="#/guia" aria-label="La guía"><img src="${MASCOTA}" alt=""></a>`}
+      ${back ? `<a class="back" href="${back}" aria-label="Volver">←</a>` : `<a class="logo${C.publicidad ? " marca" : ""}" href="#/guia" aria-label="La guía"><img src="${MASCOTA}" alt=""></a>`}
       <div class="ttl"><b>${esc(C.titulo)}</b><small>${user ? esc(user.nombre) : esc(C.subtitulo)}</small></div>
       ${user ? `<button class="ghost sm" id="salir">Salir</button>` : ""}
     </header>`;
@@ -71,7 +71,11 @@
         <article><h3>Ciclo Básico</h3><p class="dur"><b>6</b> semanas</p><p>Refuerza las bases de cada curso.</p></article>
       </div>
       <p class="center" style="margin:0"><a class="btn cta" href="${wa}" target="_blank" rel="noopener">Inscríbete por WhatsApp</a></p>
-    </div></section>`;
+    </div></section>
+    ${C.direccion ? `<section class="sec" id="ubicacion"><h2>¿Dónde estamos?</h2>
+      <p class="lead">📍 ${esc(C.direccion)} · <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(C.mapa || C.direccion)}" target="_blank" rel="noopener">Abrir en Google Maps</a></p>
+      <div class="card mapa"><iframe title="Ubicación de Academia Elemental en Google Maps" src="https://www.google.com/maps?q=${encodeURIComponent(C.mapa || C.direccion)}&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+    </section>` : ""}`;
   }
 
   // ---------- contenido de la guía (portada) ----------
@@ -114,7 +118,6 @@
         <li><span><b>Descansa (10 min):</b> lejos del celular y de los libros. Agua, estírate, respira.</span></li>
         <li><span><b>Corrige (30 min):</b> lee el solucionario de tus errores y de las que dejaste en blanco. Entiende el <i>por qué</i>.</span></li>
         <li><span><b>Repite (20 min):</b> pulsa «Repasar falladas» y vuelve a resolverlas sin mirar.</span></li>
-        <li><span><b>Al día siguiente:</b> empieza otra vez con las flashcards. Cada semana, intenta subir tu nota.</span></li>
       </ol>
     </section>`;
   }
@@ -132,7 +135,7 @@
           <h1>${C.portadaTitulo || "Tu vacante en la universidad <em>empieza aquí</em>"}</h1>
           <p>${B.examenes.length} exámenes pasados resueltos paso a paso, solucionario y flashcards por curso. Con una estrategia simple: práctica, descanso y repetición.</p>
           <div class="row"><a class="btn cta" href="#empezar">Empezar ahora</a><a class="btn ghost" href="#estrategia">Ver la estrategia</a></div></div>
-        ${C.foto ? `<figure class="foto-portada"><img src="${C.foto}" alt="Ingresante de Academia Elemental"><figcaption><b>academia</b> elemental <span>2027</span></figcaption></figure>`
+        ${C.foto ? `<figure class="foto-portada"><img src="${C.foto}" alt="${esc(C.ingresante ? C.ingresante.nombre + ', ingresante de Academia Elemental' : 'Ingresante de Academia Elemental')}">${C.ingresante ? `<figcaption class="ficha"><span class="puesto">${esc(C.ingresante.puesto)}</span><b>${esc(C.ingresante.nombre)}</b><small>${esc(C.ingresante.examen)}</small><span class="nota">Nota final <b>${esc(C.ingresante.nota)}</b></span></figcaption>` : `<figcaption><b>academia</b> elemental <span>2027</span></figcaption>`}</figure>`
                  : `<div class="gato"><img src="${MASCOTA}" alt="Gatito, la mascota de la guía"></div>`}
       </div></section>
       <main class="wrap">${guiaHTML()}
