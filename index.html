@@ -1,179 +1,41 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Academia Elemental 2027 · Admisión</title>
-  <meta name="description" content="Academia Elemental 2027: Ciclo Regular (10 semanas) y Ciclo Básico (6 semanas). Iniciamos el 3 y 10 de enero. Material propio y la mejor plana de docentes de Huancavelica, Huancayo y Lima.">
-  <link rel="icon" href="img/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilos.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academia Elemental 2027 · Exámenes pasados y flashcards</title>
+<meta name="description" content="Academia Elemental 2027: exámenes pasados de la UNH resueltos, solucionario y flashcards. Iniciamos el 3 y 10 de enero: Ciclo Regular (10 semanas) y Ciclo Básico (6 semanas). Material propio y la mejor plana de docentes de Huancavelica, Huancayo y Lima.">
+<meta name="theme-color" content="#10059F">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="guia-unh/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="guia-unh/web/styles.css">
 </head>
 <body>
-  <main>
-    <!-- PORTADA · ADMISIÓN 2027 -->
-    <section class="portada">
-      <div class="contenedor portada-in">
-        <figure class="ingresante">
-          <img class="ingresante-foto" src="img/ingresante-2027.webp" alt="Ingresante de Academia Elemental" width="800" height="1000">
-          <img class="ingresante-emblema" src="img/emblema.png" alt="" width="256" height="254">
-          <figcaption><b>academia</b> elemental <span>2027</span></figcaption>
-        </figure>
-        <div>
-          <span class="sello">Admisión 2027</span>
-          <h1>Academia Elemental <span>2027</span></h1>
-          <p class="portada-lema">Practica con <b>exámenes pasados</b> resueltos y repasa con <b>flashcards</b> de todos los cursos.</p>
-          <div class="accesos">
-            <a class="acceso" href="guia-unh/">
-              <span class="acceso-icono">📝</span>
-              <span><b>Exámenes pasados</b><small>8 exámenes UNH con solucionario</small></span>
-            </a>
-            <a class="acceso" href="guia-unh/#/flashcards">
-              <span class="acceso-icono">🃏</span>
-              <span><b>Flashcards</b><small>512 tarjetas · 26 cursos</small></span>
-            </a>
-          </div>
-          <ul class="inicios" aria-label="Fechas de inicio">
-            <li><small>Iniciamos</small><b>3 de enero</b></li>
-            <li><small>Iniciamos</small><b>10 de enero</b></li>
-          </ul>
-          <p>Material propio y la mejor plana de docentes de <b>Huancavelica, Huancayo y Lima</b>.</p>
-          <div class="acciones">
-            <a class="btn" id="btn-inscribete" href="#ciclos">Inscríbete</a>
-            <a class="btn btn-borde" href="#ciclos">Ver ciclos</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXÁMENES PASADOS Y FLASHCARDS (lo principal) -->
-    <section class="seccion" id="practica">
-      <div class="contenedor">
-        <div class="seccion-titulo">
-          <h2>Practica con exámenes pasados y flashcards</h2>
-          <p>Todo en un solo lugar para llegar listo al examen de admisión</p>
-        </div>
-        <div class="practica">
-          <article class="tarjeta practica-card">
-            <div class="practica-cabeza">
-              <span class="practica-icono">📝</span>
-              <div>
-                <h3>Exámenes pasados UNH</h3>
-                <p class="tenue">Cada pregunta con su clave y solución explicada paso a paso.</p>
-              </div>
-            </div>
-            <ul class="lista-examenes">
-              <li><span class="tipo cepre">CEPRE</span>I Examen CEPRE Ciclo Regular 2024-II</li>
-              <li><span class="tipo cepre">CEPRE</span>II Examen CEPRE Ciclo Regular 2024-II</li>
-              <li><span class="tipo ordinario">Ordinario</span>Examen Ordinario 2024-I</li>
-              <li><span class="tipo ordinario">Ordinario</span>Examen Ordinario 2023-II</li>
-              <li><span class="tipo cepre">CEPRE</span>I Examen CEPRE Ciclo Intensivo 2023</li>
-              <li><span class="tipo cepre">CEPRE</span>II Examen CEPRE Ciclo Intensivo 2023</li>
-              <li><span class="tipo especial">Especial</span>Examen Especial 2022-I</li>
-              <li><span class="tipo especial">Especial</span>Examen Especial 2021-II</li>
-            </ul>
-            <div class="practica-acciones">
-              <a class="btn" href="guia-unh/">Resolver exámenes pasados</a>
-              <a class="btn btn-borde" href="simulacros.html">Simulacros CEPRE con nota</a>
-            </div>
-          </article>
-          <article class="tarjeta practica-card">
-            <div class="practica-cabeza">
-              <span class="practica-icono">🃏</span>
-              <div>
-                <h3>Flashcards</h3>
-                <p class="tenue">512 tarjetas de conceptos clave para repasar rápido, curso por curso.</p>
-              </div>
-            </div>
-            <ul class="lista-cursos">
-              <li>Aptitud Comunicativa</li><li>Aptitud Lógico Matemática</li><li>Álgebra</li><li>Aritmética</li>
-              <li>Geometría</li><li>Trigonometría</li><li>Física</li><li>Química</li><li>Biología</li>
-              <li>Lenguaje</li><li>Literatura</li><li>Historia</li><li>Geografía</li><li>Economía</li>
-              <li>Filosofía</li><li>Inglés</li><li>Quechua</li><li class="mas">y 9 cursos más</li>
-            </ul>
-            <button class="flash-demo" type="button" aria-label="Voltear tarjeta de ejemplo">
-              <span class="flash-cara frente"><small>Biología · toca para voltear</small><b>Nucléolo</b></span>
-              <span class="flash-cara reverso"><small>Respuesta</small><b>Forma ribosomas (ARNr).</b></span>
-            </button>
-            <div class="practica-acciones">
-              <a class="btn btn-azul" href="guia-unh/#/flashcards">Repasar con flashcards</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CICLOS: si Supabase está conectado, js/inicio.js los reemplaza por los de la base de datos -->
-    <section class="seccion" id="ciclos">
-      <div class="contenedor">
-        <div class="seccion-titulo">
-          <h2>Ciclos 2027</h2>
-          <p>Iniciamos el 3 y el 10 de enero</p>
-        </div>
-        <div class="rejilla ciclos-2027" id="lista-ciclos">
-          <article class="tarjeta ciclo" data-estado="abierto">
-            <span class="etiqueta abierto">Inscripciones abiertas</span>
-            <h3>Ciclo Regular</h3>
-            <p class="duracion"><b>10</b> semanas</p>
-            <p class="tenue" style="margin:0">Preparación completa de todos los cursos, con material propio y simulacros tipo examen.</p>
-            <dl>
-              <dt>Inicios</dt><dd>3 y 10 de enero de 2027</dd>
-              <dt>Duración</dt><dd>10 semanas</dd>
-            </dl>
-          </article>
-          <article class="tarjeta ciclo" data-estado="abierto">
-            <span class="etiqueta abierto">Inscripciones abiertas</span>
-            <h3>Ciclo Básico</h3>
-            <p class="duracion"><b>6</b> semanas</p>
-            <p class="tenue" style="margin:0">Refuerza las bases de cada curso para llegar con confianza al examen.</p>
-            <dl>
-              <dt>Inicios</dt><dd>3 y 10 de enero de 2027</dd>
-              <dt>Duración</dt><dd>6 semanas</dd>
-            </dl>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- POR QUÉ ELEGIRNOS -->
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="seccion-titulo"><h2>¿Por qué Academia Elemental?</h2></div>
-        <div class="rejilla">
-          <div class="tarjeta beneficio">
-            <div class="icono">📚</div>
-            <h3>Material propio</h3>
-            <p>Separatas y ejercicios elaborados por nuestros docentes, pensados para el examen de admisión.</p>
-          </div>
-          <div class="tarjeta beneficio">
-            <div class="icono">👨‍🏫</div>
-            <h3>La mejor plana docente</h3>
-            <p>Profesores de Huancavelica, Huancayo y Lima con experiencia en preparación preuniversitaria.</p>
-          </div>
-          <div class="tarjeta beneficio">
-            <div class="icono">⏱</div>
-            <h3>Simulacros reales</h3>
-            <p>Exámenes pasados con el mismo tiempo y formato, nota al instante y revisión de cada pregunta.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="banda">
-          <div>
-            <h2>¿Listo para ponerte a prueba?</h2>
-            <p>55 preguntas · 1 hora 30 minutos · nota sobre 20</p>
-          </div>
-          <a class="btn btn-azul" href="simulacros.html">Empezar simulacro</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <script type="module" src="js/inicio.js"></script>
+<!-- La página principal usa la misma aplicación que /guia-unh/,
+     pero con la publicidad de la academia en lugar de la dedicatoria. -->
+<div id="app"><p style="padding:2rem">Cargando…</p></div>
+<script src="guia-unh/web/config.js"></script>
+<script>
+  Object.assign(window.CONFIG, {
+    base: "guia-unh/",                       // carpeta de las imágenes de las preguntas
+    publicidad: true,                        // muestra la publicidad en vez de la dedicatoria
+    titulo: "Academia Elemental 2027",
+    subtitulo: "Exámenes pasados · Flashcards",
+    kicker: "Admisión 2027 · Iniciamos 3 y 10 de enero",
+    portadaTitulo: "Academia Elemental <em>2027</em>",
+    mascota: "../img/emblema.png",
+    foto: "../img/ingresante-2027.webp",
+    whatsapp: "51951010052",
+    enlacesPie: ' · <a href="simulacros.html">Simulacros CEPRE</a>',
+  });
+</script>
+<script src="guia-unh/data/bundle.js"></script>
+<script src="guia-unh/web/storage.js"></script>
+<script defer src="guia-unh/web/app.js"></script>
 </body>
 </html>

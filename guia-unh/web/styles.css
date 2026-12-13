@@ -135,3 +135,26 @@ input:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px #fd8c2c
 details>summary{cursor:pointer}
 @media (max-width:720px){.portada .in{grid-template-columns:1fr;text-align:center;padding-top:1.6rem}.portada .gato{order:-1;width:min(190px,55vw)}.portada p{margin-inline:auto}.portada .row{justify-content:center}}
 @media (max-width:520px){.wrap{padding:.7rem}.score .big{font-size:2.8rem}.cbar{grid-template-columns:1fr 60px 40px}}
+
+/* ---------- modo publicidad (página principal de la academia) ---------- */
+.portada .foto-portada{position:relative;margin:0 0 1.2rem;justify-self:center;width:min(330px,80vw);order:-1}
+.portada .foto-portada img{display:block;width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:top center;background:#fff;border-radius:24px;border:6px solid #fff;box-shadow:0 0 0 6px var(--orange),0 20px 50px #0006}
+.portada .foto-portada figcaption{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);white-space:nowrap;background:#fff;color:var(--navy);font-family:var(--head);font-weight:700;padding:.45rem 1.1rem;border-radius:999px;box-shadow:0 10px 26px #0004}
+.portada .foto-portada figcaption b{color:var(--orange)}
+.portada .foto-portada figcaption span{background:var(--navy);color:#fff;border-radius:999px;padding:.05rem .55rem;margin-left:.2rem}
+.portada .in:has(.foto-portada){grid-template-columns:1fr 1.4fr}
+.publi{border-left:6px solid var(--orange);padding:1.4rem}
+.publi-cabeza{display:flex;gap:1rem;align-items:center;margin-bottom:1rem}
+.publi-logo{width:76px;height:76px;flex:none;border-radius:50%;background:#fff;border:3px solid var(--orange);padding:6px}
+.publi-cabeza h2{margin:.3rem 0 0;font-size:1.6rem}.publi-cabeza h2 em{font-style:normal;color:var(--orange)}.publi-cabeza p{margin:0}
+.publi-sello{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;padding:.2rem .65rem;border-radius:999px}
+.publi-inicios{display:flex;flex-wrap:wrap;gap:.7rem;margin:0 0 1rem}
+.publi-inicios div{background:var(--navy);color:#fff;border-radius:14px;padding:.5rem 1rem;display:flex;flex-direction:column;line-height:1.2}
+.publi-inicios small{color:#ffd2ab;font-weight:800;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em}.publi-inicios b{font-family:var(--head);font-size:1.25rem}
+.publi-puntos{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.5rem}
+.publi-puntos li{display:flex;gap:.7rem;align-items:flex-start}.publi-puntos span{font-size:1.3rem;line-height:1.4}.publi-puntos p{margin:0}
+.publi-ciclos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:.8rem;margin:0 0 1.1rem}
+.publi-ciclos article{background:var(--orange-soft);border:1px solid var(--line);border-top:5px solid var(--orange);border-radius:14px;padding:.8rem 1rem}
+.publi-ciclos article:nth-child(2){background:var(--navy-soft);border-top-color:var(--navy)}
+.publi-ciclos h3{margin:0}.publi-ciclos p{margin:0}.publi-ciclos .dur{color:var(--orange-txt);font-weight:700}.publi-ciclos .dur b{font-family:var(--head);font-size:2rem;margin-right:.2rem}
+@media (max-width:720px){.portada .in:has(.foto-portada){grid-template-columns:1fr}.publi-cabeza{flex-direction:column;text-align:center}}

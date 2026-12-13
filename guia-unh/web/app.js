@@ -30,22 +30,54 @@
   const fmtFecha = iso => iso ? new Date(iso).toLocaleString("es-PE", { dateStyle: "short", timeStyle: "short" }) : "";
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const nota = (pts, max) => max ? Math.round((pts / max) * C.escalaNota * 10) / 10 : 0;
-  function render(html) { app.innerHTML = html; mathify(app); window.scrollTo(0, 0); }
+  function render(html) { if (BASE) html = html.replace(/src="(?!https?:|data:|\/)/g, `src="${BASE}`); app.innerHTML = html; mathify(app); window.scrollTo(0, 0); }
   const go = h => { location.hash = h; };
+  // Modo "publicidad" (página principal de la academia): ver index.html de la raíz
+  const BASE = C.base || "";
+  const MASCOTA = C.mascota || "img/gatito.png";
+  const PIE = () => C.publicidad
+    ? `Academia Elemental 2027${C.whatsapp ? ` · <a href="https://wa.me/${C.whatsapp}" target="_blank" rel="noopener">WhatsApp</a>` : ""}${C.enlacesPie || ""}`
+    : `Hecho con cariño para ${esc(C.dedicatoria || "ti")}`;
 
   function header(back) {
     return `<header class="top">
-      ${back ? `<a class="back" href="${back}" aria-label="Volver">←</a>` : `<a class="logo" href="#/guia" aria-label="La guía"><img src="img/gatito.png" alt=""></a>`}
+      ${back ? `<a class="back" href="${back}" aria-label="Volver">←</a>` : `<a class="logo" href="#/guia" aria-label="La guía"><img src="${MASCOTA}" alt=""></a>`}
       <div class="ttl"><b>${esc(C.titulo)}</b><small>${user ? esc(user.nombre) : esc(C.subtitulo)}</small></div>
       ${user ? `<button class="ghost sm" id="salir">Salir</button>` : ""}
     </header>`;
   }
-  const tabs = on => `<nav class="tabs">${[["guia", "🐾 La guía"], ["inicio", "Exámenes"], ["flashcards", "Flashcards"], ["historial", "Mi historial"]]
+  const tabs = on => `<nav class="tabs">${[["guia", C.publicidad ? "Inicio" : "🐾 La guía"], ["inicio", "Exámenes"], ["flashcards", "Flashcards"], ["historial", "Mi historial"]]
     .map(([h, t]) => `<a ${on === h ? 'class="on"' : ""} href="#/${h}">${t}</a>`).join("")}</nav>`;
+
+  // ---------- publicidad de la academia (reemplaza a la dedicatoria) ----------
+  function publicidadHTML() {
+    const wa = C.whatsapp ? `https://wa.me/${C.whatsapp}?text=${encodeURIComponent("Hola, quiero información sobre los ciclos 2027 de Academia Elemental.")}` : "#";
+    return `
+    <section class="sec" id="ciclos"><div class="card publi">
+      <div class="publi-cabeza">
+        <img class="publi-logo" src="../img/emblema.png" alt="Academia Elemental">
+        <div><span class="publi-sello">Admisión 2027</span>
+          <h2>Academia Elemental <em>2027</em></h2>
+          <p class="muted">Alta educación, futuro a la acción.</p></div>
+      </div>
+      <div class="publi-inicios"><div><small>Iniciamos</small><b>3 de enero</b></div><div><small>Iniciamos</small><b>10 de enero</b></div></div>
+      <ul class="publi-puntos">
+        <li><span>📚</span><p><b>Material propio</b>, elaborado por nuestros docentes y pensado para el examen de admisión.</p></li>
+        <li><span>👨‍🏫</span><p><b>La mejor plana de docentes</b> de Huancavelica, Huancayo y Lima.</p></li>
+        <li><span>📝</span><p><b>Exámenes pasados y flashcards</b> en esta misma página para practicar y repasar.</p></li>
+      </ul>
+      <div class="publi-ciclos">
+        <article><h3>Ciclo Regular</h3><p class="dur"><b>10</b> semanas</p><p>Preparación completa de todos los cursos.</p></article>
+        <article><h3>Ciclo Básico</h3><p class="dur"><b>6</b> semanas</p><p>Refuerza las bases de cada curso.</p></article>
+      </div>
+      <p class="center" style="margin:0"><a class="btn cta" href="${wa}" target="_blank" rel="noopener">Inscríbete por WhatsApp</a></p>
+    </div></section>`;
+  }
 
   // ---------- contenido de la guía (portada) ----------
   function guiaHTML() {
     return `
+    ${C.publicidad ? publicidadHTML() : `
     <section class="sec"><div class="card carta">
       <p class="ded">Para ${esc(C.dedicatoria || "ti")}, de parte de un amigo de Katty</p>
       <p>En algún momento, preparar a chicos y chicas para la universidad fue uno de mis pasatiempos favoritos. Preparé alumnos que postularon a diferentes universidades: algunos decidieron salir a estudiar fuera y muchos otros decidieron quedarse, estudiar aquí y seguir adelante.</p>
@@ -53,7 +85,7 @@
       <p>Uno de los miedos más frecuentes al terminar el colegio es ingresar a la universidad. Atrás quedan las aventuras y anécdotas con el salón y esos amigos que sentimos como hermanos; algunas amistades se desvanecen y otras se forjan. Lo importante es cómo asumimos este reto: el conocimiento es poder.</p>
       <p>Un examen de admisión es como un <b>juego de estrategia</b>, y para jugarlo bien tienes que controlar tres tiempos: el tiempo de estudio, el tiempo libre y el tiempo para repetir lo aprendido.</p>
       <p class="firma">¡Tú puedes! 🐾</p>
-    </div></section>
+    </div></section>`}
 
     <section class="sec" id="estrategia"><h2>La estrategia: tres tiempos</h2>
       <p class="lead">Cada día que estudies, recorre este ciclo. No hace falta estudiar 10 horas: hace falta ser constante.</p>
@@ -96,11 +128,12 @@
   async function vLogin() {
     render(`${header()}
       <section class="portada"><div class="in">
-        <div><span class="kicker">Guía personal · UNH Canal B</span>
-          <h1>Tu vacante en la universidad <em>empieza aquí</em></h1>
+        <div><span class="kicker">${esc(C.kicker || "Guía personal · UNH Canal B")}</span>
+          <h1>${C.portadaTitulo || "Tu vacante en la universidad <em>empieza aquí</em>"}</h1>
           <p>${B.examenes.length} exámenes pasados resueltos paso a paso, solucionario y flashcards por curso. Con una estrategia simple: práctica, descanso y repetición.</p>
           <div class="row"><a class="btn cta" href="#empezar">Empezar ahora</a><a class="btn ghost" href="#estrategia">Ver la estrategia</a></div></div>
-        <div class="gato"><img src="img/gatito.png" alt="Gatito, la mascota de la guía"></div>
+        ${C.foto ? `<figure class="foto-portada"><img src="${C.foto}" alt="Ingresante de Academia Elemental"><figcaption><b>academia</b> elemental <span>2027</span></figcaption></figure>`
+                 : `<div class="gato"><img src="${MASCOTA}" alt="Gatito, la mascota de la guía"></div>`}
       </div></section>
       <main class="wrap">${guiaHTML()}
       <section class="sec narrow" style="margin-inline:auto" id="empezar"><form id="f" class="card form entrar">
@@ -109,7 +142,7 @@
         <label>Código o DNI <span class="muted">(opcional, para distinguirte)</span><input name="codigo" placeholder="Ej.: 74512345"></label>
         <button class="cta">Empezar</button>
       </form></section></main>
-      <footer class="pie"><img src="img/gatito.png" alt=""> Hecho con cariño para ${esc(C.dedicatoria || "ti")} · <a href="#/admin" class="muted">Administrador</a></footer>`);
+      <footer class="pie"><img src="${MASCOTA}" alt=""> ${PIE()} · <a href="#/admin" class="muted">Administrador</a></footer>`);
     $("#f").onsubmit = async e => {
       e.preventDefault(); const fd = new FormData(e.target);
       user = await Store.upsertUser({ nombre: fd.get("nombre"), codigo: fd.get("codigo") });
@@ -120,7 +153,7 @@
   function vGuia() {
     render(`${header()}<main class="wrap">${tabs("guia")}${guiaHTML()}
       <p class="center"><a class="btn cta" href="#/inicio">Empezar a practicar</a></p></main>
-      <footer class="pie"><img src="img/gatito.png" alt=""> Hecho con cariño para ${esc(C.dedicatoria || "ti")}</footer>`);
+      <footer class="pie"><img src="${MASCOTA}" alt=""> ${PIE()}</footer>`);
   }
 
   async function vInicio() {
@@ -128,7 +161,7 @@
     const best = {}; ats.forEach(a => { if (!best[a.examId] || a.nota > best[a.examId].nota) best[a.examId] = a; });
     render(`${header()}<main class="wrap">
       ${tabs("inicio")}
-      <div class="tip"><img src="img/gatito.png" alt=""><p><b>Práctica:</b> la solución se muestra <b>al terminar</b> cada examen. Puedes repetirlo las veces que quieras y luego repasar solo las falladas.</p></div>
+      <div class="tip"><img src="${MASCOTA}" alt=""><p><b>Práctica:</b> la solución se muestra <b>al terminar</b> cada examen. Puedes repetirlo las veces que quieras y luego repasar solo las falladas.</p></div>
       <div class="grid">${B.examenes.map(e => {
         const b = best[e.id]; return `<article class="card exam">
           <span class="tag ${e.tipo.toLowerCase()}">${esc(e.tipo)}</span>
@@ -248,7 +281,7 @@
     const prog = await Store.getFlash(user.id);
     render(`${header()}<main class="wrap">
       ${tabs("flashcards")}
-      <div class="tip"><img src="img/gatito.png" alt=""><p><b>Repetición:</b> toca la tarjeta para voltearla. Marca «Lo sé» o «Repasar»: las que repases vuelven a salir.</p></div>
+      <div class="tip"><img src="${MASCOTA}" alt=""><p><b>Repetición:</b> toca la tarjeta para voltearla. Marca «Lo sé» o «Repasar»: las que repases vuelven a salir.</p></div>
       <div class="grid sm">${B.mazos.map(m => { const sab = m.tarjetas.filter(t => (prog[t.id]?.ok || 0) > (prog[t.id]?.mal || 0)).length;
         return `<a class="card deck" href="#/flashcards/${m.slug}"><h3>${esc(m.curso)}</h3>
           <p class="muted">${m.tarjetas.length} tarjetas</p><div class="prog"><i style="width:${(sab / m.tarjetas.length) * 100}%"></i></div>
