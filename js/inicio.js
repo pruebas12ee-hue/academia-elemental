@@ -17,6 +17,9 @@ if (CONTACTO.whatsapp) {
   btn.rel = 'noopener';
 }
 
+// Tarjeta de ejemplo: se voltea al tocarla
+document.querySelector('.flash-demo')?.addEventListener('click', (e) => e.currentTarget.classList.toggle('volteada'));
+
 // En modo demostración se quedan los ciclos 2027 escritos en index.html.
 if (!MODO_DEMO) try {
   const ciclos = (await db.listarCiclos())
