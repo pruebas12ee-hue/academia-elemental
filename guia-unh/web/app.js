@@ -35,6 +35,9 @@
   // Modo "publicidad" (página principal de la academia): ver index.html de la raíz
   const BASE = C.base || "";
   const MASCOTA = C.mascota || "img/gatito.png";
+  const TEL = () => C.telefono ? `<a class="tel-grande" href="tel:+51${C.telefono.replace(/\D/g, "")}">📞 ${esc(C.telefono)}</a>` : "";
+  const AYUDA = () => C.telefono ? `<div class="ayuda-tel"><p>¿No puedes entrar o tienes dudas? Llámanos o escríbenos:</p>
+      <div class="row center">${TEL()}${C.whatsapp ? `<a class="btn ok sm" href="https://wa.me/${C.whatsapp}" target="_blank" rel="noopener">WhatsApp</a>` : ""}</div></div>` : "";
   const PIE = () => C.publicidad
     ? `Academia Elemental 2027${C.whatsapp ? ` · <a href="https://wa.me/${C.whatsapp}" target="_blank" rel="noopener">WhatsApp</a>` : ""}${C.enlacesPie || ""}`
     : `Hecho con cariño para ${esc(C.dedicatoria || "ti")}`;
@@ -192,8 +195,9 @@
         <label>Tu nombre<input name="nombre" required autocomplete="name" placeholder="Ej.: Ana Quispe"></label>
         <label>Código o DNI <span class="muted">(opcional, para distinguirte)</span><input name="codigo" placeholder="Ej.: 74512345"></label>
         <button class="cta">Empezar</button>
+        ${C.telefono ? `<p class="ayuda-form">¿No puedes entrar? Llama o escribe al <a href="tel:+51${C.telefono.replace(/\D/g, "")}"><b>${esc(C.telefono)}</b></a></p>` : ""}
       </form></section></main>
-      <footer class="pie"><img src="${MASCOTA}" alt=""> ${PIE()} · <a href="#/admin" class="muted">Administrador</a></footer>`);
+      <footer class="pie">${C.publicidad ? AYUDA() : ""}<img src="${MASCOTA}" alt=""> ${PIE()} · <a href="#/admin" class="muted">Administrador</a></footer>`);
     $("#f").onsubmit = async e => {
       e.preventDefault(); const fd = new FormData(e.target);
       user = await Store.upsertUser({ nombre: fd.get("nombre"), codigo: fd.get("codigo") });
@@ -204,7 +208,7 @@
   function vGuia() {
     render(`${header()}<main class="wrap">${tabs("guia")}${guiaHTML()}
       <p class="center"><a class="btn cta" href="#/inicio">Empezar a practicar</a></p></main>
-      <footer class="pie"><img src="${MASCOTA}" alt=""> ${PIE()}</footer>`);
+      <footer class="pie">${C.publicidad ? AYUDA() : ""}<img src="${MASCOTA}" alt=""> ${PIE()}</footer>`);
   }
 
   async function vInicio() {
