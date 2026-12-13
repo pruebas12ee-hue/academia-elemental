@@ -67,14 +67,22 @@
         <li><span>📝</span><p><b>Exámenes pasados y flashcards</b> en esta misma página para practicar y repasar.</p></li>
       </ul>
       <div class="publi-ciclos">
-        <article><h3>Ciclo Regular</h3><p class="dur"><b>10</b> semanas</p><p>Preparación completa de todos los cursos.</p></article>
-        <article><h3>Ciclo Básico</h3><p class="dur"><b>6</b> semanas</p><p>Refuerza las bases de cada curso.</p></article>
+        <article><h3>Ciclo Regular</h3><p class="dur"><b>10</b> semanas</p>
+          <p>Orientado al <b>próximo examen de admisión por áreas</b>.</p></article>
+        <article><h3>Ciclo Básico</h3><p class="dur"><b>6</b> semanas</p>
+          <p>Cursos básicos de ciencias:</p>
+          <ul class="publi-cursos"><li>Aritmética</li><li>Álgebra</li><li>Geometría</li><li>Trigonometría</li><li>Física</li><li>Química</li><li>Biología</li></ul>
+          <p>Orientado a quienes quieran <b>fortalecer sus conocimientos</b> y adquirir <b>mayor confianza</b> en los cursos elementales.</p></article>
       </div>
-      <p class="center" style="margin:0"><a class="btn cta" href="${wa}" target="_blank" rel="noopener">Inscríbete por WhatsApp</a></p>
+      <div class="row center"><a class="btn cta" href="${wa}" target="_blank" rel="noopener">Inscríbete por WhatsApp</a>${C.direccion ? `<a class="btn ghost" href="#ubicacion">📍 Cómo llegar</a>` : ""}</div>
     </div></section>
     ${C.direccion ? `<section class="sec" id="ubicacion"><h2>¿Dónde estamos?</h2>
-      <p class="lead">📍 ${esc(C.direccion)} · <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(C.mapa || C.direccion)}" target="_blank" rel="noopener">Abrir en Google Maps</a></p>
-      <div class="card mapa"><iframe title="Ubicación de Academia Elemental en Google Maps" src="https://www.google.com/maps?q=${encodeURIComponent(C.mapa || C.direccion)}&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+      <p class="lead">📍 ${esc(C.direccion)}</p>
+      <div class="row" style="margin:0 0 1rem">
+        <a class="btn cta" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(C.mapa || C.direccion)}" target="_blank" rel="noopener">🧭 Cómo llegar</a>
+        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(C.mapa || C.direccion)}" target="_blank" rel="noopener">Ver en Google Maps</a>
+      </div>
+      <div class="card mapa"><iframe title="Ubicación de Academia Elemental en Google Maps" src="https://www.google.com/maps?q=${encodeURIComponent(C.mapa || C.direccion)}&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
     </section>` : ""}`;
   }
 
