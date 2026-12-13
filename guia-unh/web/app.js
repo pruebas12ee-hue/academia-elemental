@@ -85,6 +85,15 @@
     </section>` : ""}`;
   }
 
+  // ---------- adornos navideños de la portada (C.navidad = true) ----------
+  function navidadHTML() {
+    const colores = ["r", "v", "a", "n"];
+    const luces = Array.from({ length: 28 }, (_, i) => `<i class="${colores[i % 4]}" style="animation-delay:${(i % 4) * .35}s"></i>`).join("");
+    const copos = Array.from({ length: 26 }, (_, i) =>
+      `<span style="left:${(i * 37) % 100}%;animation-duration:${7 + (i * 13) % 9}s;animation-delay:-${(i * 7) % 11}s;font-size:${.7 + ((i * 5) % 7) / 10}rem">❄</span>`).join("");
+    return `<div class="luces" aria-hidden="true">${luces}</div><div class="nieve" aria-hidden="true">${copos}</div>`;
+  }
+
   // ---------- detalle de los ciclos (página principal) ----------
   function ciclosHTML() {
     const incluye = `<li>Material propio</li><li>Docentes de Huancavelica, Huancayo y Lima</li><li>Exámenes pasados con solucionario</li><li>Flashcards por curso</li>`;
@@ -169,12 +178,12 @@
   // ---------- pantallas ----------
   async function vLogin() {
     render(`${header()}
-      <section class="portada"><div class="in">
-        <div><span class="kicker">${esc(C.kicker || "Guía personal · UNH Canal B")}</span>
+      <section class="portada${C.navidad ? " navidad" : ""}">${C.navidad ? navidadHTML() : ""}<div class="in">
+        <div>${C.navidad ? `<span class="navidad-cinta">🎄 ¡Feliz Navidad! Empieza el 2027 con todo</span>` : ""}<span class="kicker">${esc(C.kicker || "Guía personal · UNH Canal B")}</span>
           <h1>${C.portadaTitulo || "Tu vacante en la universidad <em>empieza aquí</em>"}</h1>
           <p>${B.examenes.length} exámenes pasados resueltos paso a paso, solucionario y flashcards por curso. Con una estrategia simple: práctica, descanso y repetición.</p>
           <div class="row"><a class="btn cta" href="#empezar">Empezar ahora</a><a class="btn ghost" href="#estrategia">Ver la estrategia</a></div></div>
-        ${C.foto ? `<figure class="foto-portada"><img src="${C.foto}" alt="${esc(C.ingresante ? C.ingresante.nombre + ', ingresante de Academia Elemental' : 'Ingresante de Academia Elemental')}">${C.ingresante ? `<figcaption class="ficha"><span class="puesto">${esc(C.ingresante.puesto)}</span><b>${esc(C.ingresante.nombre)}</b>${C.ingresante.carrera ? `<span class="carrera">${esc(C.ingresante.carrera)}</span>` : ""}<small>${esc(C.ingresante.examen)}</small><span class="nota">Nota final <b>${esc(C.ingresante.nota)}</b></span></figcaption>` : `<figcaption><b>academia</b> elemental <span>2027</span></figcaption>`}</figure>`
+        ${C.foto ? `<figure class="foto-portada">${C.navidad ? `<span class="navidad-adorno" aria-hidden="true">🎄</span>` : ""}<img src="${C.foto}" alt="${esc(C.ingresante ? C.ingresante.nombre + ', ingresante de Academia Elemental' : 'Ingresante de Academia Elemental')}">${C.ingresante ? `<figcaption class="ficha"><span class="puesto">${esc(C.ingresante.puesto)}</span><b>${esc(C.ingresante.nombre)}</b>${C.ingresante.carrera ? `<span class="carrera">${esc(C.ingresante.carrera)}</span>` : ""}<small>${esc(C.ingresante.examen)}</small><span class="nota">Nota final <b>${esc(C.ingresante.nota)}</b></span></figcaption>` : `<figcaption><b>academia</b> elemental <span>2027</span></figcaption>`}</figure>`
                  : `<div class="gato"><img src="${MASCOTA}" alt="Gatito, la mascota de la guía"></div>`}
       </div></section>
       <main class="wrap">${guiaHTML()}
