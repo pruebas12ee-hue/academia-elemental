@@ -70,10 +70,9 @@
         <article><h3>Ciclo Regular</h3><p class="dur"><b>10</b> semanas</p>
           <p>Orientado al <b>próximo examen de admisión por áreas</b>.</p></article>
         <article><h3>Ciclo Básico</h3><p class="dur"><b>6</b> semanas</p>
-          <p>Cursos básicos de ciencias:</p>
-          <ul class="publi-cursos"><li>Aritmética</li><li>Álgebra</li><li>Geometría</li><li>Trigonometría</li><li>Física</li><li>Química</li><li>Biología</li></ul>
-          <p>Orientado a quienes quieran <b>fortalecer sus conocimientos</b> y adquirir <b>mayor confianza</b> en los cursos elementales.</p></article>
+          <p>Cursos básicos de ciencias para ganar <b>confianza</b> en los cursos elementales.</p></article>
       </div>
+      <p class="center" style="margin:0 0 .6rem"><a href="#nuestros-ciclos">Ver el detalle de cada ciclo ↓</a></p>
       <div class="row center"><a class="btn cta" href="${wa}" target="_blank" rel="noopener">Inscríbete por WhatsApp</a>${C.direccion ? `<a class="btn ghost" href="#ubicacion">📍 Cómo llegar</a>` : ""}</div>
     </div></section>
     ${C.direccion ? `<section class="sec" id="ubicacion"><h2>¿Dónde estamos?</h2>
@@ -84,6 +83,37 @@
       </div>
       <div class="card mapa"><iframe title="Ubicación de Academia Elemental en Google Maps" src="https://www.google.com/maps?q=${encodeURIComponent(C.mapa || C.direccion)}&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
     </section>` : ""}`;
+  }
+
+  // ---------- detalle de los ciclos (página principal) ----------
+  function ciclosHTML() {
+    const incluye = `<li>Material propio</li><li>Docentes de Huancavelica, Huancayo y Lima</li><li>Exámenes pasados con solucionario</li><li>Flashcards por curso</li>`;
+    return `
+    <section class="sec" id="nuestros-ciclos"><h2>Nuestros ciclos 2027</h2>
+      <p class="lead">Elige el ciclo que va contigo. Iniciamos el <b>3</b> y el <b>10 de enero</b>.</p>
+      <div class="ciclos-det">
+        <article class="card ciclo-det regular">
+          <div class="cd-cabeza"><h3>Ciclo Regular</h3><span class="cd-dur"><b>10</b> semanas</span></div>
+          <p class="cd-orienta">Orientado al <b>próximo examen de admisión por áreas</b>.</p>
+          <dl>
+            <dt>¿Para quién?</dt><dd>Para quienes postulan en el próximo examen de admisión y quieren prepararse con todo.</dd>
+            <dt>Cursos</dt><dd>Los cursos del área a la que postulas.</dd>
+            <dt>Inicio</dt><dd>3 y 10 de enero de 2027</dd>
+          </dl>
+          <h4>Incluye</h4><ul class="cd-incluye">${incluye}</ul>
+        </article>
+        <article class="card ciclo-det basico">
+          <div class="cd-cabeza"><h3>Ciclo Básico</h3><span class="cd-dur"><b>6</b> semanas</span></div>
+          <p class="cd-orienta">Cursos <b>básicos de ciencias</b>.</p>
+          <dl>
+            <dt>¿Para quién?</dt><dd>Para quienes quieren fortalecer sus conocimientos y adquirir mayor confianza en los cursos elementales.</dd>
+            <dt>Cursos</dt><dd><ul class="publi-cursos"><li>Aritmética</li><li>Álgebra</li><li>Geometría</li><li>Trigonometría</li><li>Física</li><li>Química</li><li>Biología</li></ul></dd>
+            <dt>Inicio</dt><dd>3 y 10 de enero de 2027</dd>
+          </dl>
+          <h4>Incluye</h4><ul class="cd-incluye">${incluye}</ul>
+        </article>
+      </div>
+    </section>`;
   }
 
   // ---------- contenido de la guía (portada) ----------
@@ -109,7 +139,7 @@
         <article class="card pilar p2"><div class="ico">☕</div><h3>2 · Descanso</h3>
           <p>El cerebro fija lo aprendido mientras descansa. Descansar también es parte del plan.</p>
           <ul><li>Bloques de 50 min de estudio + 10 min de pausa.</li><li>Duerme bien, sal con tus amigos y muévete un poco.</li></ul>
-          <a class="btn ghost" href="#estrategia-dia">Ver el plan del día</a></article>
+          ${C.publicidad ? `<a class="btn ghost" href="#nuestros-ciclos">Ver los ciclos</a>` : `<a class="btn ghost" href="#estrategia-dia">Ver el plan del día</a>`}</article>
         <article class="card pilar p3"><div class="ico">🔁</div><h3>3 · Repetición</h3>
           <p>Lo que repites a los pocos días se queda para siempre. Repasa justo lo que te cuesta.</p>
           <ul><li>Usa <b>«Repasar falladas»</b> después de cada examen.</li><li>Las <b>flashcards</b> que marcas «Repasar» vuelven a salir.</li></ul>
@@ -118,6 +148,7 @@
       <div class="ciclo"><span class="c1">Práctica</span><i>→</i><span class="c2">Descanso</span><i>→</i><span class="c3">Repetición</span><i>→ y otra vez</i></div>
     </section>
 
+    ${C.publicidad ? ciclosHTML() : `
     <section class="sec" id="estrategia-dia"><h2>Un día de estudio, paso a paso</h2>
       <p class="lead">Un ejemplo para 2 a 3 horas. Ajústalo a tu horario.</p>
       <ol class="pasos">
@@ -127,7 +158,7 @@
         <li><span><b>Corrige (30 min):</b> lee el solucionario de tus errores y de las que dejaste en blanco. Entiende el <i>por qué</i>.</span></li>
         <li><span><b>Repite (20 min):</b> pulsa «Repasar falladas» y vuelve a resolverlas sin mirar.</span></li>
       </ol>
-    </section>`;
+    </section>`}`;
   }
 
   // enlaces internos (#seccion) sin cambiar de pantalla
@@ -143,7 +174,7 @@
           <h1>${C.portadaTitulo || "Tu vacante en la universidad <em>empieza aquí</em>"}</h1>
           <p>${B.examenes.length} exámenes pasados resueltos paso a paso, solucionario y flashcards por curso. Con una estrategia simple: práctica, descanso y repetición.</p>
           <div class="row"><a class="btn cta" href="#empezar">Empezar ahora</a><a class="btn ghost" href="#estrategia">Ver la estrategia</a></div></div>
-        ${C.foto ? `<figure class="foto-portada"><img src="${C.foto}" alt="${esc(C.ingresante ? C.ingresante.nombre + ', ingresante de Academia Elemental' : 'Ingresante de Academia Elemental')}">${C.ingresante ? `<figcaption class="ficha"><span class="puesto">${esc(C.ingresante.puesto)}</span><b>${esc(C.ingresante.nombre)}</b><small>${esc(C.ingresante.examen)}</small><span class="nota">Nota final <b>${esc(C.ingresante.nota)}</b></span></figcaption>` : `<figcaption><b>academia</b> elemental <span>2027</span></figcaption>`}</figure>`
+        ${C.foto ? `<figure class="foto-portada"><img src="${C.foto}" alt="${esc(C.ingresante ? C.ingresante.nombre + ', ingresante de Academia Elemental' : 'Ingresante de Academia Elemental')}">${C.ingresante ? `<figcaption class="ficha"><span class="puesto">${esc(C.ingresante.puesto)}</span><b>${esc(C.ingresante.nombre)}</b>${C.ingresante.carrera ? `<span class="carrera">${esc(C.ingresante.carrera)}</span>` : ""}<small>${esc(C.ingresante.examen)}</small><span class="nota">Nota final <b>${esc(C.ingresante.nota)}</b></span></figcaption>` : `<figcaption><b>academia</b> elemental <span>2027</span></figcaption>`}</figure>`
                  : `<div class="gato"><img src="${MASCOTA}" alt="Gatito, la mascota de la guía"></div>`}
       </div></section>
       <main class="wrap">${guiaHTML()}

@@ -174,3 +174,22 @@ details>summary{cursor:pointer}
 .publi-ciclos p+p{margin-top:.35rem}
 .publi-cursos{list-style:none;margin:.35rem 0 .2rem;padding:0;display:flex;flex-wrap:wrap;gap:.35rem}
 .publi-cursos li{background:#fff;border:1px solid var(--line);color:var(--navy);font-weight:700;font-size:.85rem;padding:.1rem .6rem;border-radius:999px}
+
+/* carrera del ingresante */
+.ficha .carrera{background:none!important;color:var(--orange-txt)!important;font-family:var(--head);font-weight:700;padding:0!important;margin:0!important;font-size:1rem}
+/* detalle de los ciclos */
+.ciclos-det{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1rem}
+.ciclo-det{border-top:6px solid var(--orange);display:flex;flex-direction:column;padding:1.2rem 1.3rem;margin:0}
+.ciclo-det.basico{border-top-color:var(--navy)}
+.cd-cabeza{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.cd-cabeza h3{margin:0;font-size:1.4rem}
+.cd-dur{color:var(--orange-txt);font-weight:700}.cd-dur b{font-family:var(--head);font-size:2rem;margin-right:.2rem}
+.cd-orienta{background:var(--orange-soft);border-radius:12px;padding:.5rem .8rem;margin:.6rem 0 .8rem}
+.basico .cd-orienta{background:var(--navy-soft)}
+.ciclo-det dl{margin:0 0 .8rem;display:grid;grid-template-columns:auto 1fr;gap:.45rem .9rem}
+.ciclo-det dt{font-weight:800;color:var(--navy)}.ciclo-det dd{margin:0}
+.ciclo-det dd .publi-cursos{margin:0}
+.ciclo-det h4{margin:.2rem 0 .4rem}
+.cd-incluye{list-style:none;margin:0;padding:0;display:grid;gap:.3rem}
+.cd-incluye li::before{content:"✔";color:var(--ok);font-weight:800;margin-right:.45rem}
+@media (max-width:520px){.ciclo-det dl{grid-template-columns:1fr;gap:.1rem}.ciclo-det dd{margin-bottom:.4rem}}
