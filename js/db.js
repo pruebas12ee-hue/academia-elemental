@@ -78,9 +78,9 @@ function crearDemo() {
     return {
       sec: 10, sesion: null, claves: {}, intentos: [], alumnos: [], asistencias: [],
       ciclos: [
-        { id: 1, nombre: 'Ciclo Intensivo 2027', descripcion: 'Preparación intensiva para el examen CEPRE.', inscripcion_inicio: dia(-10), inicio_clases: dia(12), fin_clases: dia(70), horario: 'Lunes a viernes, 8:00 a. m. – 1:00 p. m.', costo: 'S/ 350', visible: true },
-        { id: 2, nombre: 'Ciclo Regular 2027-I', descripcion: 'Repaso completo de todos los cursos del Área A.', inscripcion_inicio: dia(25), inicio_clases: dia(45), fin_clases: dia(160), horario: 'Lunes a sábado, 3:00 p. m. – 7:00 p. m.', costo: 'S/ 480', visible: true },
-        { id: 3, nombre: 'Ciclo Semestral 2026-II', descripcion: 'Ciclo actual en desarrollo.', inscripcion_inicio: dia(-90), inicio_clases: dia(-60), fin_clases: dia(30), horario: 'Lunes a viernes, 8:00 a. m. – 12:00 m.', costo: 'S/ 420', visible: true },
+        { id: 1, nombre: 'Ciclo Intensivo 2027', descripcion: 'Preparación intensiva para el examen CEPRE.', inscripcion_inicio: dia(-10), inicio_clases: dia(12), fin_clases: dia(70), horario: 'Lunes a viernes, 8:00 a. m. – 1:00 p. m.', visible: true },
+        { id: 2, nombre: 'Ciclo Regular 2027-I', descripcion: 'Repaso completo de todos los cursos del Área A.', inscripcion_inicio: dia(25), inicio_clases: dia(45), fin_clases: dia(160), horario: 'Lunes a sábado, 3:00 p. m. – 7:00 p. m.', visible: true },
+        { id: 3, nombre: 'Ciclo Semestral 2026-II', descripcion: 'Ciclo actual en desarrollo.', inscripcion_inicio: dia(-90), inicio_clases: dia(-60), fin_clases: dia(30), horario: 'Lunes a viernes, 8:00 a. m. – 12:00 m.', visible: true },
       ],
     };
   };

@@ -1,12 +1,24 @@
 // Página de inicio: muestra los ciclos guardados en la base de datos.
-import { db } from './db.js';
+import { db, MODO_DEMO } from './db.js';
+import { CONTACTO } from './config.js';
 import { pintarMarco, escapar, fechaLarga, estadoCiclo, diasHasta } from './comun.js';
 
 pintarMarco('index.html');
 
 const contenedor = document.getElementById('lista-ciclos');
 
-try {
+// Botón "Inscríbete": abre WhatsApp si está configurado
+if (CONTACTO.whatsapp) {
+  const msg = encodeURIComponent('Hola, quiero información sobre los ciclos 2027 de Academia Elemental.');
+  const btn = document.getElementById('btn-inscribete');
+  btn.href = `https://wa.me/${CONTACTO.whatsapp}?text=${msg}`;
+  btn.textContent = 'Inscríbete por WhatsApp';
+  btn.target = '_blank';
+  btn.rel = 'noopener';
+}
+
+// En modo demostración se quedan los ciclos 2027 escritos en index.html.
+if (!MODO_DEMO) try {
   const ciclos = (await db.listarCiclos())
     .map((c) => ({ ...c, estado: estadoCiclo(c) }))
     .filter((c) => c.estado.id !== 'fin'); // los ciclos terminados no se muestran
@@ -38,7 +50,6 @@ function tarjetaCiclo(c) {
         <dt>Inicio de clases</dt><dd>${fechaLarga(c.inicio_clases)}</dd>
         ${c.fin_clases ? `<dt>Término</dt><dd>${fechaLarga(c.fin_clases)}</dd>` : ''}
         ${c.horario ? `<dt>Horario</dt><dd>${escapar(c.horario)}</dd>` : ''}
-        ${c.costo ? `<dt>Inversión</dt><dd>${escapar(c.costo)}</dd>` : ''}
       </dl>
       ${cuenta ? `<div class="cuenta">${cuenta}</div>` : ''}
     </article>`;
